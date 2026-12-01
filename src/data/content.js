@@ -128,7 +128,7 @@ export const TERMS_CONTENT = {
 // Estados de disponibilidad y navegación; no sustituyen el contenido clínico.
 export const SITE_MESSAGES = {
   catalogPending: "El catálogo estará disponible próximamente. Podés consultar por WhatsApp sobre los materiales.",
-  catalogContact: "Consultar materiales por WhatsApp",
+  catalogContact: "Consultar precios por WhatsApp",
   resourcesIntro: "Estamos preparando estos recursos. Por ahora no están disponibles para leer o descargar.",
   resourcePending: "Próximamente",
   notFoundTitle: "Página no encontrada",

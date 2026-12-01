@@ -47,7 +47,7 @@ export default function PsiCositas() {
           <div className="innerHero__cta">
             <a
               className="btn btn-primary"
-              href={catalogAvailable ? EXTERNAL_LINKS.canvaCatalog : buildWhatsAppLink("Hola, me gustaría consultar sobre los materiales de Psicositas.")}
+              href={catalogAvailable ? EXTERNAL_LINKS.canvaCatalog : buildWhatsAppLink("Hola, me gustaría consultar los precios de Psicositas.")}
               target="_blank"
               rel="noopener noreferrer"
             >
