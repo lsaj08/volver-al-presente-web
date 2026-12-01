@@ -70,3 +70,35 @@ No incluir secretos, tokens ni claves privadas en variables `VITE_`, porque se e
 - No convertir el proyecto a React Native/Expo sin una decisión técnica explícita.
 - Actualizar contenido desde el Word sin cambiar el tono clínico ni la propuesta de valor.
 - Mantener enlaces externos con `rel="noopener noreferrer"` cuando abran en nueva pestaña.
+## Catálogo de Psicositas
+
+Azure Static Web Apps recompila el sitio cada hora (minuto 23) cuando la federación
+está configurada. También se puede ejecutar el workflow manualmente desde `main`. Cada
+sincronización publica las imágenes JPEG, PNG, WebP, GIF y AVIF que están
+directamente en la carpeta de Drive. Quitá una imagen de la carpeta para que
+desaparezca del catálogo en la siguiente publicación exitosa.
+
+1. Habilitá Google Drive API, IAM, Security Token Service e IAM Service Account
+   Credentials en Google Cloud. Configurá el proveedor OIDC de GitHub para
+   aceptar el repositorio `1205422935` del propietario `55404270`, desde
+   `refs/heads/main` y con los eventos `push`, `schedule` y `workflow_dispatch`.
+2. En los permisos de la cuenta de servicio, otorgá el rol
+   `roles/iam.workloadIdentityUser` al principal
+   `principalSet://iam.googleapis.com/projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/POOL_ID/attribute.repository_id/1205422935`.
+   Usá el número de proyecto y el ID del grupo de identidades.
+3. Compartí la carpeta de Drive con el correo de la cuenta de servicio como
+   lectora. Las copias se sirven desde el sitio público y la carpeta de Drive
+   conserva sus permisos de acceso.
+4. En GitHub, abrí **Settings → Secrets and variables → Actions → Variables**
+   y creá estas variables de repositorio:
+   - `PSI_COSITAS_WIF_PROVIDER` con el recurso completo
+     `projects/PROJECT_NUMBER/locations/global/workloadIdentityPools/POOL_ID/providers/PROVIDER_ID`.
+   - `PSI_COSITAS_SERVICE_ACCOUNT` con el correo de la cuenta de servicio.
+5. Una vez integrado el workflow en `main`, ejecutá **Azure Static Web Apps
+   CI/CD** desde Actions. Revisá el paso **Sincronizar Psicositas** y abrí
+   `/psi-cositas` después de la publicación.
+
+El workflow solicita un token temporal de solo lectura para Drive. Para una
+prueba local con un token equivalente ya disponible en
+`PSI_COSITAS_DRIVE_ACCESS_TOKEN`, ejecutá `node scripts/sync-psi-cositas.mjs` y
+después `npm run build`. Los archivos generados se excluyen de Git.

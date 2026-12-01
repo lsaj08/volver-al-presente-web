@@ -1,6 +1,9 @@
 name: Azure Static Web Apps CI/CD
 
 on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -11,16 +14,43 @@ on:
 
 jobs:
   build_and_deploy_job:
-    if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
+    if: (github.event_name == 'pull_request' && github.event.action != 'closed') || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     name: Build and Deploy Job
+    permissions:
+      contents: read
+      id-token: write
+    concurrency:
+      group: azure-deploy-${{ github.event.pull_request.number || github.repository }}
     steps:
       - uses: actions/checkout@v3
         with:
           submodules: true
           lfs: false
+      - uses: actions/setup-node@v4
+        if: github.event_name != 'pull_request' && vars.PSI_COSITAS_WIF_PROVIDER != '' && vars.PSI_COSITAS_SERVICE_ACCOUNT != ''
+        with:
+          node-version: '22'
+      - name: Autenticar en Google Cloud
+        id: google_auth
+        if: github.event_name != 'pull_request' && vars.PSI_COSITAS_WIF_PROVIDER != '' && vars.PSI_COSITAS_SERVICE_ACCOUNT != ''
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          workload_identity_provider: ${{ vars.PSI_COSITAS_WIF_PROVIDER }}
+          service_account: ${{ vars.PSI_COSITAS_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+          create_credentials_file: false
+          export_environment_variables: false
+      - name: Sincronizar Psicositas
+        id: psi_catalog
+        if: steps.google_auth.outcome == 'success'
+        env:
+          PSI_COSITAS_DRIVE_ACCESS_TOKEN: ${{ steps.google_auth.outputs.access_token }}
+        run: node scripts/sync-psi-cositas.mjs
       - name: Build And Deploy
         id: builddeploy
+        if: (github.event_name != 'schedule' && github.event_name != 'workflow_dispatch') || steps.psi_catalog.outcome == 'success'
         uses: Azure/static-web-apps-deploy@v1
         with:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_WITTY_MOSS_0F5D2D410 }}

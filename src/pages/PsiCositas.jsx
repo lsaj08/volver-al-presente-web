@@ -5,8 +5,14 @@ import { buildWhatsAppLink, EXTERNAL_LINKS, isPlaceholderUrl } from "../data/ext
 import { SITE_MESSAGES } from "../data/content.js";
 import "../styles/internal.css";
 
+const images = import.meta.glob("../data/psiCositas.generated.json", {
+  eager: true,
+  import: "default",
+})["../data/psiCositas.generated.json"] ?? [];
+
 export default function PsiCositas() {
-  const catalogAvailable = !isPlaceholderUrl(EXTERNAL_LINKS.canvaCatalog);
+  const hasImages = images.length > 0;
+  const catalogAvailable = !hasImages && !isPlaceholderUrl(EXTERNAL_LINKS.canvaCatalog);
   usePageMeta(
     "Psicositas | Materiales de bienestar emocional",
     "Materiales físicos, recursos especiales y productos vinculados al bienestar emocional.",
@@ -33,13 +39,31 @@ export default function PsiCositas() {
               {catalogAvailable ? "Ver catálogo en Canva" : SITE_MESSAGES.catalogContact}
             </a>
           </div>
-          {!catalogAvailable && (
+          {!hasImages && !catalogAvailable && (
             <p className="muted">
               {SITE_MESSAGES.catalogPending}
             </p>
           )}
         </div>
       </section>
+      {hasImages && (
+        <section className="section" aria-label="Catálogo de Psicositas">
+          <div className="container cardGrid cardGrid--editorial">
+            {images.map(({ src, name }, index) => (
+              <article className="card resourceCard" key={src}>
+                <img
+                  className="resourceCard__image"
+                  style={{ objectFit: "contain" }}
+                  src={src}
+                  alt={name ? `Foto de ${name}` : `Foto de Psicositas ${index + 1}`}
+                  loading="lazy"
+                />
+                {name && <h2 className="resourceCard__body">{name}</h2>}
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
     </main>
   );
 }

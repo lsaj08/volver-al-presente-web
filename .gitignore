@@ -10,6 +10,8 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+/public/psi-cositas-images/
+/src/data/psiCositas.generated.json
 *.local
 
 # Editor directories and files
