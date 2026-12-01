@@ -1,4 +1,5 @@
-import React from "react";
+import React, { useSyncExternalStore } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import usePageMeta from "../hooks/usePageMeta.js";
 import { breadcrumbSchema } from "../data/seo.js";
 import { buildWhatsAppLink, EXTERNAL_LINKS, isPlaceholderUrl } from "../data/externalLinks.js";
@@ -9,8 +10,22 @@ const images = import.meta.glob("../data/psiCositas.generated.json", {
   eager: true,
   import: "default",
 })["../data/psiCositas.generated.json"] ?? [];
+const pageSize = 15;
+const pageCount = Math.max(1, Math.ceil(images.length / pageSize));
+
+// El HTML estático siempre contiene la primera página. Leer la URL tras hidratar evita diferencias.
+const subscribeToHydration = () => () => {};
+const clientSnapshot = () => true;
+const serverSnapshot = () => false;
 
 export default function PsiCositas() {
+  const [searchParams] = useSearchParams();
+  const hydrated = useSyncExternalStore(subscribeToHydration, clientSnapshot, serverSnapshot);
+  const requestedPage = Number(searchParams.get("pagina"));
+  const page = hydrated && Number.isSafeInteger(requestedPage)
+    ? Math.min(pageCount, Math.max(1, requestedPage))
+    : 1;
+  const firstImage = (page - 1) * pageSize;
   const hasImages = images.length > 0;
   const catalogAvailable = !hasImages && !isPlaceholderUrl(EXTERNAL_LINKS.canvaCatalog);
   usePageMeta(
@@ -47,21 +62,34 @@ export default function PsiCositas() {
         </div>
       </section>
       {hasImages && (
-        <section className="section" aria-label="Catálogo de Psicositas">
+        <section id="catalogo-psicositas" className="section" aria-label="Catálogo de Psicositas">
           <div className="container cardGrid cardGrid--editorial">
-            {images.map(({ src, name }, index) => (
+            {images.slice(firstImage, firstImage + pageSize).map(({ src, thumbnail, name }, index) => (
               <article className="card resourceCard" key={src}>
-                <img
-                  className="resourceCard__image"
-                  style={{ objectFit: "contain" }}
-                  src={src}
-                  alt={name ? `Foto de ${name}` : `Foto de Psicositas ${index + 1}`}
-                  loading="lazy"
-                />
+                <a href={src} target="_blank" rel="noopener noreferrer">
+                  <img
+                    className="resourceCard__image psiCatalog__image"
+                    src={thumbnail ?? src}
+                    alt={`Abrir foto de ${name ?? `Psicositas ${firstImage + index + 1}`} en una pestaña nueva`}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </a>
                 {name && <h2 className="resourceCard__body">{name}</h2>}
               </article>
             ))}
           </div>
+          {pageCount > 1 && (
+            <nav className="container psiCatalog__pagination" aria-label="Páginas del catálogo">
+              {page > 1 && (
+                <Link className="btn btn-secondary" to={`?pagina=${page - 1}#catalogo-psicositas`}>Anterior</Link>
+              )}
+              <span aria-live="polite">Página {page} de {pageCount}</span>
+              {page < pageCount && (
+                <Link className="btn btn-secondary" to={`?pagina=${page + 1}#catalogo-psicositas`}>Siguiente</Link>
+              )}
+            </nav>
+          )}
         </section>
       )}
     </main>

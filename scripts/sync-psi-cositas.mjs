@@ -1,6 +1,7 @@
 import { mkdtemp, rename, rm, writeFile } from "node:fs/promises";
 import { sep } from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import sharp from "sharp";
 
 const api = "https://www.googleapis.com/drive/v3/files";
 const folderId = "1HOlha49n8MGyMK5F-fVPqRaMDR2zAALw";
@@ -40,11 +41,19 @@ async function sync(token) {
           throw new Error("Drive devolvió un identificador de imagen inválido");
         }
         const filename = `${id}-${version}.${extension}`;
+        const thumbnail = `${id}-${version}-thumb.webp`;
         const media = await request(`${api}/${id}?alt=media`, { headers });
-        await writeFile(new URL(filename, temporary), Buffer.from(await media.arrayBuffer()));
+        const original = Buffer.from(await media.arrayBuffer());
+        await sharp(original)
+          .autoOrient()
+          .resize({ width: 720, height: 720, fit: "inside", withoutEnlargement: true })
+          .webp({ quality: 76 })
+          .toFile(fileURLToPath(new URL(thumbnail, temporary)));
+        await writeFile(new URL(filename, temporary), original);
         const title = name.replace(/\.[^.]+$/, "");
         catalog.push({
           src: `/psi-cositas-images/${filename}`,
+          thumbnail: `/psi-cositas-images/${thumbnail}`,
           name: /^\d{8}_\d{6}$/.test(title) ? null : title,
         });
       }

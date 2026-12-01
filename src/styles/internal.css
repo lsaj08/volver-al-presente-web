@@ -137,6 +137,24 @@
   display: block;
 }
 
+/* Galería y navegación del catálogo de Psicositas. */
+#catalogo-psicositas {
+  scroll-margin-top: 84px;
+}
+
+.psiCatalog__image {
+  object-fit: contain;
+}
+
+.psiCatalog__pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
 .resourceCard__body {
   display: grid;
   gap: 10px;

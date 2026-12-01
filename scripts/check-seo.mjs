@@ -67,9 +67,13 @@ for (const path of [...SITE_PATHS, "/404.html"]) {
   for (const tag of html.matchAll(/<a\b[^>]*>/g)) {
     if (tag[0].includes('target="_blank"')) assert.ok(tag[0].includes('rel="noopener noreferrer"'));
     const href = tag[0].match(/href="(\/[^"?#]*)"/)?.[1];
-    if (href) assert.ok(SITE_PATHS.includes(href), `${path}: enlace interno inexistente ${href}`);
+    if (href?.startsWith("/psi-cositas-images/")) {
+      await access(new URL(href.slice(1), output));
+    } else if (href) {
+      assert.ok(SITE_PATHS.includes(href), `${path}: enlace interno inexistente ${href}`);
+    }
   }
-  for (const asset of new Set(html.match(/\/assets\/[\w.-]+/g))) {
+  for (const asset of new Set(html.match(/\/assets\/[\w.-]+|\/psi-cositas-images\/[\w.-]+-thumb\.webp/g))) {
     const file = new URL(asset.slice(1), output);
     await access(file);
     if (/\.(png|jpe?g|webp|gif)$/i.test(asset) && !seenAssets.has(asset)) {

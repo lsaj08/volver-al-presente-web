@@ -31,6 +31,9 @@ jobs:
         if: github.event_name != 'pull_request' && vars.PSI_COSITAS_WIF_PROVIDER != '' && vars.PSI_COSITAS_SERVICE_ACCOUNT != ''
         with:
           node-version: '22'
+      - name: Instalar dependencias de sincronización
+        if: github.event_name != 'pull_request' && vars.PSI_COSITAS_WIF_PROVIDER != '' && vars.PSI_COSITAS_SERVICE_ACCOUNT != ''
+        run: npm ci
       - name: Autenticar en Google Cloud
         id: google_auth
         if: github.event_name != 'pull_request' && vars.PSI_COSITAS_WIF_PROVIDER != '' && vars.PSI_COSITAS_SERVICE_ACCOUNT != ''
