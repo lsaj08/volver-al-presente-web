@@ -1,0 +1,3326 @@
+{
+ "herramienta": "WebSearch de Claude Code (no es Google; resultados con alcance de EE. UU., sin geolocalización en Costa Rica ni personalización)",
+ "fecha": "2026-12-03",
+ "nota": "Se guardan dominio, ruta y tipo de resultado; no títulos ni textos. Las rutas de perfiles individuales se reemplazan por <perfil individual>, salvo los perfiles analizados como competidores y el de la propia profesional. Las consultas de verificación de referencias se incluyen para que quede su hora.",
+ "consultas": [
+  {
+   "consulta": "psicóloga Costa Rica terapia",
+   "hora_utc": "2026-12-03T11:11:46.732Z",
+   "proposito": "SERP",
+   "resultados": 38,
+   "por_tipo": {
+    "perfil de directorio": 15,
+    "ranking o listado de directorio": 18,
+    "listado de directorio": 5
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 3,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-online-costa-rica"
+    },
+    {
+     "pos": 5,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 8,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/guanacaste"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-jose"
+    },
+    {
+     "pos": 10,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/puerto-jimenez"
+    },
+    {
+     "pos": 11,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 12,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 13,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/clinica-casa-bienestar-san-jose-sj/1527956"
+    },
+    {
+     "pos": 14,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/pu/guanacaste"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 17,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 18,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 19,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/curridabat"
+    },
+    {
+     "pos": 20,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-online-costa-rica"
+    },
+    {
+     "pos": 21,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-jose"
+    },
+    {
+     "pos": 22,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-pedro"
+    },
+    {
+     "pos": 23,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela-3"
+    },
+    {
+     "pos": 24,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela-2"
+    },
+    {
+     "pos": 25,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/ca/guadalupe"
+    },
+    {
+     "pos": 26,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/curridabat"
+    },
+    {
+     "pos": 27,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/aguas-zarcas"
+    },
+    {
+     "pos": 28,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/ca/cartago"
+    },
+    {
+     "pos": 29,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-depresion-san-jose-costa-rica"
+    },
+    {
+     "pos": 30,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela"
+    },
+    {
+     "pos": 31,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 32,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-ramon"
+    },
+    {
+     "pos": 33,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-heredia"
+    },
+    {
+     "pos": 34,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-pablo"
+    },
+    {
+     "pos": 35,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 36,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/heredia"
+    },
+    {
+     "pos": 37,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-para-adicciones-costa-rica"
+    },
+    {
+     "pos": 38,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-rafael"
+    }
+   ]
+  },
+  {
+   "consulta": "psicóloga en línea Costa Rica",
+   "hora_utc": "2026-12-03T11:11:47.088Z",
+   "proposito": "SERP",
+   "resultados": 17,
+   "por_tipo": {
+    "ranking o listado de directorio": 17
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-online-costa-rica"
+    },
+    {
+     "pos": 2,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-pablo"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-jose"
+    },
+    {
+     "pos": 5,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-costa-rica"
+    },
+    {
+     "pos": 6,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela-2"
+    },
+    {
+     "pos": 7,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela-3"
+    },
+    {
+     "pos": 8,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-jose"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rincon-de-sabanilla"
+    },
+    {
+     "pos": 10,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-heredia"
+    },
+    {
+     "pos": 11,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-marcos"
+    },
+    {
+     "pos": 12,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rio-oro"
+    },
+    {
+     "pos": 13,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/guacima"
+    },
+    {
+     "pos": 14,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/curridabat"
+    },
+    {
+     "pos": 15,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/guadalupe"
+    },
+    {
+     "pos": 16,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-ramon"
+    },
+    {
+     "pos": 17,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/guapiles"
+    }
+   ]
+  },
+  {
+   "consulta": "psicóloga Heredia",
+   "hora_utc": "2026-12-03T11:11:47.199Z",
+   "proposito": "SERP",
+   "resultados": 11,
+   "por_tipo": {
+    "listado de directorio": 2,
+    "ranking o listado de directorio": 2,
+    "red profesional": 2,
+    "académico": 1,
+    "artículo de divulgación": 1,
+    "perfil de directorio": 2,
+    "institucional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/he/heredia"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/heredia"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-heredia"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-ansiedad-heredia-costa-rica"
+    },
+    {
+     "pos": 5,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/lauravargasguzman"
+    },
+    {
+     "pos": 6,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/lauravargasguzman/recent-activity/articles/"
+    },
+    {
+     "pos": 7,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/CURRICULUM_GABRIELA_GARRO_S_agosto_2024.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "psiquiatria.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/directorio/sylvia-sanchez-oller-118667/psicologo/heredia/URL"
+    },
+    {
+     "pos": 9,
+     "dominio": "therapyroute.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "doctoralia.com.mx",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "tse.go.cr",
+     "tipo": "institucional",
+     "ruta": "/fichas/static/6bf7d80040bd8b7432f22e055fe3947d/111050017.pdf"
+    }
+   ]
+  },
+  {
+   "consulta": "terapia para ansiedad Costa Rica psicóloga",
+   "hora_utc": "2026-12-03T11:11:47.471Z",
+   "proposito": "SERP",
+   "resultados": 19,
+   "por_tipo": {
+    "perfil de directorio": 12,
+    "ranking o listado de directorio": 3,
+    "listado de directorio": 4
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 2,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-ansiedad-san-jose"
+    },
+    {
+     "pos": 3,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 4,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/he/cariari"
+    },
+    {
+     "pos": 5,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/pu/guanacaste"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/curridabat"
+    },
+    {
+     "pos": 8,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-ansiedad-heredia-costa-rica"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 12,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 13,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 14,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-ansiedad-alajuela-costa-rica"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/maria-auxiliadora"
+    },
+    {
+     "pos": 17,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 18,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 19,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "relación con la comida psicóloga Costa Rica",
+   "hora_utc": "2026-12-03T11:11:59.517Z",
+   "proposito": "SERP",
+   "resultados": 10,
+   "por_tipo": {
+    "perfil de directorio": 7,
+    "listado de directorio": 1,
+    "medio": 2
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 3,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/dra-pamela-villalobos-psicologa-barva-he/1622662"
+    },
+    {
+     "pos": 4,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/pu/guanacaste"
+    },
+    {
+     "pos": 5,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 6,
+     "dominio": "elheraldo.co",
+     "tipo": "medio",
+     "ruta": "/salud/asi-influyen-los-pensamientos-en-la-relacion-con-la-alimentacion-1111783"
+    },
+    {
+     "pos": 7,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/clinica-casa-bienestar-san-jose-sj/1527956"
+    },
+    {
+     "pos": 8,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "teletica.com",
+     "tipo": "medio",
+     "ruta": "/salud/claves-para-tener-una-relacion-positiva-con-los-alimentos_348064"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "Brainspotting Costa Rica psicóloga trauma",
+   "hora_utc": "2026-12-03T11:11:59.538Z",
+   "proposito": "SERP",
+   "resultados": 16,
+   "por_tipo": {
+    "perfil de directorio": 7,
+    "medio": 2,
+    "académico": 4,
+    "artículo de divulgación": 1,
+    "listado de directorio": 1,
+    "red profesional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/psicologos/2070826/evelyn-zuniga-martinez-martinez"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/clinica-casa-bienestar-san-jose-sj/1527956"
+    },
+    {
+     "pos": 3,
+     "dominio": "em.com.br",
+     "tipo": "medio",
+     "ruta": "/app/noticia/saude-e-bem-viver/2022/03/06/interna_bem_viver,1349406/amp.html"
+    },
+    {
+     "pos": 4,
+     "dominio": "escamilla.substack.com",
+     "tipo": "medio",
+     "ruta": "/p/its-a-family-affair"
+    },
+    {
+     "pos": 5,
+     "dominio": "dialnet.unirioja.es",
+     "tipo": "académico",
+     "ruta": "/descarga/articulo/3299577.pdf"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/CV_Dyal%C3%A1_Castro_Cabezas_2023.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "revistas.uned.es",
+     "tipo": "académico",
+     "ruta": "/index.php/rdp/issue/download/1682/579"
+    },
+    {
+     "pos": 9,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/clinica/tecnicas-reprocesamiento-cerebral-para-trauma"
+    },
+    {
+     "pos": 11,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/us/therapists/brainspotting/fl/boca-raton"
+    },
+    {
+     "pos": 12,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/stephaniewendler"
+    },
+    {
+     "pos": 13,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/CURRICULUM_GABRIELA_GARRO_S_agosto_2024.pdf"
+    },
+    {
+     "pos": 14,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "psicóloga imagen corporal trastornos de conducta alimentaria Costa Rica",
+   "hora_utc": "2026-12-03T11:11:59.651Z",
+   "proposito": "SERP",
+   "resultados": 10,
+   "por_tipo": {
+    "académico": 6,
+    "perfil de directorio": 3,
+    "medio": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "repositorio.una.ac.cr",
+     "tipo": "académico",
+     "ruta": "/server/api/core/bitstreams/a430caef-b78a-4198-b40e-5f86dee138a8/content"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/dra-pamela-villalobos-psicologa-barva-he/1622662"
+    },
+    {
+     "pos": 3,
+     "dominio": "dialnet.unirioja.es",
+     "tipo": "académico",
+     "ruta": "/descarga/articulo/4324688.pdf"
+    },
+    {
+     "pos": 4,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 5,
+     "dominio": "observador.cr",
+     "tipo": "medio",
+     "ruta": "/1-900-menores-fueron-atendidos-en-el-hospital-de-ninos-por-trastornos-alimentarios-en-2023/"
+    },
+    {
+     "pos": 6,
+     "dominio": "repositorio.una.ac.cr",
+     "tipo": "académico",
+     "ruta": "/bitstreams/968949fc-9a8b-4ac5-ae1c-f6ecac4d35e0/download"
+    },
+    {
+     "pos": 7,
+     "dominio": "redalyc.org",
+     "tipo": "académico",
+     "ruta": "/pdf/4767/476748703003.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/Documentos/Curriculum/MARCE.pdf"
+    },
+    {
+     "pos": 9,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "repositorio.so.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/~ciencias_sociales/Psicologia/2023/San%20Ram%c3%b3n%20/I%20Ciclo%202023/Programa%20PS-1057%20Cl%c3%adnica%20de%20los%20Trastornos%20de%20la%20Alimentaci%c3%b3n%20-%20I%202023.pdf"
+    }
+   ]
+  },
+  {
+   "consulta": "psicóloga San José Costa Rica Barrio Escalante González Lahmann",
+   "hora_utc": "2026-12-03T11:12:00.923Z",
+   "proposito": "SERP",
+   "resultados": 19,
+   "por_tipo": {
+    "ranking o listado de directorio": 4,
+    "listado de directorio": 2,
+    "perfil de directorio": 12,
+    "institucional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-escazu-costa-rica"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/escalante"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-jose"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-costa-rica"
+    },
+    {
+     "pos": 5,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/san-jose"
+    },
+    {
+     "pos": 7,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-isidro-costa-rica"
+    },
+    {
+     "pos": 8,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "tse.go.cr",
+     "tipo": "institucional",
+     "ruta": "/fichas/static/6408d47d1aa9eb02a236df84d0fe0cae/109120252.pdf"
+    },
+    {
+     "pos": 12,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 13,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 14,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 17,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 18,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 19,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "\"Volver al Presente\" psicología Costa Rica",
+   "hora_utc": "2026-12-03T11:12:18.156Z",
+   "proposito": "SERP",
+   "resultados": 18,
+   "por_tipo": {
+    "académico": 15,
+    "red profesional": 2,
+    "otro": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "revistas.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/index.php/pensamiento-actual/article/view/60226/60266"
+    },
+    {
+     "pos": 2,
+     "dominio": "repositorio.so.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/~ciencias_sociales/Psicologia/2023/San%20Ram%c3%b3n%20/I%20Ciclo%202023/Programa%20PS-1076%20Cl%c3%adnica%20Cognitivo%20Conductual%20-%20I%202023.pdf"
+    },
+    {
+     "pos": 3,
+     "dominio": "repositorio.so.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/~ciencias_sociales/Psicologia/2025/San%20Ram%c3%b3n/I%20Ciclo/PROGRAMA%20SALUD%20I%20CICLO%202025%20(1)%20FINAL%20(1).pdf"
+    },
+    {
+     "pos": 4,
+     "dominio": "repositorio.so.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/~ciencias_sociales/Psicologia/2022/San%20Ram%c3%b3n%20/I%20Ciclo%202022/PS2028%20-%20M%c3%b3dulo%20de%20la%20Psicolog%c3%ada%20de%20la%20Salud%20I.pdf"
+    },
+    {
+     "pos": 5,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/venturamonica"
+    },
+    {
+     "pos": 6,
+     "dominio": "archivo.revistas.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/index.php/pensamiento-actual/article/view/60226/60266"
+    },
+    {
+     "pos": 7,
+     "dominio": "dialnet.unirioja.es",
+     "tipo": "académico",
+     "ruta": "/descarga/articulo/9030328.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/Documentos/Plandeestudios/Documento_Plan_de_estudio_Escuela_de_Psicologia_2023.pdf"
+    },
+    {
+     "pos": 9,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/adriana-l-cortes-1416518"
+    },
+    {
+     "pos": 10,
+     "dominio": "iip.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/sites/default/files/Alocucio%CC%81n%20jubilacio%CC%81n%20por%20Mariano%20Rosabal%208.3.23.pdf"
+    },
+    {
+     "pos": 11,
+     "dominio": "dialnet.unirioja.es",
+     "tipo": "académico",
+     "ruta": "/descarga/articulo/5585646.pdf"
+    },
+    {
+     "pos": 12,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/Documentos/Memorias/Memoria-I.pdf"
+    },
+    {
+     "pos": 13,
+     "dominio": "library.kab.ac.ug",
+     "tipo": "académico",
+     "ruta": "/Record/doaj-art-60ccccc0314d4eff881ed97bd2beb5a8"
+    },
+    {
+     "pos": 14,
+     "dominio": "repositorio.so.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/~ciencias_sociales/Psicologia/2022/San%20Ram%c3%b3n%20/I%20Ciclo%202022/PS0132%20-%20Historia%20de%20la%20Psicolog%c3%ada.pdf"
+    },
+    {
+     "pos": 15,
+     "dominio": "dialnet.unirioja.es",
+     "tipo": "académico",
+     "ruta": "/descarga/articulo/4836518.pdf"
+    },
+    {
+     "pos": 16,
+     "dominio": "dialnet.unirioja.es",
+     "tipo": "académico",
+     "ruta": "/descarga/articulo/8818238.pdf"
+    },
+    {
+     "pos": 17,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/CURRICULUM_GABRIELA_GARRO_S_agosto_2024.pdf"
+    },
+    {
+     "pos": 18,
+     "dominio": "es.slideshare.net",
+     "tipo": "otro",
+     "ruta": "/rebecu"
+    }
+   ]
+  },
+  {
+   "consulta": "\"Marcela Zamora\" psicóloga",
+   "hora_utc": "2026-12-03T11:12:18.179Z",
+   "proposito": "SERP",
+   "resultados": 19,
+   "por_tipo": {
+    "perfil de directorio": 19
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "hulihealth.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/en/doctor/marcela-zamora-arrieta"
+    },
+    {
+     "pos": 2,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 4,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 5,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 6,
+     "dominio": "doctoralia.co",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "doctoralia.co",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 8,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 12,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 13,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 14,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 15,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 17,
+     "dominio": "hulihealth.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/en/doctor/marcela-zamora-arrieta"
+    },
+    {
+     "pos": 18,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 19,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "Psicositas",
+   "hora_utc": "2026-12-03T11:12:18.432Z",
+   "proposito": "SERP",
+   "resultados": 10,
+   "por_tipo": {
+    "artículo de divulgación": 5,
+    "enciclopedia o ficha": 2,
+    "institucional": 1,
+    "otro": 2
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psiquiatria.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/glosario/index.php"
+    },
+    {
+     "pos": 2,
+     "dominio": "psiquiatria.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/glosario/index.php"
+    },
+    {
+     "pos": 3,
+     "dominio": "enciclopedia.cat",
+     "tipo": "enciclopedia o ficha",
+     "ruta": "/gran-enciclopedia-catalana/psicosi"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/clinica/psicosis"
+    },
+    {
+     "pos": 5,
+     "dominio": "simple.wikipedia.com",
+     "tipo": "enciclopedia o ficha",
+     "ruta": "/wiki/Psychosis"
+    },
+    {
+     "pos": 6,
+     "dominio": "nimh.nih.gov",
+     "tipo": "institucional",
+     "ruta": "/health/publications/espanol/como-comprender-que-es-la-psicosis"
+    },
+    {
+     "pos": 7,
+     "dominio": "kidshealth.org",
+     "tipo": "otro",
+     "ruta": "/CHW/es/parents/az-psychosis.html"
+    },
+    {
+     "pos": 8,
+     "dominio": "tuasaude.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicose/"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/comprendiendo-psicosis"
+    },
+    {
+     "pos": 10,
+     "dominio": "physio-pedia.com",
+     "tipo": "otro",
+     "ruta": "/Psychosis"
+    }
+   ]
+  },
+  {
+   "consulta": "idoneidad mental adopción PANI evaluación psicológica Costa Rica",
+   "hora_utc": "2026-12-03T11:12:20.995Z",
+   "proposito": "SERP",
+   "resultados": 10,
+   "por_tipo": {
+    "institucional": 7,
+    "medio": 1,
+    "académico": 2
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "transparencia.gob.sv",
+     "tipo": "institucional",
+     "ruta": "/institutions/opa/documents/610943/download"
+    },
+    {
+     "pos": 2,
+     "dominio": "observador.cr",
+     "tipo": "medio",
+     "ruta": "/cada-ano-el-pani-realiza-cerca-de-133-ubicaciones-de-ninos-en-adopcion/"
+    },
+    {
+     "pos": 3,
+     "dominio": "assets.hcch.net",
+     "tipo": "institucional",
+     "ruta": "/docs/9657f6e1-6c08-46f8-96ca-0ab446c2936d.pdf"
+    },
+    {
+     "pos": 4,
+     "dominio": "oas.org",
+     "tipo": "institucional",
+     "ruta": "/dil/esp/ley_adopcion_costa_rica.pdf"
+    },
+    {
+     "pos": 5,
+     "dominio": "repositorio.una.ac.cr",
+     "tipo": "académico",
+     "ruta": "/bitstreams/e3086b39-2a54-4650-b9eb-495c60e9dffd/download"
+    },
+    {
+     "pos": 6,
+     "dominio": "assets.hcch.net",
+     "tipo": "institucional",
+     "ruta": "/docs/90a715c9-8b35-4d50-8168-a2c51d934aa9.pdf"
+    },
+    {
+     "pos": 7,
+     "dominio": "cijulenlinea.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/portal/descargar.php"
+    },
+    {
+     "pos": 8,
+     "dominio": "pani.go.cr",
+     "tipo": "institucional",
+     "ruta": "/wp-content/uploads/2026/01/Manual-de-Procedimientos-del-DAC-V2_revF.pdf"
+    },
+    {
+     "pos": 9,
+     "dominio": "icbf.gov.co",
+     "tipo": "institucional",
+     "ruta": "/system/files/f8._guia_operativa_familias.pdf"
+    },
+    {
+     "pos": 10,
+     "dominio": "pani.go.cr",
+     "tipo": "institucional",
+     "ruta": "/wp-content/uploads/2022/01/REGLAMENTO-AUTONOMO-DE-TRABAJO-DEL-PATRONATO-NACIONAL-DE-LA-INFANCIA.pdf"
+    }
+   ]
+  },
+  {
+   "consulta": "psicomarcelazamora",
+   "hora_utc": "2026-12-03T11:12:38.746Z",
+   "proposito": "SERP",
+   "resultados": 10,
+   "por_tipo": {
+    "ranking o listado de directorio": 2,
+    "perfil de directorio": 8
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/mx/rankings/mejores-psicologos-zamora-de-hidalgo"
+    },
+    {
+     "pos": 2,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/es/rankings/mejores-psicologos-zamora"
+    },
+    {
+     "pos": 3,
+     "dominio": "topdoctors.es",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 4,
+     "dominio": "doctoralia.com.mx",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 5,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "doctoralia.es",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 8,
+     "dominio": "doctoralia.es",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "doctoralia.com.mx",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "\"Marcela Zamora Arrieta\"",
+   "hora_utc": "2026-12-03T11:12:40.771Z",
+   "proposito": "SERP",
+   "resultados": 15,
+   "por_tipo": {
+    "perfil de directorio": 2,
+    "enciclopedia o ficha": 4,
+    "medio": 6,
+    "otro": 2,
+    "red profesional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "hulihealth.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/en/doctor/marcela-zamora-arrieta"
+    },
+    {
+     "pos": 2,
+     "dominio": "en.wikipedia.org",
+     "tipo": "enciclopedia o ficha",
+     "ruta": "/wiki/Marcela_Zamora"
+    },
+    {
+     "pos": 3,
+     "dominio": "remezcla.com",
+     "tipo": "medio",
+     "ruta": "/tag/marcela-zamora/"
+    },
+    {
+     "pos": 4,
+     "dominio": "m.imdb.com",
+     "tipo": "enciclopedia o ficha",
+     "ruta": "/name/nm4707187"
+    },
+    {
+     "pos": 5,
+     "dominio": "hulihealth.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/en/doctor/marcela-zamora-arrieta"
+    },
+    {
+     "pos": 6,
+     "dominio": "ecured.cu",
+     "tipo": "enciclopedia o ficha",
+     "ruta": "/Marcela_Zamora"
+    },
+    {
+     "pos": 7,
+     "dominio": "revistaeyn.com",
+     "tipo": "medio",
+     "ruta": "/especiales/mujeresdesafiantes2019/1316014-458/marcela-zamora-documentar-la-historia-para-no-olvidar-a-las-v%C3%ADctimas-de"
+    },
+    {
+     "pos": 8,
+     "dominio": "static.hulilabs.com",
+     "tipo": "otro",
+     "ruta": "/en/doctor/marcela-zamora-arrieta"
+    },
+    {
+     "pos": 9,
+     "dominio": "en.wikipedia.org",
+     "tipo": "enciclopedia o ficha",
+     "ruta": "/wiki/Mar%C3%ADa_Elena_Zamora"
+    },
+    {
+     "pos": 10,
+     "dominio": "revistaeyn.com",
+     "tipo": "medio",
+     "ruta": "/especiales/mujeres-desafiantes/marcela-zamora-documentar-la-historia-para-no-olvidar-a-las-victimas-de-DAEN1316014"
+    },
+    {
+     "pos": 11,
+     "dominio": "cavac.at",
+     "tipo": "otro",
+     "ruta": "/cavacopedia/Marcela%20Zamora"
+    },
+    {
+     "pos": 12,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/marcela-porras-zamora-41599196"
+    },
+    {
+     "pos": 13,
+     "dominio": "semanariouniversidad.com",
+     "tipo": "medio",
+     "ruta": "/"
+    },
+    {
+     "pos": 14,
+     "dominio": "remezcla.com",
+     "tipo": "medio",
+     "ruta": "/tag/marcela-arteaga/"
+    },
+    {
+     "pos": 15,
+     "dominio": "semanariouniversidad.com",
+     "tipo": "medio",
+     "ruta": "/"
+    }
+   ]
+  },
+  {
+   "consulta": "terapia para depresión Costa Rica psicólogo en línea",
+   "hora_utc": "2026-12-03T11:12:41.144Z",
+   "proposito": "SERP",
+   "resultados": 19,
+   "por_tipo": {
+    "ranking o listado de directorio": 10,
+    "perfil de directorio": 9
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-depresion-san-jose-costa-rica"
+    },
+    {
+     "pos": 2,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-online-costa-rica"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-antonio"
+    },
+    {
+     "pos": 5,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-costa-rica"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 8,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-heredia"
+    },
+    {
+     "pos": 9,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 12,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-pablo"
+    },
+    {
+     "pos": 13,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 14,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 16,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-jose"
+    },
+    {
+     "pos": 17,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 18,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/santa-barbara"
+    },
+    {
+     "pos": 19,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-jose"
+    }
+   ]
+  },
+  {
+   "consulta": "terapia psicológica Costa Rica precio sesión psicólogo",
+   "hora_utc": "2026-12-03T11:12:41.446Z",
+   "proposito": "SERP",
+   "resultados": 18,
+   "por_tipo": {
+    "otro": 1,
+    "ranking o listado de directorio": 7,
+    "perfil de directorio": 10
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "cal.com",
+     "tipo": "otro",
+     "ruta": "/genesiscalderonh"
+    },
+    {
+     "pos": 2,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-costa-rica"
+    },
+    {
+     "pos": 3,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 4,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 5,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-online-costa-rica"
+    },
+    {
+     "pos": 6,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela"
+    },
+    {
+     "pos": 7,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 8,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 12,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-jose"
+    },
+    {
+     "pos": 13,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-para-adicciones-costa-rica"
+    },
+    {
+     "pos": 14,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 17,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/puerto-jimenez"
+    },
+    {
+     "pos": 18,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rincon-de-sabanilla"
+    }
+   ]
+  },
+  {
+   "consulta": "cómo poner límites personales sin culpa psicología",
+   "hora_utc": "2026-12-03T11:12:58.210Z",
+   "proposito": "SERP",
+   "resultados": 20,
+   "por_tipo": {
+    "artículo de divulgación": 15,
+    "medio": 5
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/como-poner-limites-aprender-a-decir-que-no-sin-sentirte-culpable"
+    },
+    {
+     "pos": 2,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 3,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/great-self-care-setting-healthy-boundaries/"
+    },
+    {
+     "pos": 4,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/excelente-autocuidado-establecer-limites-saludables/"
+    },
+    {
+     "pos": 5,
+     "dominio": "prensalibre.com",
+     "tipo": "medio",
+     "ruta": "/"
+    },
+    {
+     "pos": 6,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/como-entrenar-tu-cerebro-para-decir-no-sin-culpa-y-recuperar-energia"
+    },
+    {
+     "pos": 7,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/aprender-a-decir-no-sin-sentir-culpa"
+    },
+    {
+     "pos": 8,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/limites-citas-libros/"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/social/eres-demasiado-empatico-como-poner-limites-sin-sentir-culpa"
+    },
+    {
+     "pos": 10,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/como-establecer-limites-sin-sentir-culpa"
+    },
+    {
+     "pos": 11,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/por-que-me-cuesta-tanto-decir-que-no-aprender-a-poner-limites-sin-sentirnos-culpables"
+    },
+    {
+     "pos": 12,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 13,
+     "dominio": "elimparcial.com",
+     "tipo": "medio",
+     "ruta": "/locurioso/2026/04/23/la-psicologia-explica-como-poner-limites-a-la-familia-de-manera-respetuosa-para-proteger-tu-salud-mental-reducir-tensiones-y-construir-relaciones-mas-sanas-y-equilibradas/"
+    },
+    {
+     "pos": 14,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/social/poner-limites-en-relaciones"
+    },
+    {
+     "pos": 15,
+     "dominio": "hola.com",
+     "tipo": "medio",
+     "ruta": "/estar-bien/20230911238455/frases-ayudan-poner-limites"
+    },
+    {
+     "pos": 16,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/social/limites-saludables-ejemplos-practicos-decir-no-sin-sentirte-mal"
+    },
+    {
+     "pos": 17,
+     "dominio": "tiempodesanjuan.com",
+     "tipo": "medio",
+     "ruta": "/wellness/por-que-algunas-personas-no-pueden-decir-que-no-segun-la-psicologia-y-como-empezar-poner-limites-culpa-n414389"
+    },
+    {
+     "pos": 18,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 19,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/limites-esenciales-para-salud-mental-fuerte"
+    },
+    {
+     "pos": 20,
+     "dominio": "eltiempo.com",
+     "tipo": "medio",
+     "ruta": "/cultura/gente/por-que-hay-que-aprender-a-decir-no-segun-la-psicologa-miriam-gonzalez-puede-causar-cansancio-continuo-problemas-digestivos-y-tension-muscular-3553232"
+    }
+   ]
+  },
+  {
+   "consulta": "regulación emocional técnicas adultos psicóloga",
+   "hora_utc": "2026-12-03T11:12:58.272Z",
+   "proposito": "SERP",
+   "resultados": 10,
+   "por_tipo": {
+    "artículo de divulgación": 7,
+    "listado de directorio": 1,
+    "académico": 2
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/clinica/regulacion-emocional-en-adultos-desde-la-intervencion-psicologica"
+    },
+    {
+     "pos": 2,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/emotion-regulation/"
+    },
+    {
+     "pos": 3,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/regulacion-emocional/"
+    },
+    {
+     "pos": 4,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 5,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/estrategias-de-regulacion-emocional/"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/mx/fundamentos/regulacion-emocional"
+    },
+    {
+     "pos": 7,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/autorregulacion/"
+    },
+    {
+     "pos": 8,
+     "dominio": "dspace.uazuay.edu.ec",
+     "tipo": "académico",
+     "ruta": "/bitstream/datos/16624/1/22344.pdf"
+    },
+    {
+     "pos": 9,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 10,
+     "dominio": "ru.dgb.unam.mx",
+     "tipo": "académico",
+     "ruta": "/bitstream/20.500.14330/TES01000826458/3/0826458.pdf"
+    }
+   ]
+  },
+  {
+   "consulta": "línea Aquí Estoy Colegio de Profesionales en Psicología de Costa Rica apoyo emocional",
+   "hora_utc": "2026-12-03T11:12:59.319Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 13,
+   "por_tipo": {
+    "otro": 8,
+    "institucional": 2,
+    "académico": 2,
+    "medio": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "chat.findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/organizations/linea-aqui-estoy-del-colegio-de-profesionales-en-psicologia"
+    },
+    {
+     "pos": 2,
+     "dominio": "devmep.mep.go.cr",
+     "tipo": "institucional",
+     "ruta": "/sites/default/files/2025-06/GuiaSaludMental.pdf"
+    },
+    {
+     "pos": 3,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/es-419/countries/cr/topics/supporting-others"
+    },
+    {
+     "pos": 4,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/es-ES/countries/cr/topics/trauma-ptsd"
+    },
+    {
+     "pos": 5,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/es-419/countries/cr/topics/physical-illness"
+    },
+    {
+     "pos": 6,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/es-419/countries/cr/topics/school-work"
+    },
+    {
+     "pos": 7,
+     "dominio": "formatos.inamu.go.cr",
+     "tipo": "institucional",
+     "ruta": "/SIDOC/archivosPeriodicosNacionales/INAMU-PNA0000144531.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/pt-PT/countries/cr/topics/supporting-others"
+    },
+    {
+     "pos": 9,
+     "dominio": "obs.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf"
+    },
+    {
+     "pos": 10,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/pt-PT/countries/cr/topics/physical-illness"
+    },
+    {
+     "pos": 11,
+     "dominio": "utn.ac.cr",
+     "tipo": "académico",
+     "ruta": "/sites/default/files/Tipo%20de%20servicio.pdf"
+    },
+    {
+     "pos": 12,
+     "dominio": "teletica.com",
+     "tipo": "medio",
+     "ruta": "/entrevistas/la-batalla-emocional-de-los-jovenes-costarricenses-como-ayuda-la-linea-aqui-estoy_379799"
+    },
+    {
+     "pos": 13,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/es-ES/countries/cr"
+    }
+   ]
+  },
+  {
+   "consulta": "autocompasión qué es ejercicios psicología",
+   "hora_utc": "2026-12-03T11:12:59.584Z",
+   "proposito": "SERP",
+   "resultados": 19,
+   "por_tipo": {
+    "artículo de divulgación": 17,
+    "académico": 1,
+    "medio": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/-que-es-la-autocompasion-/"
+    },
+    {
+     "pos": 2,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/como-practicar-la-autocompasion/"
+    },
+    {
+     "pos": 3,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/autocompasion-consciente/"
+    },
+    {
+     "pos": 4,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 5,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/hojas-de-ejercicios-de-autocompasion/"
+    },
+    {
+     "pos": 6,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 7,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 8,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/self-compassion-exercises-worksheets/"
+    },
+    {
+     "pos": 9,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 10,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/what-is-self-compassion/"
+    },
+    {
+     "pos": 11,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 12,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 13,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/"
+    },
+    {
+     "pos": 14,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/autocompasion-no-es-tenerse-pena-uno-mismo"
+    },
+    {
+     "pos": 15,
+     "dominio": "psicologiaymente.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/psicologia/autocompasion"
+    },
+    {
+     "pos": 16,
+     "dominio": "repositorio.comillas.edu",
+     "tipo": "académico",
+     "ruta": "/rest/bitstreams/432223/retrieve"
+    },
+    {
+     "pos": 17,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/autocompasion-amor-propio/"
+    },
+    {
+     "pos": 18,
+     "dominio": "montevideo.com.uy",
+     "tipo": "medio",
+     "ruta": "/Modo-saludable/Como-dejar-de-ser-tan-duro-contigo-mismo-uc925714"
+    },
+    {
+     "pos": 19,
+     "dominio": "positivepsychology.com",
+     "tipo": "artículo de divulgación",
+     "ruta": "/es/libros-de-autocompasion/"
+    }
+   ]
+  },
+  {
+   "consulta": "línea Aquí Estoy 800 2737869 Colegio de Profesionales en Psicología",
+   "hora_utc": "2026-12-03T11:13:11.654Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 10,
+   "por_tipo": {
+    "otro": 9,
+    "académico": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/"
+    },
+    {
+     "pos": 2,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/llamada-a-la-linea-de-atencion-aqui-estoy-ahora-es-gratuita/"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/comision/centros-de-atencion-psicologica-de-universidades-publicas-y-privadas/"
+    },
+    {
+     "pos": 4,
+     "dominio": "obs.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf"
+    },
+    {
+     "pos": 5,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/cierre-de-oficinas-semana-santa-2026/"
+    },
+    {
+     "pos": 6,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/cierre-de-oficinas-1-de-mayo-2026/"
+    },
+    {
+     "pos": 7,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/cierre-de-oficinas-15-de-setiembre-2025/"
+    },
+    {
+     "pos": 8,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/consulta-nacional-personas-adolescentes-y-jovenes-quieren-hablar-de-salud-mental-en-las-familias-y-en-los-centros-educativos/"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/campana-sanamente-brinda-herramientas-gratuitas-a-la-poblacion-para-que-nutra-su-salud-mental/"
+    },
+    {
+     "pos": 10,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/lo-que-las-ninas-ninos-y-personas-adolescentes-aprenden-en-casa-tambien-les-alimenta/"
+    }
+   ]
+  },
+  {
+   "consulta": "Colegio de Profesionales en Psicología de Costa Rica línea de apoyo emocional gratuita horario",
+   "hora_utc": "2026-12-03T11:13:13.852Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 9,
+   "por_tipo": {
+    "académico": 1,
+    "otro": 5,
+    "medio": 2,
+    "institucional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "obs.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf"
+    },
+    {
+     "pos": 2,
+     "dominio": "findahelpline.com",
+     "tipo": "otro",
+     "ruta": "/organizations/linea-aqui-estoy-del-colegio-de-profesionales-en-psicologia"
+    },
+    {
+     "pos": 3,
+     "dominio": "nacion.com",
+     "tipo": "medio",
+     "ruta": "/revista-perfil/bienestar/colegio-de-profesionales-en-psicologia-lanza/AZSXXIRMURGIFKQZJQMRGSKEYE/story/"
+    },
+    {
+     "pos": 4,
+     "dominio": "mep.go.cr",
+     "tipo": "institucional",
+     "ruta": "/sites/default/files/2025-06/GuiaSaludMental.pdf"
+    },
+    {
+     "pos": 5,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/linea-amplia-horario-de-atencion-aqui-estoy-tambien-los-sabados/"
+    },
+    {
+     "pos": 6,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/"
+    },
+    {
+     "pos": 7,
+     "dominio": "actualidadcr.com",
+     "tipo": "medio",
+     "ruta": "/tiktok-y-la-facultad-de-psicologia-permiten-el-acceso-gratuito-a-la-linea-de-apoyo-emocional-en-costa-rica-actualidad-cr/"
+    },
+    {
+     "pos": 8,
+     "dominio": "costaricaconsejos.com",
+     "tipo": "otro",
+     "ruta": "/psiquiatras-gratis-en-costa-rica/"
+    },
+    {
+     "pos": 9,
+     "dominio": "giorsalud.com",
+     "tipo": "otro",
+     "ruta": "/lineas-ayuda-salud-mental"
+    }
+   ]
+  },
+  {
+   "consulta": "Clínica Casa Bienestar psicología San José Costa Rica",
+   "hora_utc": "2026-12-03T11:16:09.581Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 16,
+   "por_tipo": {
+    "perfil de directorio": 8,
+    "listado de directorio": 1,
+    "ranking o listado de directorio": 5,
+    "otro": 1,
+    "red profesional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/clinica-casa-bienestar-san-jose-sj/1527956"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/san-jose"
+    },
+    {
+     "pos": 3,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-jose"
+    },
+    {
+     "pos": 5,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 6,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-costa-rica"
+    },
+    {
+     "pos": 7,
+     "dominio": "clinicabiblica.com",
+     "tipo": "otro",
+     "ruta": "/en/psychology"
+    },
+    {
+     "pos": 8,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/adriana-l-cortes-1416518"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-san-isidro-costa-rica"
+    },
+    {
+     "pos": 12,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-adicciones-san-jose"
+    },
+    {
+     "pos": 13,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 14,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 15,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-jose"
+    },
+    {
+     "pos": 16,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "Pamela Villalobos psicóloga Barva Heredia imagen corporal sitio web",
+   "hora_utc": "2026-12-03T11:16:10.318Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 20,
+   "por_tipo": {
+    "perfil de directorio": 12,
+    "listado de directorio": 5,
+    "académico": 3
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/dra-pamela-villalobos-psicologa-barva-he/1622662"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/he/barva"
+    },
+    {
+     "pos": 3,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/he/san-pablo"
+    },
+    {
+     "pos": 4,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/Documentos/Curriculum/mariettavillalobos.pdf"
+    },
+    {
+     "pos": 5,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 8,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/CURRICULUM_GABRIELA_GARRO_S_agosto_2024.pdf"
+    },
+    {
+     "pos": 10,
+     "dominio": "psico.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/images/Documentos/Curriculum/Ledezma.pdf"
+    },
+    {
+     "pos": 11,
+     "dominio": "hulihealth.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/es/doctor/sofia-villalobos-cordoba"
+    },
+    {
+     "pos": 12,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 13,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/he/heredia"
+    },
+    {
+     "pos": 14,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/heredia"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/sabanilla"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 17,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 18,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 19,
+     "dominio": "doctoralia.cl",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 20,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    }
+   ]
+  },
+  {
+   "consulta": "plataforma terapia psicológica en línea Costa Rica agendar psicólogo online",
+   "hora_utc": "2026-12-03T11:16:11.491Z",
+   "proposito": "SERP",
+   "resultados": 19,
+   "por_tipo": {
+    "ranking o listado de directorio": 13,
+    "listado de directorio": 3,
+    "perfil de directorio": 2,
+    "otro": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-online-costa-rica"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/ca/cartago"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-heredia"
+    },
+    {
+     "pos": 4,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela"
+    },
+    {
+     "pos": 5,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-costa-rica"
+    },
+    {
+     "pos": 6,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-alajuela"
+    },
+    {
+     "pos": 7,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-pablo"
+    },
+    {
+     "pos": 8,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-depresion-san-jose-costa-rica"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela-2"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/al/alajuela"
+    },
+    {
+     "pos": 12,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/cartago"
+    },
+    {
+     "pos": 13,
+     "dominio": "form.jotform.com",
+     "tipo": "otro",
+     "ruta": "/241713456646359"
+    },
+    {
+     "pos": 14,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/san-jose"
+    },
+    {
+     "pos": 15,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rodeito"
+    },
+    {
+     "pos": 16,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/alajuela-3"
+    },
+    {
+     "pos": 17,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/pu/guanacaste"
+    },
+    {
+     "pos": 18,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "/cr/psicologos/dra-pamela-villalobos-psicologa-barva-he/1622662"
+    },
+    {
+     "pos": 19,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/guacima"
+    }
+   ]
+  },
+  {
+   "consulta": "\"Psicología a tu alcance\" Priscilla Wille Costa Rica",
+   "hora_utc": "2026-12-03T11:16:11.688Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 19,
+   "por_tipo": {
+    "perfil de directorio": 6,
+    "listado de directorio": 1,
+    "académico": 3,
+    "red profesional": 8,
+    "institucional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 2,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 3,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 4,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 5,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/rohrmoser"
+    },
+    {
+     "pos": 6,
+     "dominio": "repositorio.so.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/~ciencias_sociales/Psicologia/2023/San%20Ram%c3%b3n%20/I%20Ciclo%202023/Programa%20PS-1076%20Cl%c3%adnica%20Cognitivo%20Conductual%20-%20I%202023.pdf"
+    },
+    {
+     "pos": 7,
+     "dominio": "obs.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/wp-content/uploads/2024/12/Manual-En-Contacto-Con-Vos.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/gracielagonzalezc/es"
+    },
+    {
+     "pos": 9,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/adriana-l-cortes-1416518"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/venturamonica"
+    },
+    {
+     "pos": 12,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 13,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/marjorie-salas-8aa3992a7"
+    },
+    {
+     "pos": 14,
+     "dominio": "tse.go.cr",
+     "tipo": "institucional",
+     "ruta": "/fichas/static/6408d47d1aa9eb02a236df84d0fe0cae/109120252.pdf"
+    },
+    {
+     "pos": 15,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/marilynramirezthames"
+    },
+    {
+     "pos": 16,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/msc-alice-ramirez-victor-06831434"
+    },
+    {
+     "pos": 17,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/karol-chac%C3%B3n-coto"
+    },
+    {
+     "pos": 18,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/marcela-aguilar-51746b6a"
+    },
+    {
+     "pos": 19,
+     "dominio": "repositorio.so.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/~ciencias_sociales/Psicologia/2022/San%20Ram%c3%b3n%20/I%20Ciclo%202022/PS2028%20-%20M%c3%b3dulo%20de%20la%20Psicolog%c3%ada%20de%20la%20Salud%20I.pdf"
+    }
+   ]
+  },
+  {
+   "consulta": "hospital privado Costa Rica servicio de psicología consulta psicológica adultos Clínica Bíblica Metropolitano CIMA",
+   "hora_utc": "2026-12-03T11:17:09.126Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 19,
+   "por_tipo": {
+    "otro": 3,
+    "red profesional": 1,
+    "institucional": 1,
+    "perfil de directorio": 9,
+    "ranking o listado de directorio": 3,
+    "listado de directorio": 2
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "clinicabiblica.com",
+     "tipo": "otro",
+     "ruta": "/en/psychology"
+    },
+    {
+     "pos": 2,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/adriana-l-cortes-1416518"
+    },
+    {
+     "pos": 3,
+     "dominio": "tse.go.cr",
+     "tipo": "institucional",
+     "ruta": "/fichas/static/6408d47d1aa9eb02a236df84d0fe0cae/109120252.pdf"
+    },
+    {
+     "pos": 4,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 5,
+     "dominio": "desarrollo.clinicabiblica.com",
+     "tipo": "otro",
+     "ruta": "/en/psychology"
+    },
+    {
+     "pos": 6,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 7,
+     "dominio": "hulihealth.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 8,
+     "dominio": "hulihealth.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 9,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/puerto-jimenez"
+    },
+    {
+     "pos": 10,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 11,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/rankings/mejores-psicologos-costa-rica"
+    },
+    {
+     "pos": 12,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/escazu"
+    },
+    {
+     "pos": 13,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 14,
+     "dominio": "psicologiaymente.com",
+     "tipo": "ranking o listado de directorio",
+     "ruta": "/directorio/cr/guacima"
+    },
+    {
+     "pos": 15,
+     "dominio": "psychologytoday.com",
+     "tipo": "listado de directorio",
+     "ruta": "/cr/psicologos/sj/mora"
+    },
+    {
+     "pos": 16,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 17,
+     "dominio": "psicologiaymente.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 18,
+     "dominio": "psychologytoday.com",
+     "tipo": "perfil de directorio",
+     "ruta": "<perfil individual>"
+    },
+    {
+     "pos": 19,
+     "dominio": "es.slideshare.net",
+     "tipo": "otro",
+     "ruta": "/rebecu"
+    }
+   ]
+  },
+  {
+   "consulta": "WHO Preventing suicide a resource for media professionals 2023 update",
+   "hora_utc": "2026-12-03T11:19:21.494Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 17,
+   "por_tipo": {
+    "institucional": 10,
+    "otro": 7
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "paho.org",
+     "tipo": "institucional",
+     "ruta": "/en/documents/preventing-suicide-resource-media-professionals-update-2023"
+    },
+    {
+     "pos": 2,
+     "dominio": "who.int",
+     "tipo": "institucional",
+     "ruta": "/europe/publications/i/item/9789240076846"
+    },
+    {
+     "pos": 3,
+     "dominio": "who.int",
+     "tipo": "institucional",
+     "ruta": "/ukraine/publications/i/item/9789240076846"
+    },
+    {
+     "pos": 4,
+     "dominio": "who.int",
+     "tipo": "institucional",
+     "ruta": "/publications/i/item/9789240076846"
+    },
+    {
+     "pos": 5,
+     "dominio": "paho.org",
+     "tipo": "institucional",
+     "ruta": "/en/node/92857"
+    },
+    {
+     "pos": 6,
+     "dominio": "paho.org",
+     "tipo": "institucional",
+     "ruta": "/node/92857"
+    },
+    {
+     "pos": 7,
+     "dominio": "iris.who.int",
+     "tipo": "institucional",
+     "ruta": "/items/c01ac909-7b06-439c-9729-e804b4b8b18c"
+    },
+    {
+     "pos": 8,
+     "dominio": "who.int",
+     "tipo": "institucional",
+     "ruta": "/news/item/12-09-2023-who-launches-new-resources-on-prevention-and-decriminalization-of-suicide"
+    },
+    {
+     "pos": 9,
+     "dominio": "hse.ie",
+     "tipo": "otro",
+     "ruta": "/eng/services/list/4/mental-health-services/connecting-for-life/publications/who-preventing-suicide-a-resource-for-media-professionals.html"
+    },
+    {
+     "pos": 10,
+     "dominio": "hse.ie",
+     "tipo": "otro",
+     "ruta": "/eng/services/list/4/mental-health-services/connecting-for-life/publications/9789240076846-eng.pdf"
+    },
+    {
+     "pos": 11,
+     "dominio": "suicidology.org",
+     "tipo": "otro",
+     "ruta": "/media/"
+    },
+    {
+     "pos": 12,
+     "dominio": "emro.who.int",
+     "tipo": "institucional",
+     "ruta": "/mnh/publications/suicide.html"
+    },
+    {
+     "pos": 13,
+     "dominio": "mhlw.go.jp",
+     "tipo": "otro",
+     "ruta": "/content/001236152.pdf"
+    },
+    {
+     "pos": 14,
+     "dominio": "news.ki.se",
+     "tipo": "otro",
+     "ruta": "/who-launches-resources-on-responsible-media-reporting-and-decriminalization-of-suicide"
+    },
+    {
+     "pos": 15,
+     "dominio": "iasp.info",
+     "tipo": "otro",
+     "ruta": "/"
+    },
+    {
+     "pos": 16,
+     "dominio": "csrp.hku.hk",
+     "tipo": "otro",
+     "ruta": "/responsible-reporting-on-suicide/"
+    },
+    {
+     "pos": 17,
+     "dominio": "who.int",
+     "tipo": "institucional",
+     "ruta": "/initiatives/live-life-initiative-for-suicide-prevention/interact-with-media-for-responsible-reporting-of-suicide"
+    }
+   ]
+  },
+  {
+   "consulta": "Código de Ética Deontológico Colegio de Profesionales en Psicología de Costa Rica publicidad testimonios",
+   "hora_utc": "2026-12-03T11:19:23.235Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 17,
+   "por_tipo": {
+    "académico": 7,
+    "otro": 4,
+    "institucional": 5,
+    "red profesional": 1
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "inif.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/wp-content/uploads/2022/05/Vol.%20XXXIV/No.82/Colegio%20profesional%20de%20psicologia%20de%20costa%20rica.pdf"
+    },
+    {
+     "pos": 2,
+     "dominio": "psicologiacr.com",
+     "tipo": "otro",
+     "ruta": "/wp-content/uploads/2017/05/RE-F-002_Codigo_de_etica_CPPCR.pdf"
+    },
+    {
+     "pos": 3,
+     "dominio": "transparencia.gob.sv",
+     "tipo": "institucional",
+     "ruta": "/institutions/ansp/documents/449653/download"
+    },
+    {
+     "pos": 4,
+     "dominio": "redalyc.org",
+     "tipo": "académico",
+     "ruta": "/pdf/440/44013961007.pdf"
+    },
+    {
+     "pos": 5,
+     "dominio": "facso.uchile.cl",
+     "tipo": "otro",
+     "ruta": "/dam/jcr:469ed1d2-b7d3-463d-b358-af357dd7f6b6/codigo_de_etica%20Psicologos%20Chile%201996.pdf"
+    },
+    {
+     "pos": 6,
+     "dominio": "cr.linkedin.com",
+     "tipo": "red profesional",
+     "ruta": "/in/irenegilsalazar"
+    },
+    {
+     "pos": 7,
+     "dominio": "uprm.edu",
+     "tipo": "académico",
+     "ruta": "/dcsp/wp-content/uploads/sites/159/2020/06/codigo_etica_appr.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "transparencia.gob.sv",
+     "tipo": "institucional",
+     "ruta": "/institutions/cssp/documents/606931/download"
+    },
+    {
+     "pos": 9,
+     "dominio": "cpocr.org",
+     "tipo": "otro",
+     "ruta": "/wp-content/uploads/2023/08/CODIGO%20DE%20ETICA-2023.pdf"
+    },
+    {
+     "pos": 10,
+     "dominio": "transparencia.gob.sv",
+     "tipo": "institucional",
+     "ruta": "/institutions/cssp/documents/445655/download"
+    },
+    {
+     "pos": 11,
+     "dominio": "ciberpsicologia.unam.mx",
+     "tipo": "académico",
+     "ruta": "/SimuladoresLevyc/etico.pdf"
+    },
+    {
+     "pos": 12,
+     "dominio": "archivodigital.go.cr",
+     "tipo": "institucional",
+     "ruta": "/uploads/r/archivo-nacional/d/e/8/de8953f50acc150e0334be83163bfffcdba6e1dfda16349777cdbf4c712481a4/000872.pdf"
+    },
+    {
+     "pos": 13,
+     "dominio": "bufetedecostarica.com",
+     "tipo": "otro",
+     "ruta": "/tema/codigo-de-etica-psicologos/"
+    },
+    {
+     "pos": 14,
+     "dominio": "archivodigital.go.cr",
+     "tipo": "institucional",
+     "ruta": "/uploads/r/archivo-nacional/3/c/e/3ceb4e7055a14278d86b8e44644411c355413b371621d964699987f13e93cb53/000934.pdf"
+    },
+    {
+     "pos": 15,
+     "dominio": "bvs-psi.mdp.edu.ar",
+     "tipo": "académico",
+     "ruta": "/wp-content/uploads/2024/07/cba_psico.pdf"
+    },
+    {
+     "pos": 16,
+     "dominio": "core.ac.uk",
+     "tipo": "académico",
+     "ruta": "/download/61897755.pdf"
+    },
+    {
+     "pos": 17,
+     "dominio": "inif.ucr.ac.cr",
+     "tipo": "académico",
+     "ruta": "/wp-content/uploads/2022/05/Vol.%20XXXIV/No.82/Colegio%20de%20trabajadores%20sociales%20de%20costa%20rica.pdf"
+    }
+   ]
+  },
+  {
+   "consulta": "Ley 8968 protección de la persona frente al tratamiento de sus datos personales texto PRODHAB datos sensibles salud",
+   "hora_utc": "2026-12-03T11:19:24.623Z",
+   "proposito": "verificación de referencia o de competidor",
+   "resultados": 19,
+   "por_tipo": {
+    "institucional": 6,
+    "otro": 10,
+    "académico": 3
+   },
+   "items": [
+    {
+     "pos": 1,
+     "dominio": "micitt.go.cr",
+     "tipo": "institucional",
+     "ruta": "/sites/default/files/marco_juridico_legal/08.%20Ley%20n.%C2%B0%208968%20Ley%20de%20Protecci%C3%B3n%20de%20la%20Persona%20frente%20al%20tratamiento%20de%20sus%20datos%20personales..pdf"
+    },
+    {
+     "pos": 2,
+     "dominio": "bcn.cl",
+     "tipo": "otro",
+     "ruta": "/leychile/navegar"
+    },
+    {
+     "pos": 3,
+     "dominio": "archivonacional.go.cr",
+     "tipo": "institucional",
+     "ruta": "/web/normativa/ley8968.docx"
+    },
+    {
+     "pos": 4,
+     "dominio": "bcn.cl",
+     "tipo": "otro",
+     "ruta": "/leychile/navegar"
+    },
+    {
+     "pos": 5,
+     "dominio": "refworld.org",
+     "tipo": "otro",
+     "ruta": "/sites/default/files/2025-01/14871.pdf"
+    },
+    {
+     "pos": 6,
+     "dominio": "bcn.cl",
+     "tipo": "otro",
+     "ruta": "/leychile/navegar"
+    },
+    {
+     "pos": 7,
+     "dominio": "diariooficial.interior.gob.cl",
+     "tipo": "institucional",
+     "ruta": "/publicaciones/2024/12/13/44023/01/2583630.pdf"
+    },
+    {
+     "pos": 8,
+     "dominio": "cij.poder-judicial.go.cr",
+     "tipo": "institucional",
+     "ruta": "/media/k2/attachments/Revista_Jurisprudencia_de_Datos.pdf"
+    },
+    {
+     "pos": 9,
+     "dominio": "argentina.gob.ar",
+     "tipo": "institucional",
+     "ruta": "/sites/default/files/proyecto_de_ley_de_proteccion_de_datos_personales_-_febrero_2023.pdf"
+    },
+    {
+     "pos": 10,
+     "dominio": "nuevo.leychile.cl",
+     "tipo": "otro",
+     "ruta": "/navegar"
+    },
+    {
+     "pos": 11,
+     "dominio": "proyectos.conare.ac.cr",
+     "tipo": "académico",
+     "ruta": "/asamblea/23097%20TEXTO%20ACTUALIZADO.pdf"
+    },
+    {
+     "pos": 12,
+     "dominio": "ey.com",
+     "tipo": "otro",
+     "ruta": "/content/dam/ey-unified-site/ey-com/latam/insights/law/documents/ey-guia-consulta-rapida-proteccion-de-datos-personales-latam-2023.pdf"
+    },
+    {
+     "pos": 13,
+     "dominio": "ey.com",
+     "tipo": "otro",
+     "ruta": "/content/dam/ey-unified-site/ey-com/latam/insights/law/documents/ey-guia-consulta-rapida-proteccion-de-datos-personales-latam-2025.pdf"
+    },
+    {
+     "pos": 14,
+     "dominio": "bioethics.miami.edu",
+     "tipo": "académico",
+     "ruta": "/_assets/pdf/international/pan-american-bioethics-initiative/latam-privacy/country-tables/peru-link-to-law.pdf"
+    },
+    {
+     "pos": 15,
+     "dominio": "transparencia.gob.sv",
+     "tipo": "institucional",
+     "ruta": "/institutions/rree/documents/612394/download"
+    },
+    {
+     "pos": 16,
+     "dominio": "procuraduria.utpl.edu.ec",
+     "tipo": "académico",
+     "ruta": "/sitios/documentos/NormativasPublicas/Ley%20de%20Org%C3%A1nica%20de%20Protecci%C3%B3n%20de%20Datos.pdf"
+    },
+    {
+     "pos": 17,
+     "dominio": "faolex.fao.org",
+     "tipo": "otro",
+     "ruta": "/docs/pdf/ecu213345.pdf"
+    },
+    {
+     "pos": 18,
+     "dominio": "gub.uy",
+     "tipo": "otro",
+     "ruta": "/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/guia-implementacion-del-mcu-50/proteccion-datos-personales/pd1-principio"
+    },
+    {
+     "pos": 19,
+     "dominio": "colegiomedico.cl",
+     "tipo": "otro",
+     "ruta": "/wp-content/uploads/2026/04/Proteccion-de-datos-en-el-sector-salud.pdf"
+    }
+   ]
+  }
+ ]
+}

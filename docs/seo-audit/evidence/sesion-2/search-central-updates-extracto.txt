@@ -1,0 +1,45 @@
+# Extracto del registro de cambios de Google Search Central — consultado el 2026-12-03
+# URL: https://developers.google.com/search/updates?hl=en (contenido de Google bajo licencia CC BY 4.0)
+# Entradas usadas en la Sesión 2, copiadas tal cual del texto extraído de la página:
+December 2
+## Consolidated the AI features documentation into the AI optimization guide
+What : Removed the AI features and your website page, which now redirects to the
+AI optimization guide .
+We also updated the AI optimization guide with a
+section about controlling how your content appears in generative AI features ,
+links to our guidance on
+attribution and factuality in Search generative AI features ,
+and information about identifying Search traffic in your own web analytics.
+Why : The AI features page was mostly outdated and duplicated the AI optimization
+guide.
+--
+June 15
+## Clarifying guidance on llms.txt files
+What : Added a note to the AI optimization guide clarifying Google Search's usage of llms.txt files.
+Why : To address questions from the community and clarify that while these files
+aren't needed for Google Search (and won't negatively or positively impact your
+visibility or rankings), it's fine if you want to maintain these files for other services or
+systems that use them.
+## Removing documentation for the FAQ rich result feature
+What : Removed documentation for the FAQ rich result feature .
+Why : The FAQ rich result feature is no longer shown in Google Search results, as announced in the changelog entry in May 2026 .
+--
+May 8
+## Deprecating the FAQ rich result feature
+What : Added a deprecation notice to the FAQ rich result documentation .
+Why : This feature will no longer appear in Google Search starting May 7, 2026.
+--
+January 22
+## Updating feature availability of breadcrumb markup
+What : Added a feature availability
+section to the breadcrumb documentation to state that they only appear on desktop search
+results, not mobile.
+Why : Because of how breadcrumbs get truncated on smaller screens, we've found this
+feature isn't as useful to people who are searching on mobile. Breadcrumbs will continue
+to appear on desktop search results. Learn more in our blog post .
+--
+July 24
+## Added a new review snippet guideline
+What : Added a new guideline to the review snippet documentation
+about fake and undisclosed incentivized reviews.
+--

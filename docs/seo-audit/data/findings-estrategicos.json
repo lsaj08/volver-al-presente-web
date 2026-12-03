@@ -1,0 +1,821 @@
+[
+  {
+    "id": "SEO-S-001",
+    "titulo": "No hay datos de Search Console ni evidencia de que la propiedad esté verificada",
+    "severidad": "P2",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "Medición",
+    "evidencia": [
+      "`inputs/gsc/` solo contiene `gsc-notas.md`, sin cifras; faltan las 7 exportaciones.",
+      "`gsc-notas.md`: no hay registro TXT `google-site-verification` en el DNS, ni meta de verificación, ni archivo `google*.html`."
+    ],
+    "urls_afectadas": [
+      "Todo el sitio"
+    ],
+    "ubicacion": [
+      "Search Console (propiedad `psicomarcelazamora.com`)",
+      "DNS en Squarespace"
+    ],
+    "comportamiento_actual": "No se conocen las consultas, las impresiones, el estado de indexación ni los Core Web Vitals de campo. Toda la priorización de esta sesión es cualitativa.",
+    "comportamiento_esperado": "La propiedad de dominio está verificada, el sitemap enviado y se exportan los datos cada mes.",
+    "causa_raiz": "La propiedad no se verificó, o se verificó con un método que no se ve desde fuera y nadie tiene el acceso a mano.",
+    "impacto_seo": "No impide indexar, pero sin datos no se puede medir nada de este plan ni repriorizar las keywords. Además, sin Search Console no se puede incluir el sitio en «Search generative AI features», requisito para aparecer en las funciones de IA.",
+    "recomendacion": "Verificar la propiedad de dominio con un registro TXT en el DNS de Squarespace, enviar `https://psicomarcelazamora.com/sitemap.xml` y hacer las exportaciones de la lista al final de `18-medicion.md`.",
+    "alternativas": "Una propiedad de prefijo de URL verificada con una meta etiqueta. Requiere un cambio en el código y no cubre otras variantes del dominio.",
+    "riesgo_implementacion": "Muy bajo: un registro TXT no afecta al sitio.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "`nslookup -type=TXT psicomarcelazamora.com` muestra un valor `google-site-verification=…`, o hay una captura de la propiedad verificada en `inputs/gsc/`.",
+      "Las 7 exportaciones de `18-medicion.md` están en `inputs/gsc/` y `gsc-notas.md` ya no dice «Desconocido» en verificación y sitemaps."
+    ],
+    "referencia_oficial": [
+      "https://support.google.com/webmasters/answer/9008080?hl=en",
+      "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+    ],
+    "clasificacion": "Recomendación oficial",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-001"
+    ],
+    "documento": "`18-medicion.md`"
+  },
+  {
+    "id": "SEO-S-002",
+    "titulo": "La página de depresión menciona la ideación suicida sin decir adónde pedir ayuda, y el sitio no tiene línea de crisis",
+    "severidad": "P1",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "E-E-A-T/YMYL",
+    "evidencia": [
+      "`src/data/content.js:495`: «Alerta: ideas de no valer o de no querer vivir.», en la lista «¿Es para vos?» de `/terapia-depresion`.",
+      "`src/pages/AvisoLegal.jsx:22-26`: recomienda atención inmediata «por los canales de salud correspondientes», sin ningún número.",
+      "`evidence/sesion-2/lineas-crisis.txt`: 9-1-1 y la línea Aquí Estoy del CPPCR (800-2737869), según el directorio de la UCR de mayo de 2026."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/terapia-depresion",
+      "https://psicomarcelazamora.com/terapia-trauma",
+      "https://psicomarcelazamora.com/terapia-ansiedad",
+      "https://psicomarcelazamora.com/aviso-legal"
+    ],
+    "ubicacion": [
+      "`/terapia-depresion`, sección «¿Es para vos?»",
+      "Aviso legal",
+      "Footer de todo el sitio"
+    ],
+    "comportamiento_actual": "Una persona en riesgo puede llegar a la página que nombra su situación y no encontrar ningún recurso de ayuda inmediata. El único canal visible es WhatsApp, que no es un canal de emergencia.",
+    "comportamiento_esperado": "Un bloque breve con el 9-1-1 y la línea Aquí Estoy (con su horario) junto a la señal de alerta, en las páginas de trauma y ansiedad, en el aviso legal y como enlace en el footer.",
+    "causa_raiz": "El contenido clínico del Word se publicó sin una revisión de seguridad que agregara los recursos de crisis.",
+    "impacto_seo": "Ante todo es un riesgo para las personas usuarias. En términos de búsqueda, es la señal de confianza más visible que le falta a una página YMYL: Google pide más confianza en los temas que afectan la salud.",
+    "recomendacion": "Publicar el bloque propuesto en `12-eeat-ymyl.md`, sección 6, aprobado por la profesional (D-13), y reverificar el número con el CPPCR antes de publicarlo. Sin describir métodos ni usar lenguaje sensacionalista, como pide la guía de la OMS.",
+    "alternativas": "Si se prefiere no cambiar el footer, un enlace «Ayuda en crisis» dentro de cada servicio. El bloque en `/terapia-depresion` no tiene alternativa.",
+    "riesgo_implementacion": "Bajo. Cambia el diseño del footer y de una sección: requiere aprobación de diseño (AGENTS.md). Hay que revisar el número una vez al año.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "`curl -s https://psicomarcelazamora.com/terapia-depresion | grep -c '800-2737869'` → `1` o más, y lo mismo con `9-1-1`.",
+      "El footer de todas las páginas enlaza a la ayuda en crisis: `grep -L 'Ayuda en crisis' dist/index.html dist/*/index.html` no devuelve nada (con el texto que se apruebe en D-13).",
+      "`check-seo.mjs` falla si `/terapia-depresion` no contiene el número (IMP-009)."
+    ],
+    "referencia_oficial": [
+      "https://www.who.int/publications/i/item/9789240076846",
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-016",
+      "IMP-009"
+    ],
+    "documento": "`12-eeat-ymyl.md`, sección 6"
+  },
+  {
+    "id": "SEO-S-003",
+    "titulo": "La identificación profesional está incompleta (art. 43 del Código de Ética) y la entidad «Marcela Zamora» es ambigua",
+    "severidad": "P1",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "E-E-A-T/YMYL",
+    "evidencia": [
+      "`src/data/content.js:212`: «Código 10195», sin decir de qué colegio. El nombre publicado es «Marcela Zamora», sin apellido completo.",
+      "`evidence/sesion-2/codigo-etica-cppcr.txt`, art. 43: la publicidad de servicios debe indicar el nombre completo, el código profesional y el grado o la especialidad inscrita.",
+      "`evidence/sesion-2/serp-observaciones.md`: el sitio no aparece ni buscando la marca ni el dominio. Buscando el nombre con «psicóloga», el único resultado que coincide es el perfil de Huli; el resto son psicólogas de Chile y Colombia que comparten el nombre o el apellido. Con el nombre completo aparece una documentalista homónima con página en Wikipedia.",
+      "`evidence/sesion-2/huli-perfil.txt`: el único perfil externo que coincidía (Huli) responde 301."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/sobre-mi",
+      "https://psicomarcelazamora.com/"
+    ],
+    "ubicacion": [
+      "`/sobre-mi`, «Formación y habilitaciones»",
+      "JSON-LD Person `#marcela-zamora`"
+    ],
+    "comportamiento_actual": "Ni una persona ni Google pueden confirmar desde el sitio que es una psicóloga colegiada en el CPPCR, ni distinguirla de sus homónimas.",
+    "comportamiento_esperado": "El nombre completo aprobado, «código 10195 del Colegio de Profesionales en Psicología de Costa Rica» visible en Sobre mí, y los mismos datos en el JSON-LD (`identifier` y `memberOf`) y en los perfiles externos.",
+    "causa_raiz": "El Word no incluye estos datos y el sitio los publicó tal cual.",
+    "impacto_seo": "Confianza en un tema YMYL y desambiguación de la entidad. También es una obligación deontológica, no solo de SEO.",
+    "recomendacion": "Con D-01 y D-02 resueltos, actualizar `content.js:212` y la Person del JSON-LD (`14-datos-estructurados-y-entidades.md`). Si el CPPCR tiene consulta de colegiados en línea, enlazarla.",
+    "alternativas": "Si la profesional no quiere publicar los dos apellidos, al menos el código con el nombre del Colegio; el art. 43 sigue pidiendo el nombre completo.",
+    "riesgo_implementacion": "Muy bajo.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "`curl -s https://psicomarcelazamora.com/sobre-mi | grep -c 'Colegio de Profesionales en Psicología'` → `1` o más.",
+      "El JSON-LD de la home tiene `\"membershipNumber\":\"10195\"` y el `name` aprobado en la Person."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en",
+      "https://psicologiacr.com/wp-content/uploads/2017/05/RE-F-002_Codigo_de_etica_CPPCR.pdf"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-017",
+      "IMP-021"
+    ],
+    "documento": "`12-eeat-ymyl.md`, sección 1"
+  },
+  {
+    "id": "SEO-S-004",
+    "titulo": "Los servicios no tienen firma, fecha ni fuentes, y 9 afirmaciones clínicas necesitan fuente o una redacción sin promesas",
+    "severidad": "P2",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "E-E-A-T/YMYL",
+    "evidencia": [
+      "`12-eeat-ymyl.md`, sección 4: 16 afirmaciones revisadas, con su archivo y línea. Por ejemplo, `content.js:517-518` (medicación), `content.js:350` (enfoques para trauma) y `content.js:164` («herramientas que funcionan»).",
+      "`src/components/ServiceDetailPage.jsx`: la plantilla no tiene ningún elemento de autoría ni de fecha."
+    ],
+    "urls_afectadas": [
+      "Las 6 páginas de servicio"
+    ],
+    "ubicacion": [
+      "Plantilla de servicio: secciones «Cómo se trabaja», «Impacto» y FAQ"
+    ],
+    "comportamiento_actual": "No se ve quién escribió el contenido, cuándo se revisó ni en qué se basan sus afirmaciones.",
+    "comportamiento_esperado": "Una firma con enlace a Sobre mí y la fecha de la última revisión. Las afirmaciones de la tabla, con fuente o reescritas.",
+    "causa_raiz": "La plantilla de servicio no contempla autoría ni fuentes.",
+    "impacto_seo": "La guía de contenido útil propone preguntarse quién creó el contenido, y Google pide más confianza en los temas YMYL. El art. 42 del Código de Ética pide rigor técnico y científico en lo que se publica.",
+    "recomendacion": "Agregar una firma y la fecha de revisión a la plantilla (con la fecha como dato editable en `content.js`, no la del build), y resolver la tabla de `12` con la profesional (D-14).",
+    "alternativas": "Una sección «Fuentes» al final de cada servicio, en lugar de citas en línea.",
+    "riesgo_implementacion": "Bajo. Las fechas tienen que mantenerse a mano.",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "Las 6 páginas de servicio contienen «Última revisión» y un enlace a `/sobre-mi`: `grep -L 'Última revisión' dist/terapia-{ansiedad,depresion,trauma}/index.html dist/imagen-corporal-conducta-alimentaria/index.html dist/autocuidado-limites-autoestima/index.html dist/estres-perfeccionismo/index.html` no devuelve nada.",
+      "Las filas 2 a 9 y 14 de la tabla de `12` están marcadas como resueltas, con su fuente o su texto nuevo."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en",
+      "https://developers.google.com/search/docs/appearance/publication-dates?hl=en"
+    ],
+    "clasificacion": "Recomendación oficial",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-018",
+      "IMP-019"
+    ],
+    "documento": "`12-eeat-ymyl.md`, secciones 3 y 4"
+  },
+  {
+    "id": "SEO-S-005",
+    "titulo": "La política de privacidad tiene 70 palabras: no nombra a la persona responsable ni a varios terceros, y no menciona el derecho de acceso",
+    "severidad": "P2",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "E-E-A-T/YMYL",
+    "evidencia": [
+      "`src/pages/LegalPrivacidad.jsx:17-25`: tres párrafos. Nombra a PsicoCEO y a WhatsApp (`content.js:137`) y ofrece pedir por WhatsApp que se actualicen o eliminen los datos.",
+      "Terceros que cargan o reciben datos según la Sesión 1: PsicoCEO, LeadConnector, Meta (WhatsApp), Google Maps y Google Fonts.",
+      "Ley 8968: la información de salud es un dato sensible y existen los derechos de acceso, rectificación y supresión."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/politica-de-privacidad"
+    ],
+    "ubicacion": [
+      "Política de privacidad"
+    ],
+    "comportamiento_actual": "La persona no sabe quién es responsable de sus datos, ni que intervienen LeadConnector, Meta y Google (Maps y Fonts). Puede pedir por WhatsApp que se actualicen o eliminen, pero la política no menciona el derecho de acceso ni un plazo.",
+    "comportamiento_esperado": "Una política con la persona responsable, los datos por canal, las finalidades, los terceros, los derechos y su plazo, el secreto profesional y la fecha de actualización, revisada por alguien con formación legal.",
+    "causa_raiz": "Una política genérica que no se actualizó cuando se agregaron el seguimiento y los widgets.",
+    "impacto_seo": "Confianza: la guía de contenido útil y las directrices de calidad valoran la transparencia sobre quién está detrás del sitio. El efecto principal es legal y de confianza, no de ranking.",
+    "recomendacion": "Usar la estructura de `12-eeat-ymyl.md`, sección 5, como borrador para la revisión legal (D-17). Esta auditoría no da asesoría legal.",
+    "alternativas": "Ninguna sin revisión legal.",
+    "riesgo_implementacion": "Bajo en lo técnico. El contenido lo valida una persona con formación legal.",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "La página tiene secciones de persona responsable, datos, finalidad, terceros, derechos y fecha de actualización: `curl -s https://psicomarcelazamora.com/politica-de-privacidad | grep -o -i -E 'responsable|derechos|terceros' | sort -fu | wc -l` → `3`.",
+      "Hay constancia de la revisión legal en `22-pendientes-de-aprobacion.md` (D-17 cerrada)."
+    ],
+    "referencia_oficial": [
+      "https://www.archivonacional.go.cr/web/normativa/ley8968.docx"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-020"
+    ],
+    "documento": "`12-eeat-ymyl.md`, sección 5"
+  },
+  {
+    "id": "SEO-S-006",
+    "titulo": "No hay página de terapia en línea, la única modalidad con alcance nacional",
+    "severidad": "P2",
+    "estado": "Confirmado",
+    "confianza": "Media",
+    "categoria": "Contenido",
+    "evidencia": [
+      "`src/pages/Contacto.jsx:143-144`: la modalidad en línea es solo una tarjeta en `/contacto`.",
+      "`evidence/sesion-2/serp-observaciones.md`: «psicóloga en línea Costa Rica» devuelve 17 páginas de Psicología y Mente, encabezadas por un ranking dedicado."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/terapia-en-linea (no existe)"
+    ],
+    "ubicacion": [
+      "Arquitectura: falta la página dueña del cluster «Terapia en línea»"
+    ],
+    "comportamiento_actual": "Las búsquedas de terapia en línea no tienen una página del sitio que las responda. Hoy compiten con la home o con `/contacto`, que tienen otra intención.",
+    "comportamiento_esperado": "`/terapia-en-linea`, con la especificación de `15`: cómo funciona, para quién es, privacidad, políticas y cómo agendar.",
+    "causa_raiz": "La arquitectura se organizó por problema, no por modalidad.",
+    "impacto_seo": "Hipótesis: es la búsqueda con más alcance geográfico entre las que el sitio puede atender. La demanda se infiere de los competidores, no de Search Console.",
+    "recomendacion": "Crear la página según `15-arquitectura-de-contenido.md`, con validación ética del art. 44 y sin afirmaciones de eficacia sin fuente.",
+    "alternativas": "Ampliar la tarjeta de `/contacto`. Es más barato, pero mezcla intenciones y no puede tener su propio title.",
+    "riesgo_implementacion": "Bajo. Es una ruta nueva en `App.jsx`, `SITE_PATHS` y el sitemap, con `check-seo` cubriéndola.",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "`curl -sI https://psicomarcelazamora.com/terapia-en-linea` → `200`; la URL está en `sitemap.xml`, se autocanonicaliza y es indexable.",
+      "La enlazan al menos 9 páginas (home, servicios, contacto y los 6 servicios): `grep -l 'href=\"/terapia-en-linea\"' dist/index.html dist/*/index.html | wc -l` → `9` o más."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Hipótesis por validar",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-022"
+    ],
+    "documento": "`15-arquitectura-de-contenido.md`"
+  },
+  {
+    "id": "SEO-S-007",
+    "titulo": "Las páginas de servicio son cortas (256 a 300 palabras) y les falta información para decidir",
+    "severidad": "P2",
+    "estado": "Confirmado",
+    "confianza": "Media",
+    "categoria": "Contenido",
+    "evidencia": [
+      "Conteo de palabras en `<main>` del HTML de producción (`evidence/html/`): ansiedad 293, imagen corporal 300, trauma 270, autocuidado 264, estrés 256 y depresión 272.",
+      "`11-competencia.md`: los perfiles de directorio publican modalidad, tarifa y verificación; el sitio no publica tarifa ni horarios."
+    ],
+    "urls_afectadas": [
+      "Las 6 páginas de servicio"
+    ],
+    "ubicacion": [
+      "Plantilla de servicio"
+    ],
+    "comportamiento_actual": "Cada servicio describe el problema y el enfoque en viñetas breves. No dice cómo empieza el proceso, cuánto dura una sesión, en qué modalidades se ofrece ni qué hacer en una crisis.",
+    "comportamiento_esperado": "Cada servicio responde también las preguntas para decidir: cómo empieza, modalidad, duración, frecuencia orientativa, políticas y tarifa si se aprueba. Con fuentes y firma.",
+    "causa_raiz": "El Word ofrece resúmenes por servicio, pensados para tarjetas.",
+    "impacto_seo": "Las búsquedas para contratar las ganan páginas que ayudan a decidir. Que sean cortas no es un problema en sí: el problema es lo que falta. No hay una extensión ideal.",
+    "recomendacion": "Ampliar los 6 servicios con el calendario de `15`, uno o dos por mes, reutilizando textos del Word (FAQ, primera sesión y términos) y sin inventar contenido clínico.",
+    "alternativas": "Una sección común «Cómo empezar» en la plantilla, con datos compartidos. Es más rápida, pero menos específica.",
+    "riesgo_implementacion": "Bajo. Requiere revisión clínica de cada servicio.",
+    "esfuerzo": "L (>1 día)",
+    "criterios_aceptacion": [
+      "Cada servicio incluye modalidad, duración, firma y fecha (SEO-S-004), y enlaza a `/terapia-en-linea`: `grep -L 'href=\"/terapia-en-linea\"' dist/terapia-{ansiedad,depresion,trauma}/index.html dist/imagen-corporal-conducta-alimentaria/index.html dist/autocuidado-limites-autoestima/index.html dist/estres-perfeccionismo/index.html` no devuelve nada.",
+      "En el informe mensual (`18`), las impresiones de las consultas del cluster de cada servicio ampliado se comparan con la línea base."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Recomendación oficial",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-023"
+    ],
+    "documento": "`15-arquitectura-de-contenido.md`"
+  },
+  {
+    "id": "SEO-S-008",
+    "titulo": "Sin presencia en los directorios que dominan las búsquedas para contratar, y con el perfil de Huli perdido",
+    "severidad": "P2",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "Autoridad externa",
+    "evidencia": [
+      "`evidence/sesion-2/serp-observaciones.md`: en las consultas para contratar (la 1 a la 3, depresión, precio y plataforma en línea), todos los resultados menos dos son perfiles, listados o rankings de Psychology Today y Psicología y Mente. En las locales, los directorios suman 6 de 11 resultados (Heredia) y 18 de 19 (San José).",
+      "`evidence/sesion-2/huli-perfil.txt`: el perfil de Huli responde 301 al directorio general."
+    ],
+    "urls_afectadas": [
+      "Perfiles externos (no existen)"
+    ],
+    "ubicacion": [
+      "Psychology Today Costa Rica",
+      "Psicología y Mente",
+      "Huli"
+    ],
+    "comportamiento_actual": "Quien busca profesional en Costa Rica encuentra listados de directorios, y la profesional no está en ninguno.",
+    "comportamiento_esperado": "Perfiles en los directorios legítimos que se elijan, con el NAP idéntico al del sitio y un enlace al sitio si el directorio lo permite.",
+    "causa_raiz": "La estrategia se apoyó en redes y en el sitio. El perfil de Huli se perdió.",
+    "impacto_seo": "Mientras los directorios dominen estas búsquedas, estar en ellos es la forma más directa de aparecer. Los perfiles también refuerzan la entidad.",
+    "recomendacion": "Elegir directorios según `13` y `17`, verificar sus condiciones y crear los perfiles con los datos de D-01, D-02 y D-11.",
+    "alternativas": "Solo el sitio y Business Profile. Es más lento y deja a la profesional fuera de las búsquedas donde hoy compiten sus pares.",
+    "riesgo_implementacion": "Bajo. Algunos directorios cobran: es una decisión de negocio.",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "Cada perfil creado figura en `inputs/negocio.md` con su URL y el mismo NAP que el sitio.",
+      "La Person del JSON-LD suma esos perfiles a `sameAs` (IMP-021)."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/essentials/spam-policies"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-030",
+      "IMP-033"
+    ],
+    "documento": "`11-competencia.md`, `17-autoridad-externa.md`"
+  },
+  {
+    "id": "SEO-S-009",
+    "titulo": "Business Profile desconocido: la elegibilidad de las sedes en coworking depende de tres condiciones sin confirmar",
+    "severidad": "P2",
+    "estado": "Probable",
+    "confianza": "Media",
+    "categoria": "SEO local",
+    "evidencia": [
+      "`inputs/negocio.md`: Business Profile «Desconocido».",
+      "Directrices de Business Profile: una oficina en un coworking es elegible solo con señalización clara, recibiendo a las personas allí en el horario declarado y con personal del negocio en ese horario. Los negocios que atienden solo con cita no deberían indicar horario.",
+      "`src/data/content.js:19-56`: las dos sedes son coworkings (Tree Cowork y Tree Armonioso). `Contacto.jsx:168`: las tarjetas de sede no tienen `id` para anclas."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/contacto"
+    ],
+    "ubicacion": [
+      "Google Business Profile",
+      "`/contacto`, tarjetas de sede"
+    ],
+    "comportamiento_actual": "Se desconoce si hay ficha. Las búsquedas locales («psicóloga en Heredia») se deciden sobre todo en el Local Pack, que sale de Business Profile.",
+    "comportamiento_esperado": "Una ficha por sede que cumpla las directrices, con el nombre «[marca]: [profesional]», la categoría verificada y horario solo si es real. O, si no cumplen, ninguna ficha y una estrategia local sin ella.",
+    "causa_raiz": "No se revisó la elegibilidad de los coworkings frente a las directrices.",
+    "impacto_seo": "Alto para las búsquedas locales P1. Una ficha fuera de las directrices puede suspenderse.",
+    "recomendacion": "Resolver D-10 y D-05. Seguir `13-seo-local.md`: anclas `#heredia` y `#san-jose` en `/contacto`, NAP idéntico, y sin horario si se atiende solo con cita.",
+    "alternativas": "Si solo una sede cumple, una sola ficha.",
+    "riesgo_implementacion": "Medio si se crea una ficha sin cumplir: puede suspenderse.",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "D-10 resuelta por escrito en `22`, con las tres condiciones confirmadas o descartadas por sede.",
+      "`curl -s https://psicomarcelazamora.com/contacto | grep -c 'id=\"heredia\"'` → `1`, y lo mismo con `san-jose`."
+    ],
+    "referencia_oficial": [
+      "https://support.google.com/business/answer/3038177?hl=en",
+      "https://support.google.com/business/answer/7249669?hl=en"
+    ],
+    "clasificacion": "Requisito oficial",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-029"
+    ],
+    "documento": "`13-seo-local.md`"
+  },
+  {
+    "id": "SEO-S-010",
+    "titulo": "/recursos es indexable y anuncia 6 recursos «próximamente» que no existen",
+    "severidad": "P3",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "Contenido",
+    "evidencia": [
+      "`src/pages/Recursos.jsx:10-59`: 6 recursos, cada uno con la etiqueta «Próximamente» (`content.js:133`). `content.js:132`: «Por ahora no están disponibles para leer o descargar».",
+      "158 palabras en `<main>` (`evidence/html/recursos.html`)."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/recursos"
+    ],
+    "ubicacion": [
+      "`/recursos`"
+    ],
+    "comportamiento_actual": "Quien llega desde Google encuentra una lista de recursos que no puede leer.",
+    "comportamiento_esperado": "O `/recursos` enlaza artículos publicados, o queda fuera del índice hasta que haya al menos uno.",
+    "causa_raiz": "La página se publicó antes que su contenido.",
+    "impacto_seo": "Bajo en ranking. Afecta la experiencia y es un ejemplo de página casi vacía.",
+    "recomendacion": "Publicar el primer artículo del calendario (`15`) y reemplazar los «próximamente» por enlaces reales. Mientras tanto, decidir D-19: dejarla o ponerle `noindex`.",
+    "alternativas": "Convertir `/recursos` en un índice de los servicios hasta que haya artículos.",
+    "riesgo_implementacion": "Muy bajo.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "`curl -s https://psicomarcelazamora.com/recursos | grep -c 'Próximamente'` → `0`, o la página lleva `noindex` y sale del sitemap."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-025",
+      "IMP-027"
+    ],
+    "documento": "`15-arquitectura-de-contenido.md`"
+  },
+  {
+    "id": "SEO-S-011",
+    "titulo": "Psicositas: marca sin demanda, casi sin texto propio y con el art. 45 del Código de Ética por confirmar",
+    "severidad": "P3",
+    "estado": "Confirmado",
+    "confianza": "Media",
+    "categoria": "Contenido",
+    "evidencia": [
+      "`evidence/sesion-2/serp-observaciones.md`: la búsqueda «Psicositas» devuelve contenido sobre psicosis.",
+      "Sesión 1: 22 palabras de texto propio en producción, `alt` genéricos (SEO-T-011) y paginación solo con JavaScript (SEO-T-004).",
+      "`evidence/sesion-2/codigo-etica-cppcr.txt`, art. 45: solo los materiales psicológicos de elaboración propia pueden asociarse al nombre o la imagen de la profesional."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/psi-cositas"
+    ],
+    "ubicacion": [
+      "`/psi-cositas`"
+    ],
+    "comportamiento_actual": "Un catálogo de fotos que nadie busca por su nombre, con un título que compite por «bienestar emocional» y sin explicar qué son los materiales.",
+    "comportamiento_esperado": "Una sola página con un texto introductorio (qué son, quién los hace y cómo se piden), `alt` descriptivos y un título concreto, después de confirmar D-09.",
+    "causa_raiz": "El catálogo se pensó para Instagram, no para la búsqueda.",
+    "impacto_seo": "Bajo en búsquedas; relevante en lo ético y en la canibalización.",
+    "recomendacion": "Resolver D-09 y aplicar `15-arquitectura-de-contenido.md`, sección Psicositas, junto con las correcciones técnicas en un solo cambio (IMP-015).",
+    "alternativas": "Sacarla del índice o retirarla si la profesional prefiere no asociar productos a su nombre.",
+    "riesgo_implementacion": "Bajo.",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "D-09 resuelta. La página tiene un texto introductorio de al menos un párrafo y un title sin «bienestar emocional», o lleva `noindex`."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-028",
+      "IMP-015"
+    ],
+    "documento": "`15-arquitectura-de-contenido.md`"
+  },
+  {
+    "id": "SEO-S-012",
+    "titulo": "Los H1 de la home y de Sobre mí no dicen qué es la página ni quién es la profesional",
+    "severidad": "P3",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "On-page",
+    "evidencia": [
+      "`src/pages/Home.jsx:100`: H1 «Volver al Presente», solo la marca. «Psicóloga Marcela Zamora» es un `<p>` (`Home.jsx:105`).",
+      "`src/pages/SobreMi.jsx:38`: el H1 es el saludo «¡Hola! soy Marcela Zamora, qué lindo encontrarnos en este espacio.» (`content.js:145`)."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/",
+      "https://psicomarcelazamora.com/sobre-mi"
+    ],
+    "ubicacion": [
+      "Hero de la home",
+      "Encabezado de Sobre mí"
+    ],
+    "comportamiento_actual": "El encabezado principal de la página más importante es una marca sin búsquedas, y el de Sobre mí no dice «psicóloga».",
+    "comportamiento_esperado": "H1 descriptivos que mantengan la marca: dos opciones en `15-arquitectura-de-contenido.md`.",
+    "causa_raiz": "Decisión de diseño de marca.",
+    "impacto_seo": "Incremental: el title ya describe ambas páginas. El H1 refuerza el tema y ayuda a quien llega.",
+    "recomendacion": "Elegir una opción con la profesional y con diseño (D-15). La opción B cambia menos el aspecto.",
+    "alternativas": "Mantener los H1 y confiar en el title. Es válido, pero desaprovecha el encabezado.",
+    "riesgo_implementacion": "Bajo. Cambio visual: requiere aprobación de diseño (AGENTS.md).",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "`curl -s https://psicomarcelazamora.com/ | grep -o '<h1[^>]*>[^<]*'` contiene «Psicóloga» o «psicóloga», y lo mismo en `/sobre-mi`."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/appearance/title-link?hl=en"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-024"
+    ],
+    "documento": "`15-arquitectura-de-contenido.md`"
+  },
+  {
+    "id": "SEO-S-013",
+    "titulo": "El @graph no identifica a la profesional: la Person no tiene código ni colegio, no hay ProfilePage y las sedes usan un tipo inexistente",
+    "severidad": "P3",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "Datos estructurados",
+    "evidencia": [
+      "`src/data/seo.js:77-84`: la Person tiene `name`, `jobTitle`, `alumniOf`, `knowsAbout` y `sameAs`, sin `identifier` ni `memberOf`.",
+      "`src/data/seo.js:38`: `Psychologist` (SEO-T-002). `/contacto` sin migas (SEO-T-001).",
+      "`14-datos-estructurados-y-entidades.md`: propiedades validadas contra el vocabulario de schema.org del 2026-12-03."
+    ],
+    "urls_afectadas": [
+      "Las 17 URLs (el @graph es global)"
+    ],
+    "ubicacion": [
+      "JSON-LD global",
+      "`/sobre-mi`",
+      "`/contacto`"
+    ],
+    "comportamiento_actual": "El JSON-LD describe a «Marcela Zamora, psicóloga» sin ningún dato que la distinga de sus homónimas.",
+    "comportamiento_esperado": "El `@graph` de `14`: los `@id` actuales, la Person con `identifier` y `memberOf`, ProfilePage en Sobre mí, ContactPage con migas, y WebPage con `reviewedBy` en los servicios.",
+    "causa_raiz": "El esquema se escribió antes de tener los datos de colegiatura y sin validarlo contra el vocabulario.",
+    "impacto_seo": "Solo entidad, salvo BreadcrumbList y WebSite. Ayuda a desambiguar; no es un factor de ranking.",
+    "recomendacion": "Implementar `14` en `seo.js`. Los campos que dependen de D-01 y D-02 se omiten hasta tener el dato aprobado (IMP-017).",
+    "alternativas": "Solo corregir SEO-T-001 y SEO-T-002 (IMP-002 e IMP-003) y dejar el resto para después.",
+    "riesgo_implementacion": "Bajo, con `check-seo` ampliado (IMP-009).",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "Con el render regenerado (`scripts/compare-render.mjs`), `scripts/schema-check.mjs` termina sin errores.",
+      "La prueba de resultados enriquecidos de Google sin errores en la home, `/sobre-mi`, `/terapia-ansiedad` y `/contacto`."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+      "https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=en"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "No",
+    "tareas": [
+      "IMP-021"
+    ],
+    "documento": "`14-datos-estructurados-y-entidades.md`"
+  },
+  {
+    "id": "SEO-S-014",
+    "titulo": "Canibalización leve: «bienestar emocional» en tres títulos y el mismo FAQ en la home y en contacto",
+    "severidad": "P3",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "On-page",
+    "evidencia": [
+      "`Recursos.jsx:100`, `PsiCositas.jsx:49` y `Talleres.jsx:34`: los tres titles llevan «bienestar emocional».",
+      "`src/components/FAQ.jsx:54-79`: el mismo bloque de 6 preguntas en `/` y `/contacto`."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/recursos",
+      "https://psicomarcelazamora.com/psi-cositas",
+      "https://psicomarcelazamora.com/talleres",
+      "https://psicomarcelazamora.com/",
+      "https://psicomarcelazamora.com/contacto"
+    ],
+    "ubicacion": [
+      "Titles y H1 de recursos, talleres y Psicositas",
+      "Bloque FAQ"
+    ],
+    "comportamiento_actual": "Tres páginas compiten por una frase genérica, y ningún title dice qué contiene la página.",
+    "comportamiento_esperado": "Una página dueña por intención (`10`): `/recursos` para «bienestar emocional», y talleres y Psicositas con titles concretos. El FAQ completo solo en `/contacto`.",
+    "causa_raiz": "Titles redactados por separado, sin un mapa de keywords.",
+    "impacto_seo": "Bajo: es una búsqueda P4. Mejora la claridad de los resultados.",
+    "recomendacion": "Aplicar los titles de `15` y decidir con diseño qué queda del FAQ en la home.",
+    "alternativas": "Mantener el FAQ en ambas páginas; no hay penalización por contenido duplicado interno.",
+    "riesgo_implementacion": "Muy bajo.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "`grep -o '<title>[^<]*' dist/index.html dist/*/index.html | grep -i 'bienestar emocional'` solo devuelve `dist/recursos/index.html`."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/appearance/title-link?hl=en"
+    ],
+    "clasificacion": "Recomendación oficial",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-024"
+    ],
+    "documento": "`10-keywords-e-intencion.md`"
+  },
+  {
+    "id": "SEO-S-015",
+    "titulo": "No se mide ninguna conversión: no se sabe qué página genera contactos",
+    "severidad": "P3",
+    "estado": "Confirmado",
+    "confianza": "Alta",
+    "categoria": "Medición",
+    "evidencia": [
+      "`inputs/negocio.md` y Sesión 1: no hay GA4 ni Tag Manager, y el código del sitio no envía ningún evento de clic. El seguimiento de PsicoCEO declara visitas y tiempo de navegación (`content.js:137`); su panel no se revisó."
+    ],
+    "urls_afectadas": [
+      "Todo el sitio"
+    ],
+    "ubicacion": [
+      "CTAs de WhatsApp, agenda, teléfono y mapas"
+    ],
+    "comportamiento_actual": "Las decisiones de contenido no se pueden evaluar por resultados.",
+    "comportamiento_esperado": "Opción A de `18` ya (Search Console y la pregunta «¿cómo nos encontraste?»), y eventos sin datos personales ni de salud cuando haya páginas nuevas.",
+    "causa_raiz": "La medición se delegó en el panel de PsicoCEO.",
+    "impacto_seo": "Ninguno directo. Es la base para decidir.",
+    "recomendacion": "Seguir `18-medicion.md`. Nunca medir clics en líneas de crisis ni enviar datos personales.",
+    "alternativas": "GA4 con consentimiento (opción C), con revisión legal.",
+    "riesgo_implementacion": "Bajo con la opción A. Con B o C, hay que medir el efecto del script en LCP e INP.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "Plantilla de respuesta de WhatsApp con «¿cómo nos encontraste?» en uso, y el primer informe mensual en `docs/seo-audit/informes/`.",
+      "Si se implementa la opción B: ningún evento lleva parámetros fuera de los de la tabla de `18`."
+    ],
+    "referencia_oficial": [
+      "https://support.google.com/analytics/answer/6366371"
+    ],
+    "clasificacion": "Buena práctica sustentada",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-010",
+      "IMP-032"
+    ],
+    "documento": "`18-medicion.md`"
+  },
+  {
+    "id": "SEO-S-016",
+    "titulo": "No hay una política ética de reseñas, y las de Huli se perdieron",
+    "severidad": "P3",
+    "estado": "Probable",
+    "confianza": "Media",
+    "categoria": "SEO local",
+    "evidencia": [
+      "`evidence/sesion-2/codigo-etica-cppcr.txt`: el Código no regula las reseñas en línea. El art. 30 prohíbe captar clientela con ventajas, y los arts. 32 y 33 regulan el secreto profesional.",
+      "`evidence/sesion-2/huli-perfil.txt`: perfil redirigido. Las reseñas que tuviera ya no se ven."
+    ],
+    "urls_afectadas": [
+      "Business Profile (si existe)",
+      "Perfiles externos"
+    ],
+    "ubicacion": [
+      "Estrategia de reseñas"
+    ],
+    "comportamiento_actual": "Sin reseñas visibles y sin criterio para pedirlas o responderlas.",
+    "comportamiento_esperado": "Una decisión de la Fiscalía del CPPCR. Si es favorable, el procedimiento neutral de `13`; si no, ninguna solicitud.",
+    "causa_raiz": "El tema no se había planteado.",
+    "impacto_seo": "Las reseñas influyen en la búsqueda local, pero aquí pesan más la ética y el secreto profesional.",
+    "recomendacion": "Consultar a la Fiscalía (D-12). Nunca incentivos, filtrado ni marcado de reseñas en el sitio. Responder sin confirmar ni negar la relación terapéutica.",
+    "alternativas": "Ninguna estrategia de reseñas. La confianza se construye con credenciales y contenido.",
+    "riesgo_implementacion": "Ético y reputacional si se piden sin validación.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "D-12 resuelta por escrito en `22`.",
+      "El sitio no contiene marcado de reseñas: `grep -l -E 'aggregateRating|\"Review\"' dist/index.html dist/*/index.html` no devuelve nada."
+    ],
+    "referencia_oficial": [
+      "https://support.google.com/contributionpolicy/answer/7400114",
+      "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
+    ],
+    "clasificacion": "Hipótesis por validar",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-031"
+    ],
+    "documento": "`13-seo-local.md`, `12-eeat-ymyl.md`, sección 8"
+  },
+  {
+    "id": "SEO-S-017",
+    "titulo": "Oportunidad: imagen corporal y relación con la comida tiene poca competencia para contratar",
+    "severidad": "P4",
+    "estado": "Probable",
+    "confianza": "Media",
+    "categoria": "Contenido",
+    "evidencia": [
+      "`evidence/sesion-2/serp-observaciones.md`: la consulta de imagen corporal y TCA en Costa Rica devuelve 3 perfiles de directorio entre 6 documentos académicos y 1 noticia.",
+      "`src/pages/Talleres.jsx:18-24`: taller propio BIP (Body Image Positive). `content.js:311`: enfoque sin cultura de dieta."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria",
+      "https://psicomarcelazamora.com/talleres"
+    ],
+    "ubicacion": [
+      "Cluster «Imagen corporal y alimentación»"
+    ],
+    "comportamiento_actual": "Una página de servicio de 300 palabras y un taller apenas descrito.",
+    "comportamiento_esperado": "El servicio ampliado con fuentes, dos artículos (relación con la comida e imagen corporal positiva) y el taller conectado.",
+    "causa_raiz": "El nicho no se había identificado como prioridad de búsqueda.",
+    "impacto_seo": "Hipótesis: es donde una página propia y bien hecha tiene más posibilidades frente a pocos competidores.",
+    "recomendacion": "Calendario de marzo y mayo en `15`. Revisión clínica cuidadosa: los TCA pueden requerir atención médica.",
+    "alternativas": "—",
+    "riesgo_implementacion": "Bajo, con revisión clínica.",
+    "esfuerzo": "L (>1 día)",
+    "criterios_aceptacion": [
+      "Las dos piezas están publicadas y enlazadas con el servicio y el taller. Las impresiones del cluster se comparan con la línea base en el informe mensual."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en",
+      "https://www.nice.org.uk/guidance/ng69"
+    ],
+    "clasificacion": "Hipótesis por validar",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-023",
+      "IMP-027"
+    ],
+    "documento": "`10-keywords-e-intencion.md`, `15-arquitectura-de-contenido.md`"
+  },
+  {
+    "id": "SEO-S-018",
+    "titulo": "Oportunidad: Brainspotting y Terapia Breve Estratégica son diferenciadores, siempre sin afirmaciones de eficacia",
+    "severidad": "P4",
+    "estado": "Probable",
+    "confianza": "Baja",
+    "categoria": "Contenido",
+    "evidencia": [
+      "`src/data/content.js:213-214`: Máster en Terapia Breve Estratégica y Brainspotting fases 1 y 2.",
+      "`evidence/sesion-2/serp-observaciones.md`: según el resumen de la herramienta, solo una profesional costarricense aparece con formación en Brainspotting (Clínica Casa Bienestar)."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/sobre-mi",
+      "https://psicomarcelazamora.com/terapia-trauma"
+    ],
+    "ubicacion": [
+      "Sobre mí, «Formación»",
+      "Trauma, «Cómo se trabaja»"
+    ],
+    "comportamiento_actual": "Las formaciones aparecen como títulos, sin explicar qué son. En trauma, «enfoques basados en evidencia» no dice cuáles.",
+    "comportamiento_esperado": "Una frase por enfoque: qué es y cómo lo usa. Sin presentar Brainspotting como basado en evidencia («requiere fuente»).",
+    "causa_raiz": "El Word lista la formación sin desarrollarla.",
+    "impacto_seo": "Diferenciación y experiencia demostrable; búsquedas de nicho (P3 y P4).",
+    "recomendacion": "Redactarlo con la profesional (D-14), siguiendo `12`, fila 3.",
+    "alternativas": "Dejar la formación como lista.",
+    "riesgo_implementacion": "Ético si se afirma eficacia sin fuente.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "Sobre mí y trauma describen los enfoques sin las palabras «eficaz», «comprobado» ni «basado en evidencia» aplicadas a Brainspotting, salvo con fuente."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Hipótesis por validar",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-019"
+    ],
+    "documento": "`12-eeat-ymyl.md`"
+  },
+  {
+    "id": "SEO-S-019",
+    "titulo": "Oportunidad condicional: evaluación de idoneidad mental, si se ofrece como servicio",
+    "severidad": "P4",
+    "estado": "Hipótesis",
+    "confianza": "Baja",
+    "categoria": "Contenido",
+    "evidencia": [
+      "`src/data/content.js:219-220`: habilitaciones para evaluar idoneidad mental (adopción y centros de atención infantil).",
+      "`evidence/sesion-2/serp-observaciones.md`: la consulta devuelve documentos institucionales (PANI, HCCH, OEA, ICBF), académicos (UNA, CIJUL) y un medio, sin páginas de profesionales."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/evaluacion-idoneidad-mental (no existe)"
+    ],
+    "ubicacion": [
+      "Arquitectura: página condicional"
+    ],
+    "comportamiento_actual": "Solo figura como habilitación en Sobre mí.",
+    "comportamiento_esperado": "Si se ofrece, una página con el proceso, los requisitos y cómo solicitarla. Si no, nada.",
+    "causa_raiz": "No se sabe si es un servicio (D-08).",
+    "impacto_seo": "Hipótesis: es una búsqueda con requisito institucional y sin competencia observada.",
+    "recomendacion": "Resolver D-08 y, si aplica, seguir la especificación de `15`.",
+    "alternativas": "Mencionarla en Sobre mí con un enlace a WhatsApp.",
+    "riesgo_implementacion": "Bajo.",
+    "esfuerzo": "M (<1 día)",
+    "criterios_aceptacion": [
+      "D-08 resuelta. Si se ofrece, la página existe, es indexable y figura en el sitemap."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Hipótesis por validar",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-034"
+    ],
+    "documento": "`15-arquitectura-de-contenido.md`"
+  },
+  {
+    "id": "SEO-S-020",
+    "titulo": "Talleres: página de 138 palabras, sin desarrollar la oferta para equipos y empresas",
+    "severidad": "P4",
+    "estado": "Confirmado",
+    "confianza": "Media",
+    "categoria": "Contenido",
+    "evidencia": [
+      "`evidence/html/talleres.html`: 138 palabras en `<main>`. `src/pages/Talleres.jsx:10-25`: dos talleres con objetivo, modalidad, duración y público en una línea cada uno."
+    ],
+    "urls_afectadas": [
+      "https://psicomarcelazamora.com/talleres"
+    ],
+    "ubicacion": [
+      "`/talleres`"
+    ],
+    "comportamiento_actual": "No dice qué incluye cada taller, cómo se adapta a una empresa ni cómo se pide.",
+    "comportamiento_esperado": "Para quién es, qué incluye, el formato para empresas, cómo se pide y sus enlaces al servicio y al artículo de cada tema.",
+    "causa_raiz": "Página creada con lo mínimo del Word.",
+    "impacto_seo": "Búsquedas P3 de talleres. También genera menciones externas (`17`).",
+    "recomendacion": "Completar con D-20 y aplicar el title de `15`.",
+    "alternativas": "—",
+    "riesgo_implementacion": "Muy bajo.",
+    "esfuerzo": "S (<1 h)",
+    "criterios_aceptacion": [
+      "`/talleres` enlaza a `/autocuidado-limites-autoestima` y a `/imagen-corporal-conducta-alimentaria`, y su title es el de `15`."
+    ],
+    "referencia_oficial": [
+      "https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=en"
+    ],
+    "clasificacion": "Opcional",
+    "requiere_aprobacion": "Sí",
+    "tareas": [
+      "IMP-026",
+      "IMP-033"
+    ],
+    "documento": "`15-arquitectura-de-contenido.md`"
+  }
+]

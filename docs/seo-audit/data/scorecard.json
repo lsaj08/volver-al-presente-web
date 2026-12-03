@@ -1,0 +1,708 @@
+{
+  "fecha": "2026-12-03",
+  "puntaje": 68,
+  "puntaje_exacto": 68.30189146365619,
+  "cobertura": 90,
+  "rango_con_excluidas": [
+    61.47170231729056,
+    71.47170231729055
+  ],
+  "p0_abiertos": [],
+  "p1_abiertos": [
+    "SEO-S-002",
+    "SEO-S-003"
+  ],
+  "categorias": [
+    {
+      "nombre": "Rastreo e indexación",
+      "peso": 20,
+      "peso_redistribuido": 22.22222222222222,
+      "porcentaje": 85.29411764705883,
+      "puntos": 18.954248366013072,
+      "en_juego": 3.2679738562091485,
+      "hallazgos": [
+        "SEO-T-003",
+        "SEO-T-010",
+        "SEO-T-004",
+        "SEO-T-019"
+      ],
+      "criterios": [
+        {
+          "criterio": "Las 17 URLs oficiales responden 200 y son indexables",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`02`, B4; `evidence/http/`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "`robots.txt` mínimo y sitemap con las 17 URLs canónicas y ninguna más",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`04-fortalezas.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Canonical absoluto y autorreferente; los parámetros de campaña se consolidan",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`02`, B3 y B5",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Redirecciones de host y de barra final en un solo salto 301",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`evidence/logs/http-checks.log`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Enlaces internos sin rotos",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`evidence/logs/onpage-check.log`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "`lastmod` del sitemap fiable",
+          "peso": 1,
+          "estado": "No cumple",
+          "evidencia": "Es la fecha del build",
+          "hallazgos": [
+            "SEO-T-003"
+          ]
+        },
+        {
+          "criterio": "Sin variantes indexables de una misma página",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "`/index` y `//sobre-mi`",
+          "hallazgos": [
+            "SEO-T-010"
+          ]
+        },
+        {
+          "criterio": "Contenido paginado rastreable",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Solo la página 1 de Psicositas está en el HTML",
+          "hallazgos": [
+            "SEO-T-004"
+          ]
+        },
+        {
+          "criterio": "URLs de imagen estables",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Estables entre sincronizaciones, pero cambian con cualquier cambio del archivo",
+          "hallazgos": [
+            "SEO-T-019"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Prerender y hosting",
+      "peso": 15,
+      "peso_redistribuido": 16.666666666666668,
+      "porcentaje": 85.71428571428571,
+      "puntos": 14.285714285714286,
+      "en_juego": 2.380952380952382,
+      "hallazgos": [
+        "SEO-T-013",
+        "SEO-T-012",
+        "SEO-T-016"
+      ],
+      "criterios": [
+        {
+          "criterio": "Cada ruta llega completa en el HTML y coincide con el DOM hidratado (vistas A a F)",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`02`, B3; `evidence/playwright/render-diff.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Googlebot recibe el mismo HTML que un navegador",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`evidence/http/home-googlebot.body.txt`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "404 reales para URLs inexistentes, sin fallback de navegación",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`04-fortalezas.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "HTTPS con HSTS, compresión, HTTP/2 y HTTP/3",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`04-fortalezas.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Página 404 coherente (canonical, `/404` y compresión)",
+          "peso": 1,
+          "estado": "No cumple",
+          "evidencia": "Canonical a una URL que redirige; `/404` responde 200",
+          "hallazgos": [
+            "SEO-T-013"
+          ]
+        },
+        {
+          "criterio": "Caché y validadores estables entre deploys",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "`/assets/*` inmutable; ETag cambia en cada deploy",
+          "hallazgos": [
+            "SEO-T-012"
+          ]
+        },
+        {
+          "criterio": "Las URLs publicadas no exponen identificadores internos",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "IDs de Drive en las URLs de Psicositas",
+          "hallazgos": [
+            "SEO-T-016"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "On-page",
+      "peso": 10,
+      "peso_redistribuido": 11.11111111111111,
+      "porcentaje": 83.33333333333333,
+      "puntos": 9.25925925925926,
+      "en_juego": 1.8518518518518525,
+      "hallazgos": [
+        "SEO-S-012",
+        "SEO-S-014",
+        "SEO-T-011"
+      ],
+      "criterios": [
+        {
+          "criterio": "Titles y descripciones únicos y completos en las 17 URLs",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`evidence/logs/onpage-check.log`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Un H1 por página",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`04-fortalezas.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "H1 descriptivos en las páginas clave",
+          "peso": 2,
+          "estado": "Parcial",
+          "evidencia": "Sí en los servicios; no en la home ni en Sobre mí",
+          "hallazgos": [
+            "SEO-S-012"
+          ]
+        },
+        {
+          "criterio": "Sin titles que compitan por la misma búsqueda",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "«bienestar emocional» en tres titles",
+          "hallazgos": [
+            "SEO-S-014"
+          ]
+        },
+        {
+          "criterio": "Textos alternativos descriptivos",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Genéricos en Psicositas",
+          "hallazgos": [
+            "SEO-T-011"
+          ]
+        },
+        {
+          "criterio": "Enlaces con texto descriptivo; externos con `noopener noreferrer`",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`04-fortalezas.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "`lang`, Open Graph e iconos",
+          "peso": 1,
+          "estado": "Cumple",
+          "evidencia": "`evidence/logs/onpage-check.log`",
+          "hallazgos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Rendimiento y experiencia",
+      "peso": 10,
+      "peso_redistribuido": 11.11111111111111,
+      "porcentaje": 71.42857142857143,
+      "puntos": 7.936507936507936,
+      "en_juego": 3.1746031746031744,
+      "hallazgos": [
+        "SEO-T-006",
+        "SEO-T-005",
+        "SEO-T-014",
+        "SEO-T-015",
+        "SEO-T-017"
+      ],
+      "criterios": [
+        {
+          "criterio": "LCP móvil de laboratorio ≤ 2,5 s en las 5 rutas medidas",
+          "peso": 3,
+          "estado": "Parcial",
+          "evidencia": "3 de 5: la home da 3,16 s y `/psi-cositas`, 2,90 s",
+          "hallazgos": [
+            "SEO-T-006",
+            "SEO-T-005"
+          ]
+        },
+        {
+          "criterio": "LCP de escritorio ≤ 2,5 s",
+          "peso": 1,
+          "estado": "Cumple",
+          "evidencia": "Máximo 1,20 s",
+          "hallazgos": []
+        },
+        {
+          "criterio": "CLS ≤ 0,1",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "Máximo 0,037",
+          "hallazgos": []
+        },
+        {
+          "criterio": "TBT de laboratorio ≤ 200 ms (indicio de INP, que solo se mide en campo)",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "Máximo 193,5 ms en `/terapia-ansiedad` móvil: en el límite",
+          "hallazgos": []
+        },
+        {
+          "criterio": "La imagen LCP se carga con prioridad",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Sí en la home; con `loading=\"lazy\"` en `/psi-cositas`",
+          "hallazgos": [
+            "SEO-T-005"
+          ]
+        },
+        {
+          "criterio": "Imágenes del tamaño en que se muestran",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Logo, fondo de Términos y retrato sobredimensionados",
+          "hallazgos": [
+            "SEO-T-014"
+          ]
+        },
+        {
+          "criterio": "Sin recursos que bloqueen el render ni JS de terceros pesado",
+          "peso": 1,
+          "estado": "No cumple",
+          "evidencia": "Google Fonts bloquea el render; los mapas suman unos 450 KB",
+          "hallazgos": [
+            "SEO-T-006",
+            "SEO-T-015"
+          ]
+        },
+        {
+          "criterio": "Móvil: mismo contenido, sin desbordamiento ni intersticiales, objetivos táctiles suficientes",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`evidence/playwright/mobile-report.json`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Accesibilidad: 0 violaciones serias en axe",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "1 seria: contraste en `/contacto`",
+          "hallazgos": [
+            "SEO-T-017"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Contenido",
+      "peso": 12,
+      "peso_redistribuido": 13.333333333333334,
+      "porcentaje": 50,
+      "puntos": 6.666666666666668,
+      "en_juego": 6.666666666666667,
+      "hallazgos": [
+        "SEO-S-007",
+        "SEO-S-006",
+        "SEO-S-010",
+        "SEO-S-011",
+        "SEO-S-020",
+        "SEO-S-017",
+        "SEO-S-018",
+        "SEO-S-019"
+      ],
+      "criterios": [
+        {
+          "criterio": "Una página por servicio, con su intención y su búsqueda principal",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`10`; `content.js`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Textos escritos para el sitio a partir del material de la profesional",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`content.js`, desde el Word (AGENTS.md)",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Los servicios responden lo necesario para decidir",
+          "peso": 3,
+          "estado": "Parcial",
+          "evidencia": "256 a 300 palabras; sin duración, modalidad ni cómo empieza",
+          "hallazgos": [
+            "SEO-S-007"
+          ]
+        },
+        {
+          "criterio": "Página propia para la terapia en línea",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "Solo una tarjeta en `/contacto`",
+          "hallazgos": [
+            "SEO-S-006"
+          ]
+        },
+        {
+          "criterio": "Contenido informativo publicado (artículos o recursos)",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "Ninguno",
+          "hallazgos": [
+            "SEO-S-010"
+          ]
+        },
+        {
+          "criterio": "Ninguna página indexable anuncia contenido que no existe",
+          "peso": 1,
+          "estado": "No cumple",
+          "evidencia": "6 recursos «Próximamente»",
+          "hallazgos": [
+            "SEO-S-010"
+          ]
+        },
+        {
+          "criterio": "Talleres y Psicositas explican qué ofrecen",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Talleres, lo básico; Psicositas, 22 palabras propias",
+          "hallazgos": [
+            "SEO-S-011",
+            "SEO-S-020"
+          ]
+        },
+        {
+          "criterio": "El nicho diferencial está desarrollado",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Imagen corporal y Brainspotting, solo mencionados",
+          "hallazgos": [
+            "SEO-S-017",
+            "SEO-S-018",
+            "SEO-S-019"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "E-E-A-T y YMYL",
+      "peso": 12,
+      "peso_redistribuido": 13.333333333333334,
+      "porcentaje": 43.75,
+      "puntos": 5.833333333333334,
+      "en_juego": 7.5,
+      "hallazgos": [
+        "SEO-S-003",
+        "SEO-S-002",
+        "SEO-S-004",
+        "SEO-S-005"
+      ],
+      "criterios": [
+        {
+          "criterio": "Sobre mí con formación, enfoque y experiencia",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`/sobre-mi`, 778 palabras",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Identificación completa: nombre, código y colegio (art. 43)",
+          "peso": 3,
+          "estado": "Parcial",
+          "evidencia": "Código sin colegio ni apellidos",
+          "hallazgos": [
+            "SEO-S-003"
+          ]
+        },
+        {
+          "criterio": "Ayuda en crisis donde se menciona el riesgo",
+          "peso": 3,
+          "estado": "No cumple",
+          "evidencia": "Ningún número en todo el sitio",
+          "hallazgos": [
+            "SEO-S-002"
+          ]
+        },
+        {
+          "criterio": "Firma y fecha de revisión en el contenido clínico",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "Ninguna",
+          "hallazgos": [
+            "SEO-S-004"
+          ]
+        },
+        {
+          "criterio": "Afirmaciones clínicas con fuente o redacción prudente",
+          "peso": 2,
+          "estado": "Parcial",
+          "evidencia": "9 de las 16 revisadas necesitan fuente o reescritura",
+          "hallazgos": [
+            "SEO-S-004"
+          ]
+        },
+        {
+          "criterio": "Política de privacidad completa",
+          "peso": 2,
+          "estado": "Parcial",
+          "evidencia": "70 palabras; sin responsable ni derecho de acceso",
+          "hallazgos": [
+            "SEO-S-005"
+          ]
+        },
+        {
+          "criterio": "Contacto, sedes, términos y políticas de pago publicados",
+          "peso": 1,
+          "estado": "Cumple",
+          "evidencia": "`/contacto` y `/terminos-y-condiciones`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Aviso de que el contenido no sustituye la atención, visible donde se lee",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Solo en el aviso legal (`12`, sección 6)",
+          "hallazgos": [
+            "SEO-S-002"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "SEO local",
+      "peso": 6,
+      "excluida": true,
+      "motivo": "Sin acceso a Business Profile: no se sabe si hay ficha, ni su estado, su categoría o sus reseñas. El NAP del sitio sí se revisó (`13`), pero sin la ficha la categoría no se puede evaluar.",
+      "hallazgos": [
+        "SEO-S-009",
+        "SEO-S-016"
+      ]
+    },
+    {
+      "nombre": "Datos estructurados",
+      "peso": 5,
+      "peso_redistribuido": 5.555555555555555,
+      "porcentaje": 59.09090909090909,
+      "puntos": 3.282828282828283,
+      "en_juego": 2.2727272727272725,
+      "hallazgos": [
+        "SEO-T-002",
+        "SEO-T-001",
+        "SEO-S-013"
+      ],
+      "criterios": [
+        {
+          "criterio": "JSON-LD en el HTML de las 17 URLs, sin errores de sintaxis",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`evidence/logs/schema-check.log`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Un `@graph` por página con `@id` estables",
+          "peso": 2,
+          "estado": "Cumple",
+          "evidencia": "`04-fortalezas.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Solo tipos de schema.org",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "`Psychologist` no existe",
+          "hallazgos": [
+            "SEO-T-002"
+          ]
+        },
+        {
+          "criterio": "Migas de pan en las páginas con jerarquía",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Falta en `/contacto`",
+          "hallazgos": [
+            "SEO-T-001"
+          ]
+        },
+        {
+          "criterio": "La Person se puede desambiguar (identificador, colegio y ProfilePage)",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "Solo nombre y profesión",
+          "hallazgos": [
+            "SEO-S-013"
+          ]
+        },
+        {
+          "criterio": "Sin marcado no elegible o que no coincide con lo visible",
+          "peso": 1,
+          "estado": "Cumple",
+          "evidencia": "Sin FAQPage, reseñas, horarios ni precios (`14`)",
+          "hallazgos": []
+        }
+      ]
+    },
+    {
+      "nombre": "Autoridad externa",
+      "peso": 4,
+      "excluida": true,
+      "motivo": "Sin datos de enlaces entrantes: no hay acceso al informe de Enlaces de Search Console ni a otra fuente verificable (`17`).",
+      "hallazgos": [
+        "SEO-S-008"
+      ]
+    },
+    {
+      "nombre": "Medición",
+      "peso": 3,
+      "peso_redistribuido": 3.3333333333333335,
+      "porcentaje": 12.5,
+      "puntos": 0.41666666666666674,
+      "en_juego": 2.916666666666667,
+      "hallazgos": [
+        "SEO-S-001",
+        "SEO-S-015"
+      ],
+      "criterios": [
+        {
+          "criterio": "Search Console verificada y con datos",
+          "peso": 3,
+          "estado": "No cumple",
+          "evidencia": "Sin rastro público de verificación",
+          "hallazgos": [
+            "SEO-S-001"
+          ]
+        },
+        {
+          "criterio": "Sitemap enviado a Search Console",
+          "peso": 1,
+          "estado": "No cumple",
+          "evidencia": "Depende de la verificación",
+          "hallazgos": [
+            "SEO-S-001"
+          ]
+        },
+        {
+          "criterio": "Conversiones medidas sin datos personales",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "Ningún evento",
+          "hallazgos": [
+            "SEO-S-015"
+          ]
+        },
+        {
+          "criterio": "El seguimiento que existe está declarado en la política de privacidad",
+          "peso": 1,
+          "estado": "Cumple",
+          "evidencia": "`content.js:137`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Informe periódico con línea base",
+          "peso": 1,
+          "estado": "No cumple",
+          "evidencia": "No existe",
+          "hallazgos": [
+            "SEO-S-015"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "CI/CD",
+      "peso": 3,
+      "peso_redistribuido": 3.3333333333333335,
+      "porcentaje": 50,
+      "puntos": 1.666666666666667,
+      "en_juego": 1.6666666666666667,
+      "hallazgos": [
+        "SEO-T-009",
+        "SEO-T-007",
+        "SEO-T-008",
+        "SEO-T-018"
+      ],
+      "criterios": [
+        {
+          "criterio": "`check-seo.mjs` corre en el build y bloquea el deploy si falla",
+          "peso": 3,
+          "estado": "Cumple",
+          "evidencia": "`04-fortalezas.md`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "El gate detecta regresiones reales",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "Deja pasar 6 de 7 mutaciones",
+          "hallazgos": [
+            "SEO-T-009"
+          ]
+        },
+        {
+          "criterio": "Build determinista y lint limpio",
+          "peso": 1,
+          "estado": "Cumple",
+          "evidencia": "`evidence/logs/dist-hashes-*.txt` y `lint.log`",
+          "hallazgos": []
+        },
+        {
+          "criterio": "Sincronización programada fiable y sin riesgo de catálogo vacío",
+          "peso": 2,
+          "estado": "No cumple",
+          "evidencia": "1 ejecución programada en 33 h",
+          "hallazgos": [
+            "SEO-T-007",
+            "SEO-T-008"
+          ]
+        },
+        {
+          "criterio": "Workflow con permisos mínimos y acciones al día",
+          "peso": 1,
+          "estado": "Parcial",
+          "evidencia": "Permisos mínimos; `checkout@v3` y Node sin fijar",
+          "hallazgos": [
+            "SEO-T-018"
+          ]
+        }
+      ]
+    }
+  ]
+}

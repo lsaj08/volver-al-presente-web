@@ -1,4 +1,58 @@
-# Progreso — Sesión 1 (auditoría técnica)
+# Progreso
+
+## Sesión 2 (estrategia)
+
+Estado: **terminada** el 2026-12-03. Empezó a las 07:59Z y se pausó de 08:01Z a 11:10Z por el límite de uso de la herramienta. Las búsquedas web corrieron entre 11:11Z y 11:19Z. Mismas reglas que la Sesión 1: solo se escribe en `docs/seo-audit/`, sin tocar el código de la app. Por decisión del usuario, el commit va directo a `main` (no a la rama `seo-audit`), con el mensaje `docs(seo): estrategia sesión 2`.
+
+| Bloque | Estado | Archivos | Notas |
+|---|---|---|---|
+| E1 Search Console | HECHO: **Sin datos de GSC** | `inputs/gsc/` solo tiene `gsc-notas.md` (borrador sin cifras) | Ninguna de las 7 exportaciones existe. La lista exacta va al final de `18-medicion.md`. Sin GSC, la demanda se describe con fuentes cualitativas (E2) |
+| E2 Keywords | HECHO | `10`, `data/keyword-map.csv` (28 filas), `scripts/estrategia-datos.mjs`, `evidence/sesion-2/serp-observaciones.md` y `serp-resultados.json` | Sin volúmenes: la demanda se describe con su fuente. Todo lo de la herramienta de búsqueda tiene sus limitaciones documentadas (no es Google) |
+| E3 Competencia | HECHO | `11`, `data/competitor-matrix.csv`, `scripts/competitor-check.mjs`, `evidence/sesion-2/competitor-check.json`, `huli-perfil.txt` y `serp-observaciones.md` | 5 competidores, uno por categoría. Solo páginas públicas y metadatos, sin copiar textos |
+| E4 E-E-A-T/YMYL | HECHO | `12`, `evidence/sesion-2/lineas-crisis.txt` y `codigo-etica-cppcr.txt` | 16 afirmaciones revisadas con su archivo y línea. Línea de crisis verificada en el directorio de la UCR (mayo de 2026); reverificar con el CPPCR antes de publicarla (su sitio respondía 521) |
+| E5 SEO local | HECHO | `13` | Sin acceso a Business Profile: la elegibilidad de las sedes (coworking) depende de tres condiciones que debe confirmar la profesional. Reseñas: solo si la Fiscalía del CPPCR lo valida |
+| E6 Datos estructurados | HECHO | `14` | `@graph` con los `@id` actuales y 7 plantillas JSON-LD (las 7 parsean). Tipos y propiedades validados contra el vocabulario de schema.org. Sin FAQPage, reseñas ni Product |
+| E7 Arquitectura de contenido | HECHO | `15` | Mapa en Mermaid, acción por URL, titles, H1 y metas propuestos, 7 páginas especificadas (una condicional), Psicositas como catálogo único hasta resolver D-09, y calendario de enero a junio de 2027 |
+| E8 Búsqueda con IA | HECHO | `16` | Lo oficial de la guía de Google, separado de GEO y AEO. `llms.txt`: opcional y experimental |
+| E9 Autoridad externa | HECHO | `17` | Sin datos de enlaces: la categoría queda excluida del scorecard. Solo fuentes legítimas, sin compra de enlaces |
+| E10 Medición | HECHO | `18` | 4 eventos sin datos personales ni de salud (los clics en líneas de crisis no se miden). Tres opciones de herramienta; se recomienda empezar sin código nuevo. Termina con las 7 exportaciones que faltan, más 4 recomendadas |
+| E11 Consolidación | HECHO | `19` a `22`; `data/findings-estrategicos.json`, `scorecard.json` y `roadmap.json`; `scripts/findings-estrategicos.mjs`, `scorecard.mjs` y `roadmap.mjs`; `README.md` | Ver «Resumen». No hay problemas técnicos nuevos (ningún `SEO-T-1xx`). El README es ahora el índice de las dos sesiones |
+
+| Entregable | Estado |
+|---|---|
+| `10` a `22`, con `README.md` como índice | HECHO |
+| `data/keyword-map.csv`, `competitor-matrix.csv`, `findings-estrategicos.json`, `scorecard.json` y `roadmap.json` | HECHO |
+| 6 scripts nuevos en `scripts/`, y `evidence/sesion-2/` | HECHO. Los tres generadores de E11 se autocomprueban (ver README) |
+| Escaneo de fugas | HECHO en los 200 archivos de `docs/seo-audit/`: 0 de los 109 IDs de Drive del bundle de producción y ninguna clave ni token. La única coincidencia de los patrones es el nombre de opción `token_format: access_token`, citado en `02`, sin valor. El único correo es el de contacto de EAP que el propio sitio publica (`content.js`), en la evidencia HTML de la Sesión 1 |
+| Commit a `main` | Este commit |
+
+**Correcciones hechas durante E11.** Al cruzar los datos para consolidar, se corrigieron estos documentos de la misma sesión:
+
+- **`11` y `13`.** Psychology Today aparece en 5 de las 6 búsquedas para contratar, no en todas. En «psicóloga en línea Costa Rica» solo salió Psicología y Mente.
+- **`evidence/sesion-2/serp-observaciones.md`, lectura 1.** Hubo dos resultados que no eran de directorios: una agenda y un formulario. En las búsquedas locales, los directorios son mayoría pero no todo.
+- **`12` y `18`.** La política de privacidad ya nombra a WhatsApp y declara el seguimiento de PsicoCEO. Además, ofrece pedir por WhatsApp que se actualicen o eliminen los datos.
+- **`17` y la matriz de competencia.** Son 20 consultas de búsqueda, no 19.
+- **`15`.** Los años de formación y los enfoques de Sobre mí pasan a IMP-019, para que el quick win de identificación (IMP-017) dependa solo de D-01 y D-02.
+- **`18`.** Faltaba la clasificación de las recomendaciones.
+
+### Resumen
+
+- **Qué frena al sitio.** No es la base técnica, sino tres cosas:
+  - una entidad débil y sin presencia externa;
+  - servicios cortos para decidir y sin contenido informativo;
+  - confianza incompleta en un tema de salud: sin ayuda en crisis, firma ni fuentes, y con la identificación incompleta.
+- **Competencia.** Las búsquedas para contratar las dominan Psychology Today y Psicología y Mente. El sitio no aparece ni buscando su dominio, aunque la herramienta usada no es Google.
+- **Hallazgos.** Hay 20: 0 P0, 2 P1, 7 P2, 7 P3 y 4 P4. Los P1 son la ayuda en crisis (SEO-S-002) y la identificación profesional (SEO-S-003).
+- **Scorecard interno:** 68/100, con el 90 % de cobertura. Se excluyeron SEO local y Autoridad externa por falta de datos.
+- **Roadmap:** 34 tareas en 7 olas; la ola 0 está vacía porque no hay P0.
+  - Quick wins: IMP-016, IMP-017, IMP-001, IMP-002 con IMP-003 e IMP-009, IMP-004, IMP-011, IMP-005, IMP-024 e IMP-025.
+  - Hay 22 decisiones pendientes en `22`.
+
+### Siguiente paso
+
+Antes de implementar, la profesional resuelve las decisiones de `22`, empezando por D-13, D-01, D-02 y D-22, y se llena la columna **Aprobado** de `21`. Las tareas que cambian el diseño necesitan además aprobación de diseño (AGENTS.md). La ola 2 (quality gates) se detalla en la Sesión 4.
+
+## Sesión 1 (auditoría técnica)
 
 Estado: **terminada** el 2026-12-03. Por decisión del usuario, se commitea directo a `main`, sin rama `seo-audit`, con el mensaje `docs(seo): auditoría técnica sesión 1`.
 
@@ -26,12 +80,12 @@ Estado: **terminada** el 2026-12-03. Por decisión del usuario, se commitea dire
 | `npm run lint` y `npm audit` | HECHO: lint sin errores. `npm audit` da 7 vulnerabilidades previas, fuera de alcance (ver `06`) |
 | Commit a `main` | Este commit |
 
-## Resumen
+### Resumen
 
 - **Indexabilidad.** Las 17 URLs oficiales responden 200, son indexables y se autocanonicalizan, y están en el sitemap. El HTML prerenderizado coincide con el DOM hidratado, y Googlebot recibe el mismo HTML que un navegador.
 - **Hallazgos.** Hay 19: 0 P0, 0 P1, 0 P2, 9 P3 y 10 P4. SEO-T-019 surgió en la revisión adversarial.
 - **Correcciones con mejor relación impacto/esfuerzo:** SEO-T-001, SEO-T-002, SEO-T-008, SEO-T-005 y SEO-T-003. SEO-T-009 va en el mismo cambio que SEO-T-001 y SEO-T-002.
 
-## Siguiente paso
+### Siguiente paso
 
 La Sesión 2 (contenido, SEO local y Search Console) parte de `06-bloqueos-y-notas-sesion-2.md`. Las correcciones técnicas de `03` necesitan aprobación antes de tocar el código de la app. Las que cambian colores o diseño (SEO-T-015, SEO-T-017) necesitan además aprobación de diseño (AGENTS.md).

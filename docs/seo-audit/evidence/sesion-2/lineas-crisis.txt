@@ -1,0 +1,25 @@
+# Líneas de ayuda en crisis para Costa Rica — verificación del 2026-12-03
+# Fuente vigente usada: Directorio de Salud Mental, Oficina de Bienestar y Salud, Universidad de Costa Rica
+# URL: https://obs.ucr.ac.cr/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf (el texto dice «Ultima actualización: Mayo 2026»)
+# sha256 del PDF descargado: e0c7bc310a63af21…
+# Líneas relevantes extraídas con pdftotext (sin cambios de contenido):
+Ultima actualización: Mayo 2026
+EN CASO DE EMERGENCIA, LLAMÁ AL 9-1-1
+PREVENCIÓN
+Y ATENCIÓN
+EN SALUD MENTAL
+  LÍNEA "AQUÍ ESTOY"
+Colegio de Profesionales en Psicología de Costa Rica (CPPCR)
+Línea telefónica GRATUITA para la atención de crisis emocionales, siendo un espacio de escucha
+activa, contención emocional y orientación.
+800 -AQUÍ ESTOY (800-2737869)
+Se ofrece intervención en crisis ante situaciones como: crisis de ansiedad, signos de depresión,
+situaciones de violencia, dificultades en las relaciones interpersonales (con amistades o familia), así como
+atención a la población que presenta lesiones autoinfligidas o riesgo por tentativa de suicidio.
+Horario de atención: Lunes a Viernes de 2 p. m. a 10 p. m. - Sábados de 9 a. m. a 4 p. m.
+
+# Fuente primaria (CPPCR): https://psicologiacr.com/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/
+#   Estado el 2026-12-03 11:21Z: HTTP 521 (servidor caído). Reverificar antes de publicar el número en el sitio.
+
+# Fuente desactualizada, NO usar: Guía de apoyo del MEP (https://www.mep.go.cr/sites/default/files/2025-06/GuiaSaludMental.pdf)
+#   Lista para «Aquí Estoy» el número anterior 2272-3774 y una línea 1322 habilitada durante la emergencia por COVID-19.

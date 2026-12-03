@@ -1,0 +1,17 @@
+# Comando: curl -s -o /dev/null -D - <url> (GET sin seguir redirecciones ni enviar cookies; HEAD responde 405). Se guardan solo la línea de estado, Location, Date y Content-Type. Fecha: 2026-12-03T11:34:53Z
+
+## https://www.hulihealth.com/es/doctor/marcela-zamora-arrieta
+HTTP/1.1 301 Moved Permanently
+Content-Type: text/html; charset=UTF-8
+Date: Thu, 03 Dec 2026 11:34:50 GMT
+Location: http://www.hulihealth.com/es/doctor
+
+## https://www.hulihealth.com/en/doctor/marcela-zamora-arrieta
+HTTP/1.1 301 Moved Permanently
+Content-Type: text/html; charset=UTF-8
+Date: Thu, 03 Dec 2026 11:34:52 GMT
+Location: http://www.hulihealth.com/en/doctor
+
+## Lectura
+La herramienta de búsqueda asocia este perfil a «Marcela Zamora Arrieta», con licencia 10195 según su resumen. Las dos URLs responden 301 al directorio general (/es/doctor y /en/doctor): el perfil ya no existe y sus reseñas no se pueden consultar.
+No se intentó iniciar sesión ni acceder a datos privados.

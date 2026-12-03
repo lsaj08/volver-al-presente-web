@@ -1,0 +1,57 @@
+# Código de Ética y Deontológico del Colegio Profesional de Psicólogos/as de Costa Rica
+
+Fuente: https://psicologiacr.com/wp-content/uploads/2017/05/RE-F-002_Codigo_de_etica_CPPCR.pdf
+Descarga: 2026-12-03, HTTP 200, 275 012 bytes
+sha256: 80cefd964245f01a0b92475edae820a87c92232545deb32927c909c795132e97
+Documento: RE-F-002, versión 01, última modificación 06 de enero de 2017 (según su encabezado)
+Texto extraído con: pdftotext -layout + iconv latin1 -> utf-8 (fuera del repo)
+
+No se guarda el texto completo. Abajo van paráfrasis de los artículos que usa la Sesión 2, con citas breves.
+Las modificaciones de los artículos 42 y 43 se aprobaron en la Asamblea General Extraordinaria 100-2016 y se publicaron
+en La Gaceta 268 del 24 de noviembre de 2016 (nota al pie de cada artículo en el PDF).
+
+## Art. 30 (captación de clientela)
+La clientela se procura por medios lícitos. No se recurre a terceros, pagados o no, para obtener beneficios,
+ni se procura trabajo «mediante descuentos u otras ventajas» que se concedan al cliente o a terceros.
+Uso en la Sesión 2: no ofrecer descuentos ni ventajas a cambio de reseñas, referidos o primeras sesiones sin validarlo
+con la Fiscalía del Colegio (13-seo-local.md, 22-pendientes-de-aprobacion.md).
+
+## Arts. 32 y 33 (secreto profesional)
+Guardar el secreto profesional es una obligación. La información amparada solo se transmite en los casos que enumera
+el art. 33 (por ejemplo, para evitar un grave riesgo a la persona usuaria o a terceros).
+Uso en la Sesión 2: ninguna respuesta pública a reseñas puede confirmar que alguien es o fue paciente; no se publican
+casos, ni siquiera anonimizados (12-eeat-ymyl.md, 13-seo-local.md).
+
+## Art. 42 (declaraciones al público)
+Las opiniones con fines de información al público se plantean con rigor técnico, científico, profesional y ético.
+Quien opina sobre temas especializados debe tener la formación requerida.
+Uso en la Sesión 2: toda afirmación clínica del sitio lleva fuente o se reescribe (12-eeat-ymyl.md); los artículos
+nuevos solo tratan temas dentro de la formación declarada (15-arquitectura-de-contenido.md).
+
+## Art. 43 (publicidad de servicios)
+Al hacer publicidad de sus servicios, la persona profesional debe indicar «su nombre completo, código profesional,
+grado académico o especialidad inscrita en el Colegio», y limitarse al tipo de servicio, dirección, correo, teléfonos
+o medios de localización. Los centros o agrupaciones no pueden omitir la identificación de sus profesionales.
+Toda estrategia de publicidad respeta los principios del Código.
+Uso en la Sesión 2: el sitio muestra «Marcela Zamora» y «Código 10195» sin decir de qué colegio, y no publica correo.
+El nombre completo y la mención del CPPCR son decisiones de la profesional (SEO-S-003).
+El art. 43 no menciona testimonios ni reseñas: su uso queda como «requiere validación ética».
+
+## Art. 44 (uso de medios masivos e Internet)
+Los medios de comunicación masiva, incluida Internet, se usan solo con fines educativos, culturales, de salud,
+laborales u otros de sentido social, incluida la propia publicidad. Nunca para atender consultas clínicas que impliquen
+diagnósticos o tratamientos.
+Uso en la Sesión 2: los artículos educativos son compatibles. No se responden casos individuales en comentarios,
+redes ni formularios del sitio. La sesión privada por videollamada no es un medio masivo, pero la página
+/terapia-en-linea se marca «requiere validación ética» hasta confirmar con el Colegio sus lineamientos de atención
+a distancia, que esta sesión no pudo consultar (psicologiacr.com respondía 521).
+
+## Art. 45 (productos comerciales)
+La persona profesional no permite que su nombre o imagen se vincule a la publicidad de productos o servicios
+comerciales, «a excepción de los materiales psicológicos» que elabore o en cuya elaboración participe.
+Uso en la Sesión 2: Psicositas (catálogo de materiales) requiere confirmar que son materiales psicológicos de
+elaboración propia antes de asociarlos al nombre y la imagen de la profesional (SEO-S-011).
+
+## Lo que no se encontró
+El Código no menciona testimonios, reseñas en línea, Google Business Profile ni telepsicología.
+Las búsquedas de «testimon» solo aparecen en las normas del procedimiento disciplinario (pruebas testimoniales).
