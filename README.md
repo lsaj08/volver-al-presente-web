@@ -72,7 +72,7 @@ No incluir secretos, tokens ni claves privadas en variables `VITE_`, porque se e
 - Mantener enlaces externos con `rel="noopener noreferrer"` cuando abran en nueva pestaña.
 ## Catálogo de Psicositas
 
-Azure Static Web Apps recompila el sitio cada hora (minuto 23) cuando la federación
+Azure Static Web Apps recompila el sitio cada hora en punto cuando la federación
 está configurada. También se puede ejecutar el workflow manualmente desde `main`. Cada
 sincronización publica las imágenes JPEG, PNG, WebP, GIF y AVIF que están
 directamente en la carpeta de Drive. Quitá una imagen de la carpeta para que
