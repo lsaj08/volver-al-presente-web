@@ -1,0 +1,21 @@
+{
+ "source": "PageSpeed Insights API v5 (CrUX, ventana móvil de 28 días)",
+ "queriedAt": "2026-12-03T02:30:53.705Z",
+ "status": "BLOCKED",
+ "originHasFieldData": null,
+ "note": "La API no respondió con datos (ver results[].error): no se sabe si CrUX tiene datos del origen. No se sustituyen por datos de laboratorio.",
+ "results": [
+  {
+   "path": "/",
+   "strategy": "mobile",
+   "httpStatus": 429,
+   "error": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
+  },
+  {
+   "path": "/",
+   "strategy": "desktop",
+   "httpStatus": 429,
+   "error": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
+  }
+ ]
+}

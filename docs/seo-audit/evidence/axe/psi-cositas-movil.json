@@ -1,0 +1,34 @@
+{
+ "axeVersion": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "nodes": [
+    {
+     "target": ".innerHero__content > .sub",
+     "html": "<span class=\"sub\">Psicositas</span>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": "h1",
+     "html": "<h1>Psicositas</h1>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": "p",
+     "html": "<p>Un espacio para encontrar materiales físicos, recursos especiales y productos vinculados al bienestar emocional.</p>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    }
+   ],
+   "count": 3
+  }
+ ]
+}

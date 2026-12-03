@@ -1,0 +1,523 @@
+{
+ "h1": {
+  "/": 1,
+  "/servicios": 1,
+  "/sobre-mi": 1,
+  "/recursos": 1,
+  "/psi-cositas": 1,
+  "/talleres": 1,
+  "/contacto": 1,
+  "/terapia-ansiedad": 1,
+  "/imagen-corporal-conducta-alimentaria": 1,
+  "/terapia-trauma": 1,
+  "/autocuidado-limites-autoestima": 1,
+  "/estres-perfeccionismo": 1,
+  "/terapia-depresion": 1,
+  "/politica-de-privacidad": 1,
+  "/aviso-legal": 1,
+  "/terminos-y-condiciones": 1,
+  "/terminos-y-condiciones-eap": 1
+ },
+ "headingJumps": {},
+ "head": {
+  "/": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/servicios": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/sobre-mi": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/recursos": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/psi-cositas": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/talleres": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/contacto": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/terapia-ansiedad": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/imagen-corporal-conducta-alimentaria": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/terapia-trauma": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/autocuidado-limites-autoestima": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/estres-perfeccionismo": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/terapia-depresion": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/politica-de-privacidad": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/aviso-legal": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/terminos-y-condiciones": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  },
+  "/terminos-y-condiciones-eap": {
+   "lang": "es-CR",
+   "charset": "UTF-8",
+   "viewport": "width=device-width, initial-scale=1.0",
+   "titleTags": 1,
+   "ogImage": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "ogImageSize": "1200x628",
+   "twitterCard": "summary_large_image",
+   "icons": 4
+  }
+ },
+ "images": [
+  {
+   "src": "/assets/logo-header-D4xJkJAh.png",
+   "alt": "Volver al Presente - Psicóloga Marcela Zamora",
+   "width": "50",
+   "height": "50",
+   "loading": null,
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/"
+  },
+  {
+   "src": "/assets/marcela-retrato-BIVtZX8f.jpg",
+   "alt": "Psicóloga Marcela Zamora",
+   "width": "899",
+   "height": "1600",
+   "loading": null,
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/sobre-mi"
+  },
+  {
+   "src": "data:image/svg+xml;cha… (3187 car.) alt=\"Portada editorial abstracta para un recurso sobre respiración y ansiedad.\"",
+   "alt": "Portada editorial abstracta para un recurso sobre respiración y ansiedad.",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/recursos"
+  },
+  {
+   "src": "data:image/svg+xml;cha… (3185 car.) alt=\"Portada editorial abstracta para un recurso de chequeo de autocuidado.\"",
+   "alt": "Portada editorial abstracta para un recurso de chequeo de autocuidado.",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/recursos"
+  },
+  {
+   "src": "data:image/svg+xml;cha… (3194 car.) alt=\"Portada editorial abstracta para un recurso sobre límites saludables.\"",
+   "alt": "Portada editorial abstracta para un recurso sobre límites saludables.",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/recursos"
+  },
+  {
+   "src": "data:image/svg+xml;cha… (3197 car.) alt=\"Portada editorial abstracta para un recurso sobre relación amable con el cuerpo.\"",
+   "alt": "Portada editorial abstracta para un recurso sobre relación amable con el cuerpo.",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/recursos"
+  },
+  {
+   "src": "data:image/svg+xml;cha… (3185 car.) alt=\"Portada editorial abstracta para un recurso sobre pausa anti-rumia.\"",
+   "alt": "Portada editorial abstracta para un recurso sobre pausa anti-rumia.",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/recursos"
+  },
+  {
+   "src": "data:image/svg+xml;cha… (3192 car.) alt=\"Portada editorial abstracta para un recurso de microhábitos de bienestar emocional.\"",
+   "alt": "Portada editorial abstracta para un recurso de microhábitos de bienestar emocional.",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/recursos"
+  },
+  {
+   "src": "/psi-cositas-images/<ID-DRIVE>-8-thumb.webp",
+   "alt": "Abrir foto de Psicositas 1 en una pestaña nueva",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/psi-cositas"
+  },
+  {
+   "src": "/psi-cositas-images/<ID-DRIVE>-7-thumb.webp",
+   "alt": "Abrir foto de Psicositas 2 en una pestaña nueva",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/psi-cositas"
+  },
+  {
+   "src": "/psi-cositas-images/<ID-DRIVE>-6-thumb.webp",
+   "alt": "Abrir foto de Psicositas 3 en una pestaña nueva",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/psi-cositas"
+  },
+  {
+   "src": "/psi-cositas-images/<ID-DRIVE>-5-thumb.webp",
+   "alt": "Abrir foto de Psicositas 4 en una pestaña nueva",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/psi-cositas"
+  },
+  {
+   "src": "/psi-cositas-images/<ID-DRIVE>-3-thumb.webp",
+   "alt": "Abrir foto de Psicositas 11 en una pestaña nueva",
+   "width": null,
+   "height": null,
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/psi-cositas"
+  },
+  {
+   "src": "/assets/sede-heredia-GvXyW0wB.jpg",
+   "alt": "Entrada de Tree Cowork, la sede de atención presencial en Heredia",
+   "width": "180",
+   "height": "163",
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/contacto"
+  },
+  {
+   "src": "/assets/sede-san-jose-Cn3H53YO.jpg",
+   "alt": "Fachada de Tree Armonioso, la sede de atención presencial en San José",
+   "width": "180",
+   "height": "163",
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/contacto"
+  },
+  {
+   "src": "/assets/eap-latina-logo-BhT1EOzr.jpg",
+   "alt": "EAP LatinA",
+   "width": "1301",
+   "height": "308",
+   "loading": "lazy",
+   "fetchpriority": null,
+   "srcset": null,
+   "firstSeenOn": "/terminos-y-condiciones-eap"
+  }
+ ],
+ "genericAnchors": [],
+ "emptyAnchors": [],
+ "internalBroken": [],
+ "external": {
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F": {
+   "pages": [
+    "/",
+    "/servicios",
+    "/sobre-mi",
+    "/recursos",
+    "/psi-cositas",
+    "/talleres",
+    "/contacto",
+    "/terapia-ansiedad",
+    "/imagen-corporal-conducta-alimentaria",
+    "/terapia-trauma",
+    "/autocuidado-limites-autoestima",
+    "/estres-perfeccionismo",
+    "/terapia-depresion",
+    "/politica-de-privacidad",
+    "/aviso-legal",
+    "/terminos-y-condiciones",
+    "/terminos-y-condiciones-eap"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM": {
+   "pages": [
+    "/",
+    "/sobre-mi",
+    "/contacto",
+    "/terapia-ansiedad",
+    "/imagen-corporal-conducta-alimentaria",
+    "/terapia-trauma",
+    "/autocuidado-limites-autoestima",
+    "/estres-perfeccionismo",
+    "/terapia-depresion"
+   ],
+   "status": 200,
+   "final": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20informaci%C3%B3n%20sobre%20servicios.": {
+   "pages": [
+    "/servicios"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20conocer%20m%C3%A1s%20sobre%20tu%20enfoque%20terap%C3%A9utico.": {
+   "pages": [
+    "/sobre-mi"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20de%20Recursos.": {
+   "pages": [
+    "/recursos"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20los%20precios%20de%20Psicositas.": {
+   "pages": [
+    "/psi-cositas"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+consultar+los+precios+de+Psicositas.&type"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20informaci%C3%B3n%20sobre%20talleres.": {
+   "pages": [
+    "/talleres"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://maps.app.goo.gl/6eB9cJSxreBWGnp27": {
+   "pages": [
+    "/contacto"
+   ],
+   "status": 200,
+   "final": "https://www.google.com/maps/place/Tree+Cowork/@10.0017168,-84.1141405,18z/data=!3m1!4b1!4m6!3m5!1s0x8fa0fbc40a069339:0x5"
+  },
+  "https://ul.waze.com/ul?venue_id=180813924.1808073704.16530836&overview=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location": {
+   "pages": [
+    "/contacto"
+   ],
+   "status": 200,
+   "final": "https://www.waze.com/live-map/directions?utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=pl"
+  },
+  "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9": {
+   "pages": [
+    "/contacto"
+   ],
+   "status": 200,
+   "final": "https://www.google.com/maps/place/Tree+Armonioso+San+Jos%C3%A9/@9.9276802,-84.0705392,17z/data=!3m1!4b1!4m6!3m5!1s0x8fa0"
+  },
+  "https://ul.waze.com/ul?venue_id=180813923.1808335841.41790147&overview=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location": {
+   "pages": [
+    "/contacto"
+   ],
+   "status": 200,
+   "final": "https://www.waze.com/live-map/directions?utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location&to=pl"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20empezar%20a%20manejar%20mi%20ansiedad.": {
+   "pages": [
+    "/terapia-ansiedad"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20una%20relaci%C3%B3n%20m%C3%A1s%20amable%20con%20mi%20cuerpo%20y%20la%20comida.": {
+   "pages": [
+    "/imagen-corporal-conducta-alimentaria"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20trabajar%20lo%20que%20viv%C3%AD%20con%20cuidado%20y%20direcci%C3%B3n.": {
+   "pages": [
+    "/terapia-trauma"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20poner%20l%C3%ADmites%20y%20cuidarme%20mejor.": {
+   "pages": [
+    "/autocuidado-limites-autoestima"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20menos%20exigencia%20y%20m%C3%A1s%20calma.": {
+   "pages": [
+    "/estres-perfeccionismo"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  },
+  "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20ten%C3%A9s%20disponibles%3F%20Quiero%20empezar%20a%20sentirme%20mejor.": {
+   "pages": [
+    "/terapia-depresion"
+   ],
+   "status": 200,
+   "final": "https://api.whatsapp.com/send/?phone=50685650659&text=Hola%2C+me+gustar%C3%ADa+agendar+una+sesi%C3%B3n.+%C2%BFQu%C3%A9+h"
+  }
+ },
+ "duplicateTitles": {},
+ "duplicateDescriptions": {},
+ "missingTitleOrDescription": [],
+ "h1NotOne": {},
+ "imagesWithoutAlt": [],
+ "imagesEmptyAlt": [],
+ "imagesWithoutDimensions": [
+  "data:image/svg+xml;cha… (3187 car.) alt=\"Portada editorial abstracta para un recurso sobre respiración y ansiedad.\"",
+  "data:image/svg+xml;cha… (3185 car.) alt=\"Portada editorial abstracta para un recurso de chequeo de autocuidado.\"",
+  "data:image/svg+xml;cha… (3194 car.) alt=\"Portada editorial abstracta para un recurso sobre límites saludables.\"",
+  "data:image/svg+xml;cha… (3197 car.) alt=\"Portada editorial abstracta para un recurso sobre relación amable con el cuerpo.\"",
+  "data:image/svg+xml;cha… (3185 car.) alt=\"Portada editorial abstracta para un recurso sobre pausa anti-rumia.\"",
+  "data:image/svg+xml;cha… (3192 car.) alt=\"Portada editorial abstracta para un recurso de microhábitos de bienestar emocional.\"",
+  "/psi-cositas-images/<ID-DRIVE>-8-thumb.webp",
+  "/psi-cositas-images/<ID-DRIVE>-7-thumb.webp",
+  "/psi-cositas-images/<ID-DRIVE>-6-thumb.webp",
+  "/psi-cositas-images/<ID-DRIVE>-5-thumb.webp",
+  "/psi-cositas-images/<ID-DRIVE>-3-thumb.webp"
+ ]
+}

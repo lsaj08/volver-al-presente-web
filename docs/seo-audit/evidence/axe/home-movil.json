@@ -1,0 +1,64 @@
+{
+ "axeVersion": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "nodes": [
+    {
+     "target": ".heroHome__eyebrow",
+     "html": "<span class=\"heroHome__eyebrow sub\">Psicoterapia cálida y basada en evidencia</span>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"heroHome__brand\">Volver al Presente</h1>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".heroHome__title",
+     "html": "<p class=\"heroHome__title\">Un espacio terapéutico para volver a tu centro con más calma, claridad y bienestar emocional.</p>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".heroHome__subtitle",
+     "html": "<p class=\"heroHome__subtitle\">Psicóloga Marcela Zamora</p>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".heroHome__note",
+     "html": "<p class=\"heroHome__note\">Atención online y Presencial para procesos de ansiedad, autoestima, trauma, depresión y relación con la comida o el cuerpo.</p>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+    },
+    {
+     "target": ".heroHome__cta > .btn-secondary[target=\"_blank\"][rel=\"noopener noreferrer\"]",
+     "html": "<a class=\"btn btn-secondary\" href=\"https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM\" target=\"_blank\" rel=\"noopener noreferrer\">",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".topicCard.topicCard--link:nth-child(4) > .topicCard__label",
+     "html": "<span class=\"topicCard__label\">Autocuidado, límites y autoestima</span>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+    },
+    {
+     "target": "a[href$=\"estres-perfeccionismo\"] > .topicCard__label",
+     "html": "<span class=\"topicCard__label\">Estrés y perfeccionismo</span>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+    },
+    {
+     "target": "a[href$=\"terapia-depresion\"] > .topicCard__label",
+     "html": "<span class=\"topicCard__label\">Depresión</span>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+    }
+   ],
+   "count": 9
+  }
+ ]
+}

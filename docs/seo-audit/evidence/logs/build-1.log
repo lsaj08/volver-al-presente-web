@@ -1,0 +1,29 @@
+
+> volver-al-presente-web@0.0.0 build
+> vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/check-seo.mjs
+
+[36mvite v7.3.6 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 72 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                            [39m[1m[2m  1.96 kB[22m[1m[22m[2m │ gzip:  0.88 kB[22m
+[2mdist/[22m[32massets/logo-header-D4xJkJAh.png       [39m[1m[2m 20.45 kB[22m[1m[22m
+[2mdist/[22m[32massets/sede-san-jose-Cn3H53YO.jpg     [39m[1m[2m 24.39 kB[22m[1m[22m
+[2mdist/[22m[32massets/sede-heredia-GvXyW0wB.jpg      [39m[1m[2m 25.15 kB[22m[1m[22m
+[2mdist/[22m[32massets/eap-latina-logo-BhT1EOzr.jpg   [39m[1m[2m 86.26 kB[22m[1m[22m
+[2mdist/[22m[32massets/logo-mark-B0D2feWA.png         [39m[1m[2m 91.93 kB[22m[1m[22m
+[2mdist/[22m[32massets/og-image-DlIrHkVA.jpg          [39m[1m[2m 92.91 kB[22m[1m[22m
+[2mdist/[22m[32massets/marcela-retrato-BIVtZX8f.jpg   [39m[1m[2m166.68 kB[22m[1m[22m
+[2mdist/[22m[32massets/terms-background-BmujhitE.jpg  [39m[1m[2m922.52 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-BpW6GboE.css             [39m[1m[2m 24.52 kB[22m[1m[22m[2m │ gzip:  5.88 kB[22m
+[2mdist/[22m[36massets/index-AQVLxsrJ.js              [39m[1m[2m293.00 kB[22m[1m[22m[2m │ gzip: 92.05 kB[22m
+[32m✓ built in 1.03s[39m
+[36mvite v7.3.6 [32mbuilding ssr environment for production...[36m[39m
+transforming...
+[32m✓[39m 41 modules transformed.
+rendering chunks...
+[2mdist-ssr/[22m[36mentry-server.js  [39m[1m[2m110.13 kB[22m[1m[22m
+[32m✓ built in 596ms[39m
+HTML generado: 17 páginas + 404 y sitemap en C:\Users\lsaj_\source\GitHub\volver-al-presente-web\.claude\worktrees\seo-google-improvement-plan-875e98\dist\
+SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imágenes bajo 200 KB.

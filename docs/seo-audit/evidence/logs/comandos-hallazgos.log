@@ -1,0 +1,27 @@
+# 2026-12-03T07:17:41Z comandos citados en 03-hallazgos-tecnicos.md (1 solicitud por segundo)
+$ curl -s https://psicomarcelazamora.com/contacto | grep -o '"@type":"BreadcrumbList"' | wc -l
+0
+$ curl -s https://psicomarcelazamora.com/talleres | grep -o '"@type":"BreadcrumbList"' | wc -l
+1
+$ curl -s https://psicomarcelazamora.com/ | grep -o '"Psychologist"' | wc -l
+2
+$ curl -s https://psicomarcelazamora.com/sitemap.xml | grep -o '<lastmod>[^<]*' | sort | uniq -c
+     17 <lastmod>2026-12-03
+$ curl -s 'https://psicomarcelazamora.com/psi-cositas?pagina=2' | grep -o '<link rel="canonical"[^>]*>'
+<link rel="canonical" href="https://psicomarcelazamora.com/psi-cositas" />
+$ curl -s https://psicomarcelazamora.com/psi-cositas | grep -o '<img[^>]*resourceCard__image[^>]*>' | head -1
+<img class="resourceCard__image psiCatalog__image" src="/psi-cositas-images/<ID-DRIVE>-8-thumb.webp" alt="Abrir foto de Psicositas 1 en una pestaña nueva" loading="lazy" decoding="async"/>
+$ curl -s -o /dev/null -w '%{http_code}\n' https://psicomarcelazamora.com/index
+200
+$ curl -s -o /dev/null -w '%{http_code} %{redirect_url}\n' https://psicomarcelazamora.com/index.html
+301 https://psicomarcelazamora.com/index
+$ curl -s -o /dev/null -w '%{http_code}\n' https://psicomarcelazamora.com//sobre-mi
+200
+$ curl -s -o /dev/null -w '%{http_code} %{redirect_url}\n' https://psicomarcelazamora.com/404.html
+301 https://psicomarcelazamora.com/404
+$ curl -s -o /dev/null -w '%{http_code}\n' https://psicomarcelazamora.com/404
+200
+$ curl -s https://psicomarcelazamora.com/esto-no-existe-12345 | grep -o '<link rel="canonical"[^>]*>'
+<link rel="canonical" href="https://psicomarcelazamora.com/404.html" />
+$ curl -sI --compressed https://psicomarcelazamora.com/esto-no-existe-12345 | grep -ciE '^content-encoding'
+0

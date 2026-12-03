@@ -1,0 +1,16 @@
+# PageSpeed Insights (web), consulta manual en el navegador integrado
+# Motivo: la API v5 sin clave respondió HTTP 429 (cuota anónima diaria agotada); ver psi-field-data.log.
+# Fecha: 2026-12-03T02:31Z (2 dic 2026, 8:31 p. m. GMT-6)
+# Informe: https://pagespeed.web.dev/analysis/https-psicomarcelazamora-com/q6ckqve9bq01mnazpqa519
+# URL analizada: https://psicomarcelazamora.com/
+
+[Celulares] Descubre lo que experimentan tus usuarios reales:
+  "El Informe sobre la experiencia del usuario en Chrome no tiene suficientes datos reales sobre la velocidad de esta página." -> No hay datos
+  No aparece la pestaña "Origen": tampoco hay datos agregados del origen.
+[Celulares] Laboratorio (Moto G Power emulado, Lighthouse 13.6.0, 4G lenta):
+  Rendimiento 84 · Accesibilidad 100 · Recomendaciones 100 · SEO 100
+  FCP 1.7 s · LCP 3.8 s · TBT 0 ms · CLS 0 · SI 4.9 s
+
+[Escritorio] Descubre lo que experimentan tus usuarios reales: No hay datos
+[Escritorio] Laboratorio (Lighthouse 13.6.0):
+  FCP 0.4 s · LCP 0.8 s · TBT 0 ms · CLS 0.039 · SI 0.5 s

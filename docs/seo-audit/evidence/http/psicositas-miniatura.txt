@@ -1,0 +1,17 @@
+# GET https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-8-thumb.webp
+# 2026-12-03T02:08:13Z
+HTTP/1.1 200 OK
+Content-Length: 14598
+Content-Type: image/webp
+Date: Thu, 03 Dec 2026 02:08:11 GMT
+Cache-Control: public, must-revalidate, max-age=30
+ETag: "90006568"
+Last-Modified: Thu, 03 Dec 2026 02:00:28 GMT
+Strict-Transport-Security: max-age=10886400; includeSubDomains; preload
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+X-DNS-Prefetch-Control: off
+
+
+# final=https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-8-thumb.webp status=200 redirects=0 http=1.1 bytes=14598

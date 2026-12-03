@@ -1,0 +1,783 @@
+{
+  "origin": "https://psicomarcelazamora.com",
+  "generatedAt": "2026-12-03T02:27:45.637Z",
+  "runsPerCase": 3,
+  "note": "Medianas de laboratorio (Lighthouse). No son datos de campo.",
+  "routes": {
+    "/ mobile": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.92,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 2056.064,
+      "lcp": 3157.7919999999995,
+      "tbt": 7.5,
+      "cls": 0,
+      "si": 2446.527090002996,
+      "ttfb": 156,
+      "lcpElement": "section.heroHome > div.container > div.heroHome__art > div.heroHome__image — <div class=\"heroHome__image\" style=\"background-image:url(/assets/marcela-retrato-BIVtZX8f.jpg)\">",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 460,
+        "resourceLoadDelay": 11,
+        "resourceLoadDuration": 354,
+        "elementRenderDelay": 199
+      },
+      "lcpDiscovery": {
+        "priorityHinted": true,
+        "requestDiscoverable": true,
+        "eagerlyLoaded": true
+      },
+      "transferBytesByType": {
+        "Document": 5936,
+        "Stylesheet": 7474,
+        "Image": 187414,
+        "Script": 205967,
+        "Manifest": 753,
+        "Font": 51535,
+        "Fetch": 542,
+        "Preflight": 0,
+        "Other": 9005
+      },
+      "requests": 13,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "first-contentful-paint (2.1 s)",
+        "largest-contentful-paint (3.2 s)",
+        "unminified-javascript (Est savings of 80 KiB)",
+        "unused-javascript (Est savings of 31 KiB)",
+        "image-delivery-insight (Est savings of 19 KiB)",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 890 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6190 B · 241 ms",
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 974 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 68637 B · ahorro 31753 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 100034 B · ahorro 81972 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 19555 B"
+        ],
+        "cache-insight": []
+      }
+    },
+    "/ desktop": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.97,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 913.6650000000001,
+      "lcp": 1093.6809999999998,
+      "tbt": 0,
+      "cls": 0.03717835366263125,
+      "si": 1061.4258572500794,
+      "ttfb": 165,
+      "lcpElement": "section.heroHome > div.container > div.heroHome__art > div.heroHome__image — <div class=\"heroHome__image\" style=\"background-image:url(/assets/marcela-retrato-BIVtZX8f.jpg)\">",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 386,
+        "resourceLoadDelay": 6,
+        "resourceLoadDuration": 474,
+        "elementRenderDelay": 142
+      },
+      "lcpDiscovery": {
+        "priorityHinted": true,
+        "requestDiscoverable": true,
+        "eagerlyLoaded": true
+      },
+      "transferBytesByType": {
+        "Document": 5945,
+        "Stylesheet": 7474,
+        "Image": 187375,
+        "Script": 205975,
+        "Manifest": 753,
+        "Font": 51535,
+        "Fetch": 540,
+        "Preflight": 0,
+        "Other": 8975
+      },
+      "requests": 13,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "unminified-javascript (Est savings of 82 KiB)",
+        "image-delivery-insight (Est savings of 20 KiB)",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 410 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 432 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6190 B · 130 ms"
+        ],
+        "unused-javascript": [],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 102772 B · ahorro 84215 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 20156 B"
+        ],
+        "cache-insight": []
+      }
+    },
+    "/terapia-ansiedad mobile": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.94,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 2036.77,
+      "lcp": 2036.77,
+      "tbt": 193.5,
+      "cls": 0,
+      "si": 2692.38782557529,
+      "ttfb": 145,
+      "lcpElement": "section.section > div.container > article.card > p — <p>",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 372,
+        "elementRenderDelay": 719
+      },
+      "lcpDiscovery": {},
+      "transferBytesByType": {
+        "Document": 4559,
+        "Stylesheet": 7540,
+        "Script": 205978,
+        "Image": 20513,
+        "Manifest": 753,
+        "Font": 51535,
+        "Preflight": 0,
+        "Fetch": 563,
+        "Other": 8975
+      },
+      "requests": 12,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "first-contentful-paint (2.0 s)",
+        "interactive (3.9 s)",
+        "unminified-javascript (Est savings of 63 KiB)",
+        "unused-javascript (Est savings of 43 KiB)",
+        "image-delivery-insight (Est savings of 19 KiB)",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 980 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 1017 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6256 B · 238 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 93209 B · ahorro 44129 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 78169 B · ahorro 64055 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 19555 B"
+        ],
+        "cache-insight": []
+      }
+    },
+    "/terapia-ansiedad desktop": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.98,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 894.354,
+      "lcp": 894.354,
+      "tbt": 0,
+      "cls": 0.003776080685062868,
+      "si": 1075.615382500322,
+      "ttfb": 132,
+      "lcpElement": "section.section > div.container > article.card > p — <p>",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 555,
+        "elementRenderDelay": 747
+      },
+      "lcpDiscovery": {},
+      "transferBytesByType": {
+        "Document": 4550,
+        "Stylesheet": 7510,
+        "Script": 205950,
+        "Image": 20513,
+        "Manifest": 744,
+        "Font": 51535,
+        "Preflight": 0,
+        "Fetch": 540,
+        "Other": 8966
+      },
+      "requests": 12,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "unminified-javascript (Est savings of 80 KiB)",
+        "unused-javascript (Est savings of 28 KiB)",
+        "image-delivery-insight (Est savings of 20 KiB)",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 380 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 432 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6226 B · 131 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 60442 B · ahorro 28616 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 100034 B · ahorro 81972 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 20156 B"
+        ],
+        "cache-insight": []
+      }
+    },
+    "/sobre-mi mobile": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.97,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 2070.44,
+      "lcp": 2070.44,
+      "tbt": 5.5,
+      "cls": 0,
+      "si": 2323.492956001386,
+      "ttfb": 190,
+      "lcpElement": "section.innerHero > div.container > div.innerHero__content > p.aboutLead — <p class=\"aboutLead\">",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 464,
+        "elementRenderDelay": 600
+      },
+      "lcpDiscovery": {},
+      "transferBytesByType": {
+        "Document": 5844,
+        "Stylesheet": 7510,
+        "Script": 205947,
+        "Image": 187339,
+        "Manifest": 753,
+        "Font": 51535,
+        "Preflight": 0,
+        "Fetch": 565,
+        "Other": 8966
+      },
+      "requests": 13,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "first-contentful-paint (2.1 s)",
+        "unminified-javascript (Est savings of 63 KiB)",
+        "unused-javascript (Est savings of 43 KiB)",
+        "image-delivery-insight (Est savings of 68 KiB)",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 910 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 976 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6226 B · 239 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 92470 B · ahorro 43724 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 78169 B · ahorro 64055 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg · 166678 B · ahorro 50254 B",
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 19555 B"
+        ],
+        "cache-insight": []
+      }
+    },
+    "/sobre-mi desktop": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.96,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 932.8030000000001,
+      "lcp": 1150.638,
+      "tbt": 0,
+      "cls": 0.01179540978390925,
+      "si": 1091.8404229168382,
+      "ttfb": 131,
+      "lcpElement": "main#main-content > section.innerHero > div.container > img.aboutHero__photo — <img class=\"aboutHero__photo\" src=\"/assets/marcela-retrato-BIVtZX8f.jpg\" width=\"899\" height=\"1600\" alt=\"Psicóloga Marcela Zamora\">",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 449,
+        "resourceLoadDelay": 27,
+        "resourceLoadDuration": 429,
+        "elementRenderDelay": 204
+      },
+      "lcpDiscovery": {
+        "priorityHinted": false,
+        "requestDiscoverable": true,
+        "eagerlyLoaded": true
+      },
+      "transferBytesByType": {
+        "Document": 5853,
+        "Stylesheet": 7519,
+        "Script": 205947,
+        "Image": 187396,
+        "Manifest": 744,
+        "Font": 51535,
+        "Preflight": 0,
+        "Fetch": 563,
+        "Other": 8975
+      },
+      "requests": 13,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "first-contentful-paint (1.0 s)",
+        "unminified-javascript (Est savings of 82 KiB)",
+        "unused-javascript (Est savings of 43 KiB)",
+        "image-delivery-insight (Est savings of 156 KiB)",
+        "lcp-discovery-insight",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 410 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 425 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6235 B · 124 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 92470 B · ahorro 43724 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 102772 B · ahorro 84215 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg · 166678 B · ahorro 139099 B",
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 20156 B"
+        ],
+        "cache-insight": []
+      }
+    },
+    "/contacto mobile": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.97,
+      "score_accessibility": 0.96,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 2028.5664999999997,
+      "lcp": 2028.5664999999997,
+      "tbt": 0,
+      "cls": 0,
+      "si": 2350.507621999838,
+      "ttfb": 166,
+      "lcpElement": "section.hero > div.container > div.hero__copy > p.hero__lead — <p class=\"hero__lead\">",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 526,
+        "elementRenderDelay": 648
+      },
+      "lcpDiscovery": {},
+      "transferBytesByType": {
+        "Document": 7579,
+        "Stylesheet": 7474,
+        "Script": 658461,
+        "Image": 87705,
+        "Manifest": 744,
+        "Font": 51535,
+        "Other": 9418,
+        "Preflight": 0,
+        "Fetch": 543,
+        "XHR": 92
+      },
+      "requests": 50,
+      "protocols": [
+        "h2",
+        "h3",
+        "data"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "maps.google.com",
+        "backend.leadconnectorhq.com",
+        "www.google.com",
+        "maps.gstatic.com",
+        "maps.googleapis.com",
+        ""
+      ],
+      "failingAudits": [
+        "first-contentful-paint (2.0 s)",
+        "color-contrast",
+        "unminified-javascript (Est savings of 82 KiB)",
+        "unused-javascript (Est savings of 25 KiB)",
+        "cache-insight (Est savings of 9 KiB)",
+        "image-delivery-insight (Est savings of 39 KiB)",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 900 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 976 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6190 B · 236 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 56349 B · ahorro 25943 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 102772 B · ahorro 84215 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 19555 B",
+          "https://psicomarcelazamora.com/assets/sede-heredia-GvXyW0wB.jpg · 25147 B · ahorro 10483 B",
+          "https://psicomarcelazamora.com/assets/sede-san-jose-Cn3H53YO.jpg · 24385 B · ahorro 9721 B"
+        ],
+        "cache-insight": [
+          "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i4470588&2i7923532&2e1&3u1 · 9613 B · ahorro 3845.2000000000003 B",
+          "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i4468496&2i7920029&2e1&3u1 · 7842 B · ahorro 3136.8 B",
+          "https://maps.googleapis.com/maps/api/js?key=<CLAVE-API>&paint_origin=&libraries=geometry,search&v=we · 3175 B · ahorro 2738.4375 B",
+          "https://maps.googleapis.com/maps/api/js?key=<CLAVE-API>&paint_origin=&libraries=geometry,search&v=we · 0 B"
+        ]
+      }
+    },
+    "/contacto desktop": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.97,
+      "score_accessibility": 0.96,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 897.2010000000004,
+      "lcp": 897.2010000000004,
+      "tbt": 0,
+      "cls": 0.006684820820734779,
+      "si": 1285.3492945815801,
+      "ttfb": 175,
+      "lcpElement": "section.hero > div.container > div.hero__copy > h1.h1 — <h1 class=\"h1 hero__title\">",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 467,
+        "elementRenderDelay": 1693
+      },
+      "lcpDiscovery": {},
+      "transferBytesByType": {
+        "Document": 7576,
+        "Stylesheet": 7483,
+        "Script": 658454,
+        "Image": 115175,
+        "Manifest": 744,
+        "Font": 51535,
+        "Other": 9422,
+        "Fetch": 563,
+        "Preflight": 0,
+        "XHR": 92
+      },
+      "requests": 50,
+      "protocols": [
+        "h2",
+        "h3",
+        "data"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "maps.google.com",
+        "backend.leadconnectorhq.com",
+        "www.google.com",
+        "maps.gstatic.com",
+        "maps.googleapis.com",
+        ""
+      ],
+      "failingAudits": [
+        "speed-index (1.7 s)",
+        "color-contrast",
+        "unminified-javascript (Est savings of 52 KiB)",
+        "unused-javascript (Est savings of 36 KiB)",
+        "cache-insight (Est savings of 20 KiB)",
+        "image-delivery-insight (Est savings of 58 KiB)",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 390 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 425 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6199 B · 131 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 80909 B · ahorro 37251 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 64741 B · ahorro 53051 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/sede-heredia-GvXyW0wB.jpg · 25147 B · ahorro 20248 B",
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 20156 B",
+          "https://psicomarcelazamora.com/assets/sede-san-jose-Cn3H53YO.jpg · 24385 B · ahorro 19486 B"
+        ],
+        "cache-insight": [
+          "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i4468272&2i7920029&2e1&3u1 · 22978 B · ahorro 9191.2 B",
+          "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i4470364&2i7923532&2e1&3u1 · 21947 B · ahorro 8778.800000000001 B",
+          "https://maps.googleapis.com/maps/api/js?key=<CLAVE-API>&paint_origin=&libraries=geometry,search&v=we · 3166 B · ahorro 2730.675 B",
+          "https://maps.googleapis.com/maps/api/js?key=<CLAVE-API>&paint_origin=&libraries=geometry,search&v=we · 0 B"
+        ]
+      }
+    },
+    "/psi-cositas mobile": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.93,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 2017.1515,
+      "lcp": 2901.3165000000004,
+      "tbt": 18.5,
+      "cls": 0,
+      "si": 2318.058889996966,
+      "ttfb": 163,
+      "lcpElement": "div.container > article.card > a > img.resourceCard__image — <img class=\"resourceCard__image psiCatalog__image\" src=\"/psi-cositas-images/<ID-DRIVE>-8-thumb.webp\" alt=\"Abrir foto de Psicositas 1 en una pestaña nueva\" load",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 450,
+        "resourceLoadDelay": 384,
+        "resourceLoadDuration": 128,
+        "elementRenderDelay": 157
+      },
+      "lcpDiscovery": {
+        "priorityHinted": false,
+        "requestDiscoverable": true,
+        "eagerlyLoaded": false
+      },
+      "transferBytesByType": {
+        "Document": 4168,
+        "Stylesheet": 7519,
+        "Script": 205970,
+        "Image": 220382,
+        "Manifest": 744,
+        "Font": 51535,
+        "Fetch": 564,
+        "Preflight": 0,
+        "Other": 8975
+      },
+      "requests": 26,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "first-contentful-paint (2.0 s)",
+        "largest-contentful-paint (2.9 s)",
+        "unminified-javascript (Est savings of 80 KiB)",
+        "unused-javascript (Est savings of 38 KiB)",
+        "image-delivery-insight (Est savings of 147 KiB)",
+        "lcp-discovery-insight",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 920 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 969 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6235 B · 238 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 89115 B · ahorro 38714 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 100034 B · ahorro 81972 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 19555 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-7-thumb.webp · 17680 B · ahorro 12095 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 17060 B · ahorro 11670 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 16400 B · ahorro 11219 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 16384 B · ahorro 11208 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 15126 B · ahorro 10347 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-7-thumb.webp · 14750 B · ahorro 10090 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-8-thumb.webp · 14598 B · ahorro 9986 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 14370 B · ahorro 9830 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-8-thumb.webp · 14208 B · ahorro 9719 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 13464 B · ahorro 9210 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-6-thumb.webp · 13306 B · ahorro 9102 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 12458 B · ahorro 8522 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 9638 B · ahorro 4225 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 9636 B · ahorro 4224 B"
+        ],
+        "cache-insight": []
+      }
+    },
+    "/psi-cositas desktop": {
+      "lighthouseVersion": "13.7.0",
+      "score_performance": 0.95,
+      "score_accessibility": 1,
+      "score_best-practices": 1,
+      "score_seo": 1,
+      "fcp": 994.5780000000001,
+      "lcp": 1194.6605,
+      "tbt": 0,
+      "cls": 0.00103159092014733,
+      "si": 1198.2868215001845,
+      "ttfb": 179,
+      "lcpElement": "div.container > article.card > a > img.resourceCard__image — <img class=\"resourceCard__image psiCatalog__image\" src=\"/psi-cositas-images/<ID-DRIVE>-8-thumb.webp\" alt=\"Abrir foto de Psicositas 1 en una pestaña nueva\" load",
+      "lcpBreakdownMs": {
+        "timeToFirstByte": 605,
+        "resourceLoadDelay": 525,
+        "resourceLoadDuration": 111,
+        "elementRenderDelay": 283
+      },
+      "lcpDiscovery": {
+        "priorityHinted": false,
+        "requestDiscoverable": true,
+        "eagerlyLoaded": false
+      },
+      "transferBytesByType": {
+        "Document": 4150,
+        "Stylesheet": 7549,
+        "Script": 205967,
+        "Image": 232265,
+        "Manifest": 753,
+        "Font": 51535,
+        "Preflight": 0,
+        "Fetch": 1546,
+        "Other": 8975
+      },
+      "requests": 27,
+      "protocols": [
+        "h2",
+        "h3"
+      ],
+      "thirdPartyHosts": [
+        "fonts.googleapis.com",
+        "api.psicoceo.com",
+        "fonts.gstatic.com",
+        "backend.leadconnectorhq.com"
+      ],
+      "failingAudits": [
+        "first-contentful-paint (1.0 s)",
+        "speed-index (1.4 s)",
+        "unminified-javascript (Est savings of 37 KiB)",
+        "unused-javascript (Est savings of 34 KiB)",
+        "bf-cache (1 failure reason)",
+        "image-delivery-insight (Est savings of 204 KiB)",
+        "lcp-discovery-insight",
+        "network-dependency-tree-insight",
+        "render-blocking-insight (Est savings of 390 ms)"
+      ],
+      "diagnosticItems": {
+        "render-blocking-insight": [
+          "https://fonts.googleapis.com/css2?family=Atma:wght@400;600&family=Montserrat:wght@400;600;700&displa · 1284 B · 453 ms",
+          "https://psicomarcelazamora.com/assets/index-BpW6GboE.css · 6265 B · 131 ms"
+        ],
+        "unused-javascript": [
+          "https://psicomarcelazamora.com/assets/index-DBrMd103.js · 80927 B · ahorro 35157 B"
+        ],
+        "unminified-javascript": [
+          "https://api.psicoceo.com/js/external-tracking.js · 46438 B · ahorro 38053 B"
+        ],
+        "image-delivery-insight": [
+          "https://psicomarcelazamora.com/assets/logo-header-D4xJkJAh.png · 20448 B · ahorro 20156 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-7-thumb.webp · 17680 B · ahorro 15947 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 17060 B · ahorro 15388 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 16400 B · ahorro 14793 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 16384 B · ahorro 14778 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 15126 B · ahorro 13644 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-7-thumb.webp · 14750 B · ahorro 13304 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-8-thumb.webp · 14598 B · ahorro 13167 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 14370 B · ahorro 12962 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-8-thumb.webp · 14208 B · ahorro 12816 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 13464 B · ahorro 12144 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-6-thumb.webp · 13306 B · ahorro 12002 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-5-thumb.webp · 12458 B · ahorro 11237 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 11930 B · ahorro 10761 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 9638 B · ahorro 7959 B",
+          "https://psicomarcelazamora.com/psi-cositas-images/<ID-DRIVE>-3-thumb.webp · 9636 B · ahorro 7957 B"
+        ],
+        "cache-insight": []
+      }
+    }
+  },
+  "fieldData": {
+    "source": "PageSpeed Insights API v5 (CrUX, ventana móvil de 28 días)",
+    "queriedAt": "2026-12-03T02:30:53.705Z",
+    "status": "SIN DATOS",
+    "originHasFieldData": null,
+    "note": "API v5 sin clave: HTTP 429. La web de PSI confirma que CrUX no tiene datos de la home ni del origen. No se sustituyen por datos de laboratorio.",
+    "results": [
+      {
+        "path": "/",
+        "strategy": "mobile",
+        "httpStatus": 429,
+        "error": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
+      },
+      {
+        "path": "/",
+        "strategy": "desktop",
+        "httpStatus": 429,
+        "error": "Quota exceeded for quota metric 'Queries' and limit 'Queries per day' of service 'pagespeedonline.googleapis.com' for consumer 'project_number:583797351490'."
+      }
+    ],
+    "web": {
+      "source": "pagespeed.web.dev (consulta manual)",
+      "queriedAt": "2026-12-03T02:31Z",
+      "report": "https://pagespeed.web.dev/analysis/https-psicomarcelazamora-com/q6ckqve9bq01mnazpqa519",
+      "mobile": "No hay datos (URL); sin pestaña de origen",
+      "desktop": "No hay datos",
+      "evidence": "evidence/logs/psi-web.txt"
+    }
+  }
+}

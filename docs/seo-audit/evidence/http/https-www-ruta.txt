@@ -1,0 +1,26 @@
+# GET https://www.psicomarcelazamora.com/sobre-mi
+# 2026-12-03T02:07:22Z
+HTTP/1.1 301 Moved Permanently
+Content-Length: 0
+Date: Thu, 03 Dec 2026 02:07:20 GMT
+Location: https://psicomarcelazamora.com/sobre-mi
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+
+HTTP/1.1 200 OK
+Content-Type: text/html
+Date: Thu, 03 Dec 2026 02:07:21 GMT
+Cache-Control: public, must-revalidate, max-age=30
+Content-Encoding: br
+ETag: "90006568"
+Last-Modified: Thu, 03 Dec 2026 02:00:28 GMT
+Transfer-Encoding: chunked
+Vary: Accept-Encoding
+Strict-Transport-Security: max-age=10886400; includeSubDomains; preload
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+X-DNS-Prefetch-Control: off
+
+
+# final=https://psicomarcelazamora.com/sobre-mi status=200 redirects=1 http=1.1 bytes=5460

@@ -1,0 +1,302 @@
+{
+ "vocabulario": {
+  "fuente": "https://schema.org/version/latest/schemaorg-current-https.jsonld",
+  "terminos": 3256
+ },
+ "paginas": 17,
+ "tipos": {
+  "Organization": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "Thing"
+   ],
+   "paginas": 17
+  },
+  "Country": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "cmns-ge:GeopoliticalEntity",
+    "AdministrativeArea",
+    "Place",
+    "Thing"
+   ],
+   "paginas": 17
+  },
+  "MedicalBusiness": {
+   "enVocabulario": true,
+   "capa": "health-lifesci.schema.org",
+   "ancestros": [
+    "LocalBusiness",
+    "Organization",
+    "Thing",
+    "Place"
+   ],
+   "paginas": 17
+  },
+  "Psychologist": {
+   "enVocabulario": false,
+   "capa": null,
+   "ancestros": [],
+   "paginas": 17
+  },
+  "PostalAddress": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "ContactPoint",
+    "StructuredValue",
+    "Intangible",
+    "Thing"
+   ],
+   "paginas": 17
+  },
+  "GeoCoordinates": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "StructuredValue",
+    "Intangible",
+    "Thing"
+   ],
+   "paginas": 17
+  },
+  "AdministrativeArea": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "Place",
+    "Thing"
+   ],
+   "paginas": 17
+  },
+  "Person": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "Thing"
+   ],
+   "paginas": 17
+  },
+  "CollegeOrUniversity": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "EducationalOrganization",
+    "CivicStructure",
+    "Place",
+    "Thing",
+    "Organization"
+   ],
+   "paginas": 17
+  },
+  "WebSite": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "CreativeWork",
+    "Thing"
+   ],
+   "paginas": 17
+  },
+  "BreadcrumbList": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "ItemList",
+    "Intangible",
+    "Thing"
+   ],
+   "paginas": 11
+  },
+  "ListItem": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "Intangible",
+    "Thing"
+   ],
+   "paginas": 11
+  },
+  "Service": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "Intangible",
+    "Thing"
+   ],
+   "paginas": 6
+  },
+  "ServiceChannel": {
+   "enVocabulario": true,
+   "capa": "core",
+   "ancestros": [
+    "Intangible",
+    "Thing"
+   ],
+   "paginas": 6
+  }
+ },
+ "problemas": [
+  {
+   "kind": "tipo desconocido en schema.org",
+   "detail": "Psychologist (raiz0.@graph[1])",
+   "pages": [
+    "/",
+    "/servicios",
+    "/sobre-mi",
+    "/recursos",
+    "/psi-cositas",
+    "/talleres",
+    "/contacto",
+    "/terapia-ansiedad",
+    "/imagen-corporal-conducta-alimentaria",
+    "/terapia-trauma",
+    "/autocuidado-limites-autoestima",
+    "/estres-perfeccionismo",
+    "/terapia-depresion",
+    "/politica-de-privacidad",
+    "/aviso-legal",
+    "/terminos-y-condiciones",
+    "/terminos-y-condiciones-eap"
+   ]
+  },
+  {
+   "kind": "tipo desconocido en schema.org",
+   "detail": "Psychologist (raiz0.@graph[2])",
+   "pages": [
+    "/",
+    "/servicios",
+    "/sobre-mi",
+    "/recursos",
+    "/psi-cositas",
+    "/talleres",
+    "/contacto",
+    "/terapia-ansiedad",
+    "/imagen-corporal-conducta-alimentaria",
+    "/terapia-trauma",
+    "/autocuidado-limites-autoestima",
+    "/estres-perfeccionismo",
+    "/terapia-depresion",
+    "/politica-de-privacidad",
+    "/aviso-legal",
+    "/terminos-y-condiciones",
+    "/terminos-y-condiciones-eap"
+   ]
+  }
+ ],
+ "idsInconsistentes": {},
+ "urls": {
+  "https://psicomarcelazamora.com": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+   "type": "image/png"
+  },
+  "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+   "type": "image/jpeg"
+  },
+  "https://www.instagram.com/psicomarcelazamora/": {
+   "status": 200,
+   "final": "https://www.instagram.com/psicomarcelazamora/",
+   "type": "text/html; charset=\"utf-8\""
+  },
+  "https://www.facebook.com/PsicoMarcelaZamora": {
+   "status": 200,
+   "final": "https://www.facebook.com/PsicoMarcelaZamora",
+   "type": "text/html; charset=\"utf-8\""
+  },
+  "https://psicomarcelazamora.com/contacto": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/contacto",
+   "type": "text/html"
+  },
+  "https://maps.app.goo.gl/6eB9cJSxreBWGnp27": {
+   "status": 200,
+   "final": "https://www.google.com/maps/place/Tree+Cowork/@10.0017168,-84.1141405,18z/data=!3m1!4b1!4m6!3m5!1s0x8fa0fbc40a069339:0x5",
+   "type": "text/html; charset=UTF-8"
+  },
+  "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9": {
+   "status": 200,
+   "final": "https://www.google.com/maps/place/Tree+Armonioso+San+Jos%C3%A9/@9.9276802,-84.0705392,17z/data=!3m1!4b1!4m6!3m5!1s0x8fa0",
+   "type": "text/html; charset=UTF-8"
+  },
+  "https://psicomarcelazamora.com/sobre-mi": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/sobre-mi",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+   "type": "image/jpeg"
+  },
+  "https://psicomarcelazamora.com/": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/servicios": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/servicios",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/recursos": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/recursos",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/psi-cositas": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/psi-cositas",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/talleres": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/talleres",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/terapia-ansiedad": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terapia-ansiedad",
+   "type": "text/html"
+  },
+  "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM": {
+   "status": 200,
+   "final": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM",
+   "type": "text/html;charset=utf-8"
+  },
+  "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/terapia-trauma": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terapia-trauma",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/autocuidado-limites-autoestima": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/autocuidado-limites-autoestima",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/estres-perfeccionismo": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/estres-perfeccionismo",
+   "type": "text/html"
+  },
+  "https://psicomarcelazamora.com/terapia-depresion": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terapia-depresion",
+   "type": "text/html"
+  }
+ }
+}

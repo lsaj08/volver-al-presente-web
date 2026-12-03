@@ -1,0 +1,49 @@
+{
+ "axeVersion": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "nodes": [
+    {
+     "target": ".innerHero__content > .sub",
+     "html": "<span class=\"sub\">Sobre mí</span>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": "h1",
+     "html": "<h1>¡Hola! soy Marcela Zamora, qué lindo encontrarnos en este espacio.</h1>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".aboutLead:nth-child(3)",
+     "html": "<p class=\"aboutLead\">Soy psicóloga con más de 12 años de experiencia acompañando a personas a buscar su bienestar y poder disfrutar de su presente.</p>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".aboutLead:nth-child(4)",
+     "html": "<p class=\"aboutLead\">Mi trabajo nace de una convicción sencilla: todas las personas pueden volver a sentirse en casa dentro de sí mismas. Por eso, en cada sesió",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".aboutLead:nth-child(5)",
+     "html": "<p class=\"aboutLead\">Hoy pongo al servicio de quienes acompaño mi experiencia, mi formación y un espacio seguro para explorar, ordenar y sanar. Caminamos juntas",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".innerHero__content > .innerHero__cta > .btn-secondary.btn[target=\"_blank\"]",
+     "html": "<a class=\"btn btn-secondary\" href=\"https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM\" target=\"_blank\" rel=\"noopener noreferrer\">Agendar sesión</a>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    }
+   ],
+   "count": 6
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://psicomarcelazamora.com/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/servicios</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/sobre-mi</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/recursos</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/psi-cositas</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/talleres</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/contacto</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/terapia-ansiedad</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/terapia-trauma</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/autocuidado-limites-autoestima</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/estres-perfeccionismo</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/terapia-depresion</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/politica-de-privacidad</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/aviso-legal</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/terminos-y-condiciones</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://psicomarcelazamora.com/terminos-y-condiciones-eap</loc><lastmod>2026-12-03</lastmod></url>
+</urlset>

@@ -1,0 +1,73 @@
+# Comando: SEO_TOOLS_DIR=... node tracking-check.mjs (código abajo)
+{
+ "seguimientoBloqueado": true,
+ "failed": [
+  "https://api.psicoceo.com/js/external-tracking.js -> net::ERR_FAILED"
+ ],
+ "thirdParty": [
+  "fonts.googleapis.com",
+  "api.psicoceo.com",
+  "fonts.gstatic.com"
+ ],
+ "dom": {
+  "title": "Psicóloga en Costa Rica | Marcela Zamora — Volver al Presente",
+  "canonical": "https://psicomarcelazamora.com/",
+  "robots": "index, follow, max-image-preview:large",
+  "bodyChildren": [
+   "DIV#root",
+   "SCRIPT"
+  ],
+  "iframes": 0,
+  "words": 469
+ }
+}
+{
+ "seguimientoBloqueado": false,
+ "failed": [],
+ "thirdParty": [
+  "fonts.googleapis.com",
+  "api.psicoceo.com",
+  "fonts.gstatic.com",
+  "backend.leadconnectorhq.com"
+ ],
+ "dom": {
+  "title": "Psicóloga en Costa Rica | Marcela Zamora — Volver al Presente",
+  "canonical": "https://psicomarcelazamora.com/",
+  "robots": "index, follow, max-image-preview:large",
+  "bodyChildren": [
+   "DIV#root",
+   "SCRIPT"
+  ],
+  "iframes": 0,
+  "words": 469
+ }
+}
+# --- código
+// Carga la home dos veces: con el seguimiento de PsicoCEO bloqueado y permitido.
+// Registra peticiones fallidas y si el script altera el DOM indexable.
+import { createRequire } from "node:module";
+const { chromium } = createRequire(process.env.SEO_TOOLS_DIR + "/noop.js")("playwright-core");
+const browser = await chromium.launch({ channel: "chrome", headless: true });
+for (const block of [true, false]) {
+  const context = await browser.newContext();
+  if (block) await context.route(/external-tracking\.js/, (r) => r.abort());
+  const page = await context.newPage();
+  const failed = [];
+  page.on("requestfailed", (r) => failed.push(`${r.url().slice(0, 90)} -> ${r.failure()?.errorText}`));
+  const thirdParty = new Set();
+  page.on("request", (r) => { const h = new URL(r.url()).host; if (h !== "psicomarcelazamora.com") thirdParty.add(h); });
+  await page.goto("https://psicomarcelazamora.com/", { waitUntil: "networkidle" });
+  await page.waitForTimeout(3000);
+  const dom = await page.evaluate(() => ({
+    title: document.title,
+    canonical: document.querySelector('link[rel=canonical]')?.href,
+    robots: document.querySelector('meta[name=robots]')?.content,
+    bodyChildren: [...document.body.children].map((e) => e.tagName + (e.id ? "#" + e.id : "")),
+    iframes: document.querySelectorAll("iframe").length,
+    words: document.querySelector("main").textContent.split(/\s+/).filter(Boolean).length,
+  }));
+  console.log(JSON.stringify({ seguimientoBloqueado: block, failed, thirdParty: [...thirdParty], dom }, null, 1));
+  await context.close();
+  await new Promise((r) => setTimeout(r, 1500));
+}
+await browser.close();

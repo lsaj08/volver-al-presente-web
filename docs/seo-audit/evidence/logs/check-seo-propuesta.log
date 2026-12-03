@@ -1,0 +1,24 @@
+# 2026-12-03T07:26:41.499Z aserciones propuestas sobre dist/ (build local sin catálogo de Psicositas)
+FALLA / — tipos desconocidos: Psychologist
+FALLA /servicios — tipos desconocidos: Psychologist
+FALLA /sobre-mi — tipos desconocidos: Psychologist
+FALLA /recursos — tipos desconocidos: Psychologist
+FALLA /psi-cositas — tipos desconocidos: Psychologist
+FALLA /talleres — tipos desconocidos: Psychologist
+FALLA /contacto — tipos desconocidos: Psychologist; sin BreadcrumbList
+FALLA /terapia-ansiedad — tipos desconocidos: Psychologist
+FALLA /imagen-corporal-conducta-alimentaria — tipos desconocidos: Psychologist
+FALLA /terapia-trauma — tipos desconocidos: Psychologist
+FALLA /autocuidado-limites-autoestima — tipos desconocidos: Psychologist
+FALLA /estres-perfeccionismo — tipos desconocidos: Psychologist
+FALLA /terapia-depresion — tipos desconocidos: Psychologist
+FALLA /politica-de-privacidad — tipos desconocidos: Psychologist
+FALLA /aviso-legal — tipos desconocidos: Psychologist
+FALLA /terminos-y-condiciones — tipos desconocidos: Psychologist
+FALLA /terminos-y-condiciones-eap — tipos desconocidos: Psychologist
+FALLA /404.html — tipos desconocidos: Psychologist
+mutación noindex-extra    DETECTADA — más de un meta robots
+mutación cuerpo-vacio     DETECTADA — contenido corto (12 palabras)
+mutación tipo-desconocido DETECTADA — tipos desconocidos: Psychologist, TipoQueNoExiste
+mutación sin-migas        DETECTADA — sin BreadcrumbList
+mutación lazy-en-lcp      DETECTADA — imagen LCP con loading=lazy

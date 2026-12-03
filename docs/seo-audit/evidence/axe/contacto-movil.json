@@ -1,0 +1,68 @@
+{
+ "axeVersion": "4.14.1",
+ "violations": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "nodes": [
+    {
+     "target": ".sectionLabel",
+     "html": "<div class=\"sectionLabel\">Atención Presencial</div>",
+     "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.7 (foreground color: #837f87, background color: #fbf7fc, font size: 9.8pt (13px), font weight: bold). Expected contrast ratio of 4.5:1"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "nodes": [
+    {
+     "target": ".hero__kicker",
+     "html": "<div class=\"hero__kicker sub\">Contacto / Agendar terapia</div>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+    },
+    {
+     "target": "h1",
+     "html": "<h1 class=\"h1 hero__title\">Tu primer paso puede ser un mensaje simple</h1>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+    },
+    {
+     "target": ".hero__lead",
+     "html": "<p class=\"hero__lead\">Si llegaste con ansiedad, dudas o vergüenza, está bien. Podés iniciar en modalidad online o Presencial, escribiendo algo tan sencillo como",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+    },
+    {
+     "target": ".channelWhatsApp",
+     "html": "<a class=\"btn channelWhatsApp\" href=\"https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20sesi%C3%B3n.%20%C2%BFQu%C3%A9%20horarios%20te",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+    },
+    {
+     "target": ".hero__cta > .btn-secondary[target=\"_blank\"][rel=\"noopener noreferrer\"]",
+     "html": "<a class=\"btn btn-secondary\" href=\"https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM\" target=\"_blank\" rel=\"noopener noreferrer\">",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+    },
+    {
+     "target": "h2",
+     "html": "<h2 class=\"h2 sectionTitle\">Elegí la modalidad que mejor se adapte a vos</h2>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+    }
+   ],
+   "count": 6
+  }
+ ]
+}

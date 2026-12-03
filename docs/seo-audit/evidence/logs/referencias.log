@@ -1,0 +1,18 @@
+# 2026-12-03T07:45:10Z
+https://developers.google.com/search/docs/appearance/structured-data/local-business | HTTP 200 | término "openingHoursSpecification": sí
+https://developers.google.com/search/docs/appearance/structured-data/breadcrumb | HTTP 200 | término "itemListElement": sí
+https://developers.google.com/search/docs/appearance/structured-data/organization | HTTP 200 | término "112x112": sí
+https://developers.google.com/search/docs/appearance/site-names | HTTP 200 | término "alternateName": sí
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap | HTTP 200 | término "lastmod": sí
+https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading | HTTP 200 | término "canonical": sí
+https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics | HTTP 200 | término "noindex": sí
+https://developers.google.com/search/docs/appearance/google-images | HTTP 200 | término "alt": sí
+https://developers.google.com/search/docs/appearance/core-web-vitals | HTTP 200 | término "Largest Contentful Paint": sí
+https://web.dev/articles/vitals | HTTP 200 | término "2.5 seconds": sí
+https://web.dev/articles/lcp-lazy-loading | HTTP 200 | término "lazy": sí
+https://developers.google.com/speed/docs/insights/v5/about | HTTP 200 | término "Chrome User Experience Report": sí
+https://developers.google.com/search/blog/2024/12/crawling-december-caching | HTTP 200 | término "ETag": sí
+https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows | HTTP 200 | término "start of every hour": sí
+https://learn.microsoft.com/en-us/azure/static-web-apps/configuration | HTTP 200 | término "trailingSlash": sí
+https://schema.org/version/latest/schemaorg-current-https.jsonld | HTTP 200 | término "schema:MedicalBusiness": sí
+https://developers.google.com/workspace/drive/api/reference/rest/v3/files | HTTP 200 | término "monotonically increasing version number": sí

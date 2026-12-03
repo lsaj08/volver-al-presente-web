@@ -1,0 +1,44 @@
+{
+ "axeVersion": "4.14.1",
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "help": "Elements must meet minimum color contrast ratio thresholds",
+   "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "nodes": [
+    {
+     "target": ".innerHero__content > .sub",
+     "html": "<span class=\"sub\">Acompañamiento psicológico</span>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": "h1",
+     "html": "<h1>Terapia para la ansiedad</h1>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".innerHero__content > p",
+     "html": "<p>Cuando la alarma no se apaga, puedes aprender a bajar el volumen.</p>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".innerHero__content > .innerHero__cta > .btn-secondary[target=\"_blank\"][rel=\"noopener noreferrer\"]",
+     "html": "<a class=\"btn btn-secondary\" href=\"https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM\" target=\"_blank\" rel=\"noopener noreferrer\">Agendar sesión</a>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+    },
+    {
+     "target": ".section:nth-child(2) > .infoGrid.container > article:nth-child(2) > ul > li:nth-child(1)",
+     "html": "<li>Te preocupás “por todo” y te cuesta apagar la mente.</li>",
+     "summary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+    }
+   ],
+   "count": 5
+  }
+ ]
+}

@@ -1,0 +1,621 @@
+{
+ "origin": "https://psicomarcelazamora.com",
+ "viewport": "390x844",
+ "tags": [
+  "wcag2a",
+  "wcag2aa",
+  "wcag21a",
+  "wcag21aa",
+  "wcag22aa"
+ ],
+ "generatedAt": "2026-12-03T02:37:04.046Z",
+ "routes": {
+  "/": {
+   "words": 469,
+   "mainTextHash": "69ab98b70c",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "ctas": [
+    {
+     "text": "Escribir por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 930,
+     "aboveFold": false
+    },
+    {
+     "text": "Agendar sesión",
+     "href": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM",
+     "top": 987,
+     "aboveFold": false
+    },
+    {
+     "text": "Encontrar una modalidad para empezar",
+     "href": "/contacto",
+     "top": 2104,
+     "aboveFold": false
+    },
+    {
+     "text": "¿Cómo agendar terapia con Marcela Zamora?",
+     "href": null,
+     "top": 3527,
+     "aboveFold": false
+    },
+    {
+     "text": "Contacto",
+     "href": "/contacto",
+     "top": 4182,
+     "aboveFold": false
+    },
+    {
+     "text": "WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 4238,
+     "aboveFold": false
+    }
+   ],
+   "overlays": [],
+   "elementsWithMotion": 12,
+   "menuButton": {
+    "visible": true,
+    "expanded": "false",
+    "label": "Abrir menú"
+   },
+   "navVisibleBeforeOpen": false,
+   "parityWithDesktop": {
+    "desktopWords": 469,
+    "sameMainText": true
+   },
+   "menuOpen": {
+    "expanded": "true",
+    "visibleLinks": 7
+   },
+   "menuAfterEscape": {
+    "expanded": "false",
+    "focusOnButton": true
+   },
+   "focus": [
+    {
+     "el": "a Escribir por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Agendar sesión",
+     "indicator": true
+    },
+    {
+     "el": "a Ansiedad",
+     "indicator": true
+    },
+    {
+     "el": "a Imagen corporal y alimentación",
+     "indicator": true
+    },
+    {
+     "el": "a Trauma y experiencias difícile",
+     "indicator": true
+    },
+    {
+     "el": "a Autocuidado, límites y autoest",
+     "indicator": true
+    },
+    {
+     "el": "a Estrés y perfeccionismo",
+     "indicator": true
+    },
+    {
+     "el": "a Depresión",
+     "indicator": true
+    },
+    {
+     "el": "a Ver acompañamiento en comida y",
+     "indicator": true
+    },
+    {
+     "el": "a Encontrar una modalidad para e",
+     "indicator": true
+    },
+    {
+     "el": "a Conocer enfoque terapéutico",
+     "indicator": true
+    },
+    {
+     "el": "button ¿Cómo agendar terapia con Marc",
+     "indicator": true
+    }
+   ],
+   "focusWithoutIndicator": [],
+   "axe": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+     "color-contrast (9)"
+    ]
+   }
+  },
+  "/terapia-ansiedad": {
+   "words": 255,
+   "mainTextHash": "908c6e6d89",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "ctas": [
+    {
+     "text": "Escribir por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 297,
+     "aboveFold": true
+    },
+    {
+     "text": "Agendar sesión",
+     "href": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM",
+     "top": 354,
+     "aboveFold": true
+    },
+    {
+     "text": "Coordinar por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 1480,
+     "aboveFold": false
+    },
+    {
+     "text": "Escribir por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 2953,
+     "aboveFold": false
+    },
+    {
+     "text": "Agendar sesión",
+     "href": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM",
+     "top": 3010,
+     "aboveFold": false
+    },
+    {
+     "text": "Contacto",
+     "href": "/contacto",
+     "top": 3170,
+     "aboveFold": false
+    },
+    {
+     "text": "WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 3226,
+     "aboveFold": false
+    }
+   ],
+   "overlays": [],
+   "elementsWithMotion": 9,
+   "menuButton": {
+    "visible": true,
+    "expanded": "false",
+    "label": "Abrir menú"
+   },
+   "navVisibleBeforeOpen": false,
+   "parityWithDesktop": {
+    "desktopWords": 255,
+    "sameMainText": true
+   },
+   "menuOpen": {
+    "expanded": "true",
+    "visibleLinks": 7
+   },
+   "menuAfterEscape": {
+    "expanded": "false",
+    "focusOnButton": true
+   },
+   "focus": [
+    {
+     "el": "a Escribir por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Agendar sesión",
+     "indicator": true
+    },
+    {
+     "el": "a Coordinar por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Estrés y perfeccionismo",
+     "indicator": true
+    },
+    {
+     "el": "a Depresión",
+     "indicator": true
+    },
+    {
+     "el": "a Ver todos los servicios",
+     "indicator": true
+    },
+    {
+     "el": "a Escribir por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Agendar sesión",
+     "indicator": true
+    },
+    {
+     "el": "a +506 8565 0659",
+     "indicator": true
+    },
+    {
+     "el": "a Contacto",
+     "indicator": true
+    },
+    {
+     "el": "a Política de Privacidad",
+     "indicator": true
+    },
+    {
+     "el": "a Aviso Legal",
+     "indicator": true
+    }
+   ],
+   "focusWithoutIndicator": [],
+   "axe": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+     "color-contrast (5)"
+    ]
+   }
+  },
+  "/sobre-mi": {
+   "words": 732,
+   "mainTextHash": "5210a58ce7",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "ctas": [
+    {
+     "text": "Escribir por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 845,
+     "aboveFold": false
+    },
+    {
+     "text": "Agendar sesión",
+     "href": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM",
+     "top": 902,
+     "aboveFold": false
+    },
+    {
+     "text": "Escribir por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 5789,
+     "aboveFold": false
+    },
+    {
+     "text": "Agendar sesión",
+     "href": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM",
+     "top": 5846,
+     "aboveFold": false
+    },
+    {
+     "text": "Contacto",
+     "href": "/contacto",
+     "top": 6007,
+     "aboveFold": false
+    },
+    {
+     "text": "WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 6063,
+     "aboveFold": false
+    }
+   ],
+   "overlays": [],
+   "elementsWithMotion": 5,
+   "menuButton": {
+    "visible": true,
+    "expanded": "false",
+    "label": "Abrir menú"
+   },
+   "navVisibleBeforeOpen": false,
+   "parityWithDesktop": {
+    "desktopWords": 732,
+    "sameMainText": true
+   },
+   "menuOpen": {
+    "expanded": "true",
+    "visibleLinks": 7
+   },
+   "menuAfterEscape": {
+    "expanded": "false",
+    "focusOnButton": true
+   },
+   "focus": [
+    {
+     "el": "a Escribir por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Agendar sesión",
+     "indicator": true
+    },
+    {
+     "el": "a Escribir por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Agendar sesión",
+     "indicator": true
+    },
+    {
+     "el": "a +506 8565 0659",
+     "indicator": true
+    },
+    {
+     "el": "a Contacto",
+     "indicator": true
+    },
+    {
+     "el": "a Política de Privacidad",
+     "indicator": true
+    },
+    {
+     "el": "a Aviso Legal",
+     "indicator": true
+    },
+    {
+     "el": "a Términos y condiciones",
+     "indicator": true
+    },
+    {
+     "el": "a Términos EAP",
+     "indicator": true
+    },
+    {
+     "el": "a WhatsApp",
+     "indicator": true
+    },
+    null
+   ],
+   "focusWithoutIndicator": [],
+   "axe": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+     "color-contrast (6)"
+    ]
+   }
+  },
+  "/contacto": {
+   "words": 279,
+   "mainTextHash": "d3350634ee",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "ctas": [
+    {
+     "text": "Escribir por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 390,
+     "aboveFold": true
+    },
+    {
+     "text": "Agendar sesión",
+     "href": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM",
+     "top": 447,
+     "aboveFold": true
+    },
+    {
+     "text": "Agendar",
+     "href": null,
+     "top": 1297,
+     "aboveFold": false
+    },
+    {
+     "text": "Agendar",
+     "href": null,
+     "top": 1675,
+     "aboveFold": false
+    },
+    {
+     "text": "Agendar",
+     "href": null,
+     "top": 2309,
+     "aboveFold": false
+    },
+    {
+     "text": "¿Cómo agendar terapia con Marcela Zamora?",
+     "href": null,
+     "top": 2730,
+     "aboveFold": false
+    },
+    {
+     "text": "",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 774,
+     "aboveFold": true
+    },
+    {
+     "text": "Contacto",
+     "href": "/contacto",
+     "top": 3402,
+     "aboveFold": false
+    },
+    {
+     "text": "WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 3458,
+     "aboveFold": false
+    }
+   ],
+   "overlays": [],
+   "elementsWithMotion": 16,
+   "menuButton": {
+    "visible": true,
+    "expanded": "false",
+    "label": "Abrir menú"
+   },
+   "navVisibleBeforeOpen": false,
+   "parityWithDesktop": {
+    "desktopWords": 279,
+    "sameMainText": true
+   },
+   "menuOpen": {
+    "expanded": "true",
+    "visibleLinks": 7
+   },
+   "menuAfterEscape": {
+    "expanded": "false",
+    "focusOnButton": true
+   },
+   "focus": [
+    {
+     "el": "a Escribir por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Agendar sesión",
+     "indicator": true
+    },
+    {
+     "el": "button Agendar",
+     "indicator": true
+    },
+    {
+     "el": "button Agendar",
+     "indicator": true
+    },
+    {
+     "el": "a Maps",
+     "indicator": true
+    },
+    {
+     "el": "a Waze",
+     "indicator": true
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+     "el": "button Agendar",
+     "indicator": true
+    }
+   ],
+   "focusWithoutIndicator": [],
+   "axe": {
+    "version": "4.14.1",
+    "violations": [
+     "serious color-contrast (1)"
+    ],
+    "incomplete": [
+     "color-contrast (6)"
+    ]
+   }
+  },
+  "/psi-cositas": {
+   "words": 22,
+   "mainTextHash": "ccafd691c1",
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "ctas": [
+    {
+     "text": "Consultar precios por WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 279,
+     "aboveFold": true
+    },
+    {
+     "text": "Contacto",
+     "href": "/contacto",
+     "top": 4132,
+     "aboveFold": false
+    },
+    {
+     "text": "WhatsApp",
+     "href": "https://wa.me/50685650659?text=Hola%2C%20me%20gustar%C3%ADa%",
+     "top": 4188,
+     "aboveFold": false
+    }
+   ],
+   "overlays": [],
+   "elementsWithMotion": 6,
+   "menuButton": {
+    "visible": true,
+    "expanded": "false",
+    "label": "Abrir menú"
+   },
+   "navVisibleBeforeOpen": false,
+   "parityWithDesktop": {
+    "desktopWords": 22,
+    "sameMainText": true
+   },
+   "menuOpen": {
+    "expanded": "true",
+    "visibleLinks": 7
+   },
+   "menuAfterEscape": {
+    "expanded": "false",
+    "focusOnButton": true
+   },
+   "focus": [
+    {
+     "el": "a Consultar precios por WhatsApp",
+     "indicator": true
+    },
+    {
+     "el": "a Todas",
+     "indicator": true
+    },
+    {
+     "el": "a Libros para colorear",
+     "indicator": true
+    },
+    {
+     "el": "a Pines",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    },
+    {
+     "el": "a ",
+     "indicator": true
+    }
+   ],
+   "focusWithoutIndicator": [],
+   "axe": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+     "color-contrast (3)"
+    ]
+   }
+  }
+ },
+ "reducedMotionRulesInSource": {
+  "contacto.css": 0,
+  "global.css": 0,
+  "home.css": 0,
+  "internal.css": 0,
+  "terms.css": 0
+ }
+}

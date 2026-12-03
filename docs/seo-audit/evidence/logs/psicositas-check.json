@@ -1,0 +1,66 @@
+[
+ {
+  "at": "2026-12-03T02:35:56.360Z",
+  "page": {
+   "status": 200,
+   "etag": "\"90006568\"",
+   "lastModified": "Thu, 03 Dec 2026 02:00:28 GMT",
+   "articlesInStaticHtml": 15,
+   "thumbnailsInStaticHtml": 15,
+   "thumbnailListHash": "65ca82ab9cfc3d8c",
+   "versionsInStaticHtml": [
+    "8",
+    "7",
+    "6",
+    "5",
+    "8",
+    "7",
+    "5",
+    "5",
+    "5",
+    "5",
+    "3",
+    "3",
+    "3",
+    "3",
+    "3"
+   ],
+   "lazyImages": 15,
+   "imagesWithDimensions": 0,
+   "genericAlts": 15,
+   "namedAlts": 0,
+   "paginationText": "Página 1 de 8",
+   "nextPageLinkInStaticHtml": true,
+   "categoryLinksInStaticHtml": 2,
+   "canonical": "https://psicomarcelazamora.com/psi-cositas"
+  },
+  "sitemap": {
+   "status": 200,
+   "etag": "\"90006568\"",
+   "lastModified": "Thu, 03 Dec 2026 02:00:28 GMT",
+   "lastmodValues": [
+    "2026-12-03"
+   ],
+   "urls": 17
+  },
+  "bundle": {
+   "path": "/assets/index-DBrMd103.js",
+   "status": 200,
+   "bytes": 312375,
+   "uniqueImageUrls": 218,
+   "itemFields": [
+    "src",
+    "thumbnail",
+    "name",
+    "categoryId"
+   ],
+   "categoryIdsPublished": true,
+   "driveMetadata": {
+    "fileIdsInImageNames": true,
+    "emailsInItems": 0,
+    "ownersOrLinks": false,
+    "manifestItems": 109
+   }
+  }
+ }
+]
