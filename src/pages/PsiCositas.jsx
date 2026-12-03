@@ -15,9 +15,6 @@ const categories = manifest?.categories ?? [];
 const filters = [
   { id: "", name: "Todas" },
   ...categories,
-  ...(images.some(({ categoryId }) => !categoryId)
-    ? [{ id: "sin-categoria", name: "Sin categoría" }]
-    : []),
 ];
 const pageSize = 15;
 
@@ -38,7 +35,7 @@ export default function PsiCositas() {
   const requestedCategory = hydrated ? searchParams.get("categoria") : null;
   const category = filters.find(({ id }) => id === requestedCategory)?.id ?? "";
   const filteredImages = category
-    ? images.filter(({ categoryId }) => (categoryId ?? "sin-categoria") === category)
+    ? images.filter(({ categoryId }) => categoryId === category)
     : images;
   const pageCount = Math.max(1, Math.ceil(filteredImages.length / pageSize));
   const requestedPage = Number(searchParams.get("pagina"));

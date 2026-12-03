@@ -76,8 +76,8 @@ Azure Static Web Apps recompila el sitio cada hora en punto cuando la federació
 está configurada. También se puede ejecutar el workflow manualmente desde `main`. Cada
 sincronización publica las imágenes JPEG, PNG, WebP, GIF y AVIF que están
 en la carpeta de Drive y en sus subcarpetas directas. Cada subcarpeta crea una
-categoría con su nombre. Las fotos de la carpeta principal se muestran en
-**Sin categoría**, y **Todas** incluye el catálogo completo. Los cambios de
+categoría con su nombre. Las fotos de la carpeta principal aparecen solo en
+**Todas**, que incluye el catálogo completo. Los cambios de
 carpeta se reflejan en la siguiente publicación exitosa.
 
 1. Habilitá Google Drive API, IAM, Security Token Service e IAM Service Account
