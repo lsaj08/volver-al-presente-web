@@ -5,6 +5,7 @@ import sharp from "sharp";
 
 const api = "https://www.googleapis.com/drive/v3/files";
 const folderId = "1HOlha49n8MGyMK5F-fVPqRaMDR2zAALw";
+const folderMime = "application/vnd.google-apps.folder";
 const images = new URL("../public/psi-cositas-images/", import.meta.url);
 const manifest = new URL("../src/data/psiCositas.generated.json", import.meta.url);
 const extensions = new Map([
@@ -18,23 +19,38 @@ async function request(url, options) {
   return response;
 }
 
-async function sync(token) {
-  const headers = { Authorization: `Bearer ${token}` };
-  await request(`${api}/${folderId}?fields=id`, { headers });
+async function* listChildren(parent, mimeFilter, headers) {
   const params = new URLSearchParams({
-    q: `'${folderId}' in parents and trashed = false and mimeType contains 'image/'`,
+    q: `'${parent}' in parents and trashed = false and (${mimeFilter})`,
     fields: "nextPageToken,incompleteSearch,files(id,name,mimeType,version)",
     orderBy: "name_natural",
     pageSize: "100",
   });
+  do {
+    const response = await request(`${api}?${params}`, { headers });
+    const { files, nextPageToken, incompleteSearch } = await response.json();
+    if (incompleteSearch) throw new Error("Drive devolvió una lista incompleta");
+    yield* files;
+    params.delete("pageToken");
+    if (nextPageToken) params.set("pageToken", nextPageToken);
+  } while (params.has("pageToken"));
+}
+
+async function sync(token) {
+  const headers = { Authorization: `Bearer ${token}` };
+  await request(`${api}/${folderId}?fields=id`, { headers });
+  const imageFilter = "mimeType contains 'image/'";
+  const categories = [];
   const catalog = [];
   const temporary = pathToFileURL(await mkdtemp(new URL("../public/catalog-stage-", import.meta.url)) + sep);
   try {
-    do {
-      const response = await request(`${api}?${params}`, { headers });
-      const { files, nextPageToken, incompleteSearch } = await response.json();
-      if (incompleteSearch) throw new Error("Drive devolvió una lista incompleta");
-      for (const { id, name, mimeType, version } of files) {
+    async function saveImages(files, categoryId = null) {
+      for await (const { id, name, mimeType, version } of files) {
+        if (mimeType === folderMime && categoryId === null) {
+          if (!/^[\w-]+$/.test(id)) throw new Error("Drive devolvió un ID de carpeta inválido");
+          categories.push({ id, name });
+          continue;
+        }
         const extension = extensions.get(mimeType);
         if (!extension) continue;
         if (!/^[\w-]+$/.test(id) || !/^\d+$/.test(version)) {
@@ -55,15 +71,19 @@ async function sync(token) {
           src: `/psi-cositas-images/${filename}`,
           thumbnail: `/psi-cositas-images/${thumbnail}`,
           name: /^\d{8}_\d{6}$/.test(title) ? null : title,
+          categoryId,
         });
       }
-      params.delete("pageToken");
-      if (nextPageToken) params.set("pageToken", nextPageToken);
-    } while (params.has("pageToken"));
+    }
+
+    await saveImages(listChildren(folderId, `${imageFilter} or mimeType = '${folderMime}'`, headers));
+    for (const { id } of categories) {
+      await saveImages(listChildren(id, imageFilter, headers), id);
+    }
 
     await rm(images, { recursive: true, force: true });
     await rename(temporary, images);
-    await writeFile(manifest, JSON.stringify(catalog));
+    await writeFile(manifest, JSON.stringify({ images: catalog, categories }));
     console.log(`Psicositas: ${catalog.length} imágenes sincronizadas.`);
   } finally {
     await rm(temporary, { recursive: true, force: true });

@@ -146,12 +146,20 @@
   object-fit: contain;
 }
 
+.psiCatalog__filters,
 .psiCatalog__pagination {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-wrap: wrap;
   gap: 12px;
+}
+
+.psiCatalog__filters {
+  margin-bottom: 24px;
+}
+
+.psiCatalog__pagination {
   margin-top: 24px;
 }
 

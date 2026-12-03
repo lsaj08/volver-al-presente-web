@@ -6,12 +6,26 @@ import { buildWhatsAppLink, EXTERNAL_LINKS, isPlaceholderUrl } from "../data/ext
 import { SITE_MESSAGES } from "../data/content.js";
 import "../styles/internal.css";
 
-const images = import.meta.glob("../data/psiCositas.generated.json", {
+const manifest = import.meta.glob("../data/psiCositas.generated.json", {
   eager: true,
   import: "default",
-})["../data/psiCositas.generated.json"] ?? [];
+})["../data/psiCositas.generated.json"];
+const images = Array.isArray(manifest) ? manifest : manifest?.images ?? [];
+const categories = manifest?.categories ?? [];
+const filters = [
+  { id: "", name: "Todas" },
+  ...categories,
+  ...(images.some(({ categoryId }) => !categoryId)
+    ? [{ id: "sin-categoria", name: "Sin categoría" }]
+    : []),
+];
 const pageSize = 15;
-const pageCount = Math.max(1, Math.ceil(images.length / pageSize));
+
+function catalogUrl(category, page = 1) {
+  const params = new URLSearchParams({ pagina: String(page) });
+  if (category) params.set("categoria", category);
+  return `?${params}#catalogo-psicositas`;
+}
 
 // El HTML estático siempre contiene la primera página. Leer la URL tras hidratar evita diferencias.
 const subscribeToHydration = () => () => {};
@@ -21,13 +35,19 @@ const serverSnapshot = () => false;
 export default function PsiCositas() {
   const [searchParams] = useSearchParams();
   const hydrated = useSyncExternalStore(subscribeToHydration, clientSnapshot, serverSnapshot);
+  const requestedCategory = hydrated ? searchParams.get("categoria") : null;
+  const category = filters.find(({ id }) => id === requestedCategory)?.id ?? "";
+  const filteredImages = category
+    ? images.filter(({ categoryId }) => (categoryId ?? "sin-categoria") === category)
+    : images;
+  const pageCount = Math.max(1, Math.ceil(filteredImages.length / pageSize));
   const requestedPage = Number(searchParams.get("pagina"));
   const page = hydrated && Number.isSafeInteger(requestedPage)
     ? Math.min(pageCount, Math.max(1, requestedPage))
     : 1;
   const firstImage = (page - 1) * pageSize;
-  const hasImages = images.length > 0;
-  const catalogAvailable = !hasImages && !isPlaceholderUrl(EXTERNAL_LINKS.canvaCatalog);
+  const hasCatalog = images.length > 0 || categories.length > 0;
+  const catalogAvailable = !hasCatalog && !isPlaceholderUrl(EXTERNAL_LINKS.canvaCatalog);
   usePageMeta(
     "Psicositas | Materiales de bienestar emocional",
     "Materiales físicos, recursos especiales y productos vinculados al bienestar emocional.",
@@ -54,17 +74,34 @@ export default function PsiCositas() {
               {catalogAvailable ? "Ver catálogo en Canva" : SITE_MESSAGES.catalogContact}
             </a>
           </div>
-          {!hasImages && !catalogAvailable && (
+          {!hasCatalog && !catalogAvailable && (
             <p className="muted">
               {SITE_MESSAGES.catalogPending}
             </p>
           )}
         </div>
       </section>
-      {hasImages && (
+      {hasCatalog && (
         <section id="catalogo-psicositas" className="section" aria-label="Catálogo de Psicositas">
+          {categories.length > 0 && (
+            <nav className="container psiCatalog__filters" aria-label="Categorías del catálogo">
+              {filters.map(({ id, name }) => (
+                <Link
+                  key={id}
+                  className={id === category ? "btn btn-primary" : "btn btn-secondary"}
+                  aria-current={id === category ? "true" : undefined}
+                  to={catalogUrl(id)}
+                >
+                  {name}
+                </Link>
+              ))}
+            </nav>
+          )}
+          {filteredImages.length === 0 && (
+            <p className="container muted">Todavía no hay fotos en esta categoría.</p>
+          )}
           <div className="container cardGrid cardGrid--editorial">
-            {images.slice(firstImage, firstImage + pageSize).map(({ src, thumbnail, name }, index) => (
+            {filteredImages.slice(firstImage, firstImage + pageSize).map(({ src, thumbnail, name }, index) => (
               <article className="card resourceCard" key={src}>
                 <a href={src} target="_blank" rel="noopener noreferrer">
                   <img
@@ -82,11 +119,11 @@ export default function PsiCositas() {
           {pageCount > 1 && (
             <nav className="container psiCatalog__pagination" aria-label="Páginas del catálogo">
               {page > 1 && (
-                <Link className="btn btn-secondary" to={`?pagina=${page - 1}#catalogo-psicositas`}>Anterior</Link>
+                <Link className="btn btn-secondary" to={catalogUrl(category, page - 1)}>Anterior</Link>
               )}
               <span aria-live="polite">Página {page} de {pageCount}</span>
               {page < pageCount && (
-                <Link className="btn btn-secondary" to={`?pagina=${page + 1}#catalogo-psicositas`}>Siguiente</Link>
+                <Link className="btn btn-secondary" to={catalogUrl(category, page + 1)}>Siguiente</Link>
               )}
             </nav>
           )}

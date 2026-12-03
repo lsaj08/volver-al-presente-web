@@ -75,8 +75,10 @@ No incluir secretos, tokens ni claves privadas en variables `VITE_`, porque se e
 Azure Static Web Apps recompila el sitio cada hora en punto cuando la federación
 está configurada. También se puede ejecutar el workflow manualmente desde `main`. Cada
 sincronización publica las imágenes JPEG, PNG, WebP, GIF y AVIF que están
-directamente en la carpeta de Drive. Quitá una imagen de la carpeta para que
-desaparezca del catálogo en la siguiente publicación exitosa.
+en la carpeta de Drive y en sus subcarpetas directas. Cada subcarpeta crea una
+categoría con su nombre. Las fotos de la carpeta principal se muestran en
+**Sin categoría**, y **Todas** incluye el catálogo completo. Los cambios de
+carpeta se reflejan en la siguiente publicación exitosa.
 
 1. Habilitá Google Drive API, IAM, Security Token Service e IAM Service Account
    Credentials en Google Cloud. Configurá el proveedor OIDC de GitHub para
