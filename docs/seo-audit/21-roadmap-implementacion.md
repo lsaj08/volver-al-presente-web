@@ -44,42 +44,42 @@ Esfuerzo S, riesgo bajo o muy bajo y buen impacto. Ordenados por prioridad.
 
 ## Todas las tareas
 
-| ID | Ola | Tarea | Hallazgos | Prioridad | Esfuerzo | Riesgo | Depende de | Requiere aprobación de la profesional | Aprobado |
-|---|---|---|---|---|---|---|---|---|---|
-| IMP-001 | 1 | Verificar Search Console, enviar el sitemap y exportar los datos | SEO-S-001 | P2 | S | Muy bajo | D-22 | Sí | |
-| IMP-002 | 1 | Migas de pan en /contacto | SEO-T-001 | P3 | S | Muy bajo | — | No | |
-| IMP-003 | 1 | Quitar el tipo inexistente `Psychologist` de las sedes | SEO-T-002 | P3 | S | Muy bajo | — | No | |
-| IMP-004 | 1 | Impedir que Psicositas se publique vacía | SEO-T-008 | P3 | S | Bajo | — | No | |
-| IMP-005 | 1 | `lastmod` fiable o sin `lastmod` | SEO-T-003 | P3 | S | Bajo | — | No | |
-| IMP-006 | 1 | Redirigir `/index` y `//sobre-mi`, y página 404 coherente | SEO-T-010, SEO-T-013 | P4 | S | Bajo | — | No | |
-| IMP-007 | 1 | Sincronización programada fiable e higiene del workflow | SEO-T-007, SEO-T-018 | P3 | S | Bajo para el cron | — | No | |
-| IMP-008 | 1 | Caché de un año para las miniaturas versionadas | SEO-T-012 | P4 | S | Bajo, mientras el nombre cambie con el contenido (IMP-015 lo mantiene) | — | No | |
-| IMP-009 | 2 | Ampliar `check-seo.mjs` para que detecte regresiones reales | SEO-T-009, SEO-S-002 | P3 | S | Bajo | IMP-002, IMP-003 | No | |
-| IMP-010 | 1 | Línea base de medición sin código nuevo (opción A) | SEO-S-015 | P3 | S | Ninguno nuevo | IMP-001, D-18 | Sí | |
-| IMP-011 | 3 | Imagen LCP de /psi-cositas sin `loading="lazy"` | SEO-T-005 | P3 | S | Bajo | — | No | |
-| IMP-012 | 3 | LCP móvil de la home: fuentes sin bloqueo e imágenes a su tamaño | SEO-T-006, SEO-T-014 | P3 | M | Medio | — | No | |
-| IMP-013 | 3 | Mapas de /contacto sin 450 KB de JavaScript | SEO-T-015 | P4 | M | Bajo en lo técnico | — | Sí | |
-| IMP-014 | 3 | Contraste de las etiquetas de sección en /contacto | SEO-T-017 | P4 | S | Bajo | — | Sí | |
-| IMP-015 | 3 | Paquete técnico de Psicositas, en un solo cambio de URLs | SEO-T-004, SEO-T-011, SEO-T-016, SEO-T-019, SEO-S-011 | P3 | L | Medio | IMP-004, D-09 | Sí | |
-| IMP-016 | 4 | Bloque de ayuda en crisis | SEO-S-002 | P1 | S | Bajo | D-13 | Sí | |
-| IMP-017 | 4 | Identificación profesional completa (art. 43) | SEO-S-003 | P1 | S | Muy bajo | D-01, D-02 | Sí | |
-| IMP-018 | 4 | Firma y fecha de revisión en servicios y artículos | SEO-S-004 | P2 | S | Bajo | IMP-017, D-14 | Sí | |
-| IMP-019 | 4 | Fuentes y reescritura de las afirmaciones clínicas | SEO-S-004, SEO-S-018 | P2 | M | Bajo | D-14, D-21 | Sí | |
-| IMP-020 | 4 | Política de privacidad y aviso legal completos | SEO-S-005 | P2 | M | Bajo en lo técnico | D-17 | Sí | |
-| IMP-021 | 4 | `@graph` ampliado: Person identificable, ProfilePage, ContactPage y WebPage | SEO-S-013, SEO-S-003 | P3 | M | Bajo, con el gate ampliado | IMP-002, IMP-003, IMP-009, IMP-017, D-01, D-02, D-03, D-04, D-11 | No | |
-| IMP-022 | 5 | Crear /terapia-en-linea | SEO-S-006 | P2 | M | Bajo | IMP-009, IMP-016, IMP-018, D-04, D-06, D-16 | Sí | |
-| IMP-023 | 5 | Ampliar los 6 servicios con información para decidir | SEO-S-007, SEO-S-017 | P2 | L | Bajo | IMP-016, IMP-018, IMP-019, IMP-022, D-03, D-05, D-06, D-07, D-14 | Sí | |
-| IMP-024 | 5 | H1, titles y metas propuestos | SEO-S-012, SEO-S-014 | P3 | S | Bajo | D-15 | Sí | |
-| IMP-025 | 5 | /recursos sin «Próximamente» | SEO-S-010 | P3 | S | Muy bajo | D-19 | Sí | |
-| IMP-026 | 5 | Completar /talleres | SEO-S-020 | P4 | S | Muy bajo | IMP-024, D-20 | Sí | |
-| IMP-027 | 5 | Artículos del calendario editorial | SEO-S-010, SEO-S-017 | P3 | L | Bajo en lo técnico | IMP-016, IMP-018, IMP-019, IMP-025, D-14, D-16 | Sí | |
-| IMP-028 | 5 | Texto de Psicositas | SEO-S-011 | P3 | S | Muy bajo | D-09 | Sí | |
-| IMP-029 | 6 | Business Profile y datos por sede en /contacto | SEO-S-009 | P2 | M | Medio si se crea una ficha que no cumple las directrices | IMP-017, D-01, D-05, D-10 | Sí | |
-| IMP-030 | 6 | NAP idéntico y perfiles en directorios | SEO-S-008 | P2 | M | Bajo | IMP-017, IMP-029, D-01, D-02, D-11 | Sí | |
-| IMP-031 | 6 | Política ética de reseñas | SEO-S-016 | P3 | S | Ético y reputacional si se piden sin validación | IMP-029, D-12 | Sí | |
-| IMP-032 | 5 | Eventos de conversión sin datos personales (opción B) | SEO-S-015 | P3 | M | Bajo | IMP-010, IMP-020, D-18 | Sí | |
-| IMP-033 | 6 | Colaboraciones y menciones legítimas | SEO-S-008, SEO-S-020 | P2 | L | Bajo, mientras se respeten las políticas de spam | IMP-026, IMP-030, D-11 | Sí | |
-| IMP-034 | 6 | Página de evaluación de idoneidad mental, solo si se ofrece | SEO-S-019 | P4 | M | Bajo | IMP-018, D-08 | Sí | |
+| ID | Ola | Tarea | Hallazgos | Prioridad | Esfuerzo | Riesgo | Depende de | Requiere aprobación de la profesional | Aprobado | Estado |
+|---|---|---|---|---|---|---|---|---|---|---|
+| IMP-001 | 1 | Verificar Search Console, enviar el sitemap y exportar los datos | SEO-S-001 | P2 | S | Muy bajo | D-22 | Sí | | Pendiente |
+| IMP-002 | 1 | Migas de pan en /contacto | SEO-T-001 | P3 | S | Muy bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-003 | 1 | Quitar el tipo inexistente `Psychologist` de las sedes | SEO-T-002 | P3 | S | Muy bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-004 | 1 | Impedir que Psicositas se publique vacía | SEO-T-008 | P3 | S | Bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-005 | 1 | `lastmod` fiable o sin `lastmod` | SEO-T-003 | P3 | S | Bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-006 | 1 | Redirigir `/index` y `//sobre-mi`, y página 404 coherente | SEO-T-010, SEO-T-013 | P4 | S | Bajo | — | No | | Pendiente |
+| IMP-007 | 1 | Sincronización programada fiable e higiene del workflow | SEO-T-007, SEO-T-018 | P3 | S | Bajo para el cron | — | No | | Pendiente |
+| IMP-008 | 1 | Caché de un año para las miniaturas versionadas | SEO-T-012 | P4 | S | Bajo, mientras el nombre cambie con el contenido (IMP-015 lo mantiene) | — | No | | Pendiente |
+| IMP-009 | 2 | Ampliar `check-seo.mjs` para que detecte regresiones reales | SEO-T-009, SEO-S-002 | P3 | S | Bajo | IMP-002, IMP-003 | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-010 | 1 | Línea base de medición sin código nuevo (opción A) | SEO-S-015 | P3 | S | Ninguno nuevo | IMP-001, D-18 | Sí | | Pendiente |
+| IMP-011 | 3 | Imagen LCP de /psi-cositas sin `loading="lazy"` | SEO-T-005 | P3 | S | Bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-012 | 3 | LCP móvil de la home: fuentes sin bloqueo e imágenes a su tamaño | SEO-T-006, SEO-T-014 | P3 | M | Medio | — | No | | Pendiente |
+| IMP-013 | 3 | Mapas de /contacto sin 450 KB de JavaScript | SEO-T-015 | P4 | M | Bajo en lo técnico | — | Sí | | Pendiente |
+| IMP-014 | 3 | Contraste de las etiquetas de sección en /contacto | SEO-T-017 | P4 | S | Bajo | — | Sí | | Pendiente |
+| IMP-015 | 3 | Paquete técnico de Psicositas, en un solo cambio de URLs | SEO-T-004, SEO-T-011, SEO-T-016, SEO-T-019, SEO-S-011 | P3 | L | Medio | IMP-004, D-09 | Sí | | Pendiente |
+| IMP-016 | 4 | Bloque de ayuda en crisis | SEO-S-002 | P1 | S | Bajo | D-13 | Sí | | Pendiente |
+| IMP-017 | 4 | Identificación profesional completa (art. 43) | SEO-S-003 | P1 | S | Muy bajo | D-01, D-02 | Sí | | Pendiente |
+| IMP-018 | 4 | Firma y fecha de revisión en servicios y artículos | SEO-S-004 | P2 | S | Bajo | IMP-017, D-14 | Sí | | Pendiente |
+| IMP-019 | 4 | Fuentes y reescritura de las afirmaciones clínicas | SEO-S-004, SEO-S-018 | P2 | M | Bajo | D-14, D-21 | Sí | | Pendiente |
+| IMP-020 | 4 | Política de privacidad y aviso legal completos | SEO-S-005 | P2 | M | Bajo en lo técnico | D-17 | Sí | | Pendiente |
+| IMP-021 | 4 | `@graph` ampliado: Person identificable, ProfilePage, ContactPage y WebPage | SEO-S-013, SEO-S-003 | P3 | M | Bajo, con el gate ampliado | IMP-002, IMP-003, IMP-009, IMP-017, D-01, D-02, D-03, D-04, D-11 | No | | Pendiente |
+| IMP-022 | 5 | Crear /terapia-en-linea | SEO-S-006 | P2 | M | Bajo | IMP-009, IMP-016, IMP-018, D-04, D-06, D-16 | Sí | | Pendiente |
+| IMP-023 | 5 | Ampliar los 6 servicios con información para decidir | SEO-S-007, SEO-S-017 | P2 | L | Bajo | IMP-016, IMP-018, IMP-019, IMP-022, D-03, D-05, D-06, D-07, D-14 | Sí | | Pendiente |
+| IMP-024 | 5 | H1, titles y metas propuestos | SEO-S-012, SEO-S-014 | P3 | S | Bajo | D-15 | Sí | | Pendiente |
+| IMP-025 | 5 | /recursos sin «Próximamente» | SEO-S-010 | P3 | S | Muy bajo | D-19 | Sí | | Pendiente |
+| IMP-026 | 5 | Completar /talleres | SEO-S-020 | P4 | S | Muy bajo | IMP-024, D-20 | Sí | | Pendiente |
+| IMP-027 | 5 | Artículos del calendario editorial | SEO-S-010, SEO-S-017 | P3 | L | Bajo en lo técnico | IMP-016, IMP-018, IMP-019, IMP-025, D-14, D-16 | Sí | | Pendiente |
+| IMP-028 | 5 | Texto de Psicositas | SEO-S-011 | P3 | S | Muy bajo | D-09 | Sí | | Pendiente |
+| IMP-029 | 6 | Business Profile y datos por sede en /contacto | SEO-S-009 | P2 | M | Medio si se crea una ficha que no cumple las directrices | IMP-017, D-01, D-05, D-10 | Sí | | Pendiente |
+| IMP-030 | 6 | NAP idéntico y perfiles en directorios | SEO-S-008 | P2 | M | Bajo | IMP-017, IMP-029, D-01, D-02, D-11 | Sí | | Pendiente |
+| IMP-031 | 6 | Política ética de reseñas | SEO-S-016 | P3 | S | Ético y reputacional si se piden sin validación | IMP-029, D-12 | Sí | | Pendiente |
+| IMP-032 | 5 | Eventos de conversión sin datos personales (opción B) | SEO-S-015 | P3 | M | Bajo | IMP-010, IMP-020, D-18 | Sí | | Pendiente |
+| IMP-033 | 6 | Colaboraciones y menciones legítimas | SEO-S-008, SEO-S-020 | P2 | L | Bajo, mientras se respeten las políticas de spam | IMP-026, IMP-030, D-11 | Sí | | Pendiente |
+| IMP-034 | 6 | Página de evaluación de idoneidad mental, solo si se ofrece | SEO-S-019 | P4 | M | Bajo | IMP-018, D-08 | Sí | | Pendiente |
 
 ## Dependencias
 

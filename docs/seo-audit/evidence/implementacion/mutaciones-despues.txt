@@ -1,0 +1,17 @@
+# 2026-12-08T16:24:03Z build final sin catálogo
+base                   PASS (no lo detecta)     sin mutación (control) [archivos cambiados: 0]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes, tipos conocidos y migas), un meta robots, conte
+control-falla          FAIL (lo detecta)        canonical eliminado de /sobre-mi (control: debe fallar) [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: /sobre-mi: canonical único
+noindex-extra          FAIL (lo detecta)        meta robots noindex añadido a /sobre-mi [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: /sobre-mi: más de un meta robots
+cuerpo-vacio           FAIL (lo detecta)        /sobre-mi sin contenido: solo head, H1 y el script de seguimiento [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: /sobre-mi: contenido corto (12 palabras)
+tipo-desconocido       FAIL (lo detecta)        @type inventado añadido al nodo WebSite [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: /sobre-mi: tipos desconocidos TipoQueNoExiste
+lastmod-falso          FAIL (lo detecta)        lastmod 1999-01-01 en todo el sitemap [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: lastmod solo con fechas reales por ruta (SEO-T-003)
+sin-migas              FAIL (lo detecta)        BreadcrumbList eliminado de /sobre-mi [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: /sobre-mi: faltan las migas de pan
+lazy-en-lcp            FAIL (lo detecta)        retrato de /sobre-mi con loading=lazy [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: /sobre-mi: la imagen LCP no puede usar loading=lazy

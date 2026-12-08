@@ -2,3 +2,6 @@ $ grep -c Psychologist src/data/seo.js
 0
 $ grep -o "\"Psychologist\"" dist/index.html | wc -l
 0
+# vocabulario schema.org: 1016 clases; 18 HTML en dist/
+tipos usados: AdministrativeArea, BreadcrumbList, CollegeOrUniversity, Country, GeoCoordinates, ListItem, MedicalBusiness, Organization, Person, PostalAddress, Service, ServiceChannel, WebSite
+tipo desconocido: ninguno

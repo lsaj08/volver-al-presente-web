@@ -1,0 +1,5 @@
+# Regresión final vs. línea base (snapshot-antes.json), sin catálogo
+title, canonical, robots, h1, preload, images, words: idénticos en las 18 páginas: true
+jsonLd: la única diferencia en todas las páginas es la sede @type [MedicalBusiness, Psychologist] → MedicalBusiness, salvo: [ '/contacto · jsonLd' ]
+/contacto: bloques JSON-LD antes 1 después 2 ; nuevo: [[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://psicomarcelazamora.com/"},{"@type":"ListItem","position"
+sitemap: lastmod antes 17 después 0 ; <loc> antes 17 después 17

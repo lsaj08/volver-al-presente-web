@@ -1,5 +1,31 @@
 # Progreso
 
+## Sesión 3 (implementación técnica, lote 1)
+
+Fecha: 2026-12-08. Rama `claude/seo-google-improvement-plan-875e98`, sin push. Descripción del PR: `pr/IMP-002-003-004-005-009-011.md`. Evidencia: `evidence/implementacion/`.
+
+| Tarea | Estado | Criterio de aceptación | Resultado |
+|---|---|---|---|
+| IMP-002 | Implementado, pendiente de deploy | `BreadcrumbList` en `dist/contacto` = 1 | 1 |
+| IMP-003 | Implementado, pendiente de deploy | `Psychologist` en `seo.js` = 0; ningún tipo desconocido | 0. Ningún tipo desconocido frente al vocabulario de schema.org (1016 clases), comprobado sobre `dist/`. `schema-check.mjs` lee el render de producción y se repite tras el deploy. |
+| IMP-005 | Implementado, pendiente de deploy | `<lastmod>` = 0; sitemap estable entre builds | 0. El sha256 es igual en dos builds, y el sitemap ya no depende del reloj. Los «días distintos» se infieren de eso; no se probaron con dos fechas reales. |
+| IMP-011 | Implementado, pendiente de deploy | Primera miniatura sin lazy y con `fetchpriority="high"` | Cumple. Se probó con un catálogo de prueba local, porque el build local no tiene catálogo. En producción se verifica tras el deploy. |
+| IMP-009 | Implementado, pendiente de deploy | Mutaciones: base PASS y las demás FAIL | Cumple: 7/7 FAIL, frente a 1/7 antes. El criterio del número de crisis (IMP-016) todavía no aplica. |
+| IMP-004 | Implementado, pendiente de deploy | Con Drive vacío simulado, salida ≠ 0 y catálogo intacto; `check-seo` falla con manifiesto vacío; push sin WIF falla | Los dos primeros se cumplen: salida 1, catálogo SIN CAMBIOS y `check-seo` en FAIL. El tercero solo se puede probar en GitHub Actions; el YAML es válido y el paso va antes del deploy. |
+
+| Control | Resultado |
+|---|---|
+| `npm ci`, `npm run lint` y `npm run build` (incluye `check-seo`) | OK |
+| Regresión (`snapshot-dist.mjs`) | Title, canonical, robots, H1, preloads, imágenes y palabras quedan idénticos en las 18 páginas. Cambios esperados: el `@type` de la sede en todas, las migas en `/contacto` y el sitemap sin `lastmod`. Sin diferencias inesperadas. |
+| Hidratación (Playwright y servidor tipo Azure) | 0 errores en las 17 rutas y en `/psi-cositas?…`. Con `vite preview` aparece el error #418, pero es un falso positivo: devuelve la home para `/x` sin barra final. |
+| `npm audit` | 7 vulnerabilidades, las mismas de la Sesión 1. No se tocaron dependencias. |
+| Sync contra Drive | No se ejecutó. Solo se usó con `fetch` simulado. |
+
+### Siguiente paso
+
+1. Decidir si se hace push a `main`. El push despliega a producción.
+2. Después del deploy, aplicar la lista «Qué validar tras el deploy» del PR.
+
 ## Sesión 2 (estrategia)
 
 Estado: **terminada** el 2026-12-03. Empezó a las 07:59Z y se pausó de 08:01Z a 11:10Z por el límite de uso de la herramienta. Las búsquedas web corrieron entre 11:11Z y 11:19Z. Mismas reglas que la Sesión 1: solo se escribe en `docs/seo-audit/`, sin tocar el código de la app. Por decisión del usuario, el commit va directo a `main` (no a la rama `seo-audit`), con el mensaje `docs(seo): estrategia sesión 2`.

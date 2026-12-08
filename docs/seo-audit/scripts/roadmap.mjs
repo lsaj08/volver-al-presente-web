@@ -5,6 +5,9 @@ import assert from "node:assert/strict";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 
 const FECHA = "2026-12-03";
+// Estado de implementación (Sesión 3). Las tareas sin entrada están pendientes.
+const IMPLEMENTADO = "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)";
+const ESTADO = Object.fromEntries(["IMP-002", "IMP-003", "IMP-004", "IMP-005", "IMP-009", "IMP-011"].map((id) => [id, IMPLEMENTADO]));
 const ESFUERZOS = { S: "S (<1 h)", M: "M (<1 día)", L: "L (>1 día)" };
 const SEVERIDADES = ["P0", "P1", "P2", "P3", "P4"];
 const SERVICIOS_DIST = "dist/terapia-{ansiedad,depresion,trauma}/index.html dist/imagen-corporal-conducta-alimentaria/index.html dist/autocuidado-limites-autoestima/index.html dist/estres-perfeccionismo/index.html";
@@ -295,7 +298,7 @@ const prioridadDecision = (id) => SEVERIDADES[Math.min(...desbloquea(id).map((t)
 const json = {
   fecha: FECHA,
   tareas: TAREAS.map(({ quick, aprobacion, esfuerzo, ...t }) => ({ ...t, prioridad: prioridad(t.hallazgos), esfuerzo: ESFUERZOS[esfuerzo],
-    requiere_aprobacion: aprobacion[0], aprobacion_detalle: aprobacion[1], quick_win: quick ? quick[0] : null })),
+    requiere_aprobacion: aprobacion[0], aprobacion_detalle: aprobacion[1], quick_win: quick ? quick[0] : null, estado: ESTADO[t.id] ?? "Pendiente" })),
   decisiones: DECISIONES.map(([id, texto, quien, donde]) => ({ id, decision: texto.trim(), quien, donde, desbloquea: desbloquea(id).map((t) => t.id),
     prioridad: prioridadDecision(id) })),
 };
@@ -346,9 +349,9 @@ const md21 = [
   "",
   "## Todas las tareas",
   "",
-  "| ID | Ola | Tarea | Hallazgos | Prioridad | Esfuerzo | Riesgo | Depende de | Requiere aprobación de la profesional | Aprobado |",
-  "|---|---|---|---|---|---|---|---|---|---|",
-  ...TAREAS.map((t) => `| ${t.id} | ${t.ola} | ${t.titulo} | ${lista(t.hallazgos)} | ${prioridad(t.hallazgos)} | ${t.esfuerzo} | ${t.riesgo.split(/[.:]/)[0]} | ${lista([...t.dependencias, ...t.decisiones])} | ${t.aprobacion[0]} | |`),
+  "| ID | Ola | Tarea | Hallazgos | Prioridad | Esfuerzo | Riesgo | Depende de | Requiere aprobación de la profesional | Aprobado | Estado |",
+  "|---|---|---|---|---|---|---|---|---|---|---|",
+  ...TAREAS.map((t) => `| ${t.id} | ${t.ola} | ${t.titulo} | ${lista(t.hallazgos)} | ${prioridad(t.hallazgos)} | ${t.esfuerzo} | ${t.riesgo.split(/[.:]/)[0]} | ${lista([...t.dependencias, ...t.decisiones])} | ${t.aprobacion[0]} | | ${ESTADO[t.id] ?? "Pendiente"} |`),
   "",
   "## Dependencias",
   "",

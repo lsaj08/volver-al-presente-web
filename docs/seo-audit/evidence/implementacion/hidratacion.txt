@@ -1,0 +1,23 @@
+# 2026-12-08T16:23:08Z dist/ (build con catálogo de prueba de 4 imágenes) servido como Azure SWA (/x → x/index.html, 404.html) + Playwright (Edge).
+# vite preview no sirve así /x sin barra final (devuelve la home) y da un falso error #418; por eso se usa este servidor.
+ok    200 / · h1=1
+ok    200 /servicios · h1=1
+ok    200 /sobre-mi · h1=1
+ok    200 /recursos · h1=1
+ok    200 /psi-cositas · h1=1 · img fetchpriority=1 · img lazy=1
+ok    200 /talleres · h1=1
+ok    200 /contacto · h1=1
+ok    200 /terapia-ansiedad · h1=1
+ok    200 /imagen-corporal-conducta-alimentaria · h1=1
+ok    200 /terapia-trauma · h1=1
+ok    200 /autocuidado-limites-autoestima · h1=1
+ok    200 /estres-perfeccionismo · h1=1
+ok    200 /terapia-depresion · h1=1
+ok    200 /politica-de-privacidad · h1=1
+ok    200 /aviso-legal · h1=1
+ok    200 /terminos-y-condiciones · h1=1
+ok    200 /terminos-y-condiciones-eap · h1=1
+ok    200 /psi-cositas?pagina=1&categoria=x · h1=1 · img fetchpriority=1 · img lazy=1
+AVISO 404 /ruta-que-no-existe · h1=1
+      error: Failed to load resource: the server responded with a status of 404 (Not Found)
+# 19 rutas, 1 errores/avisos de consola

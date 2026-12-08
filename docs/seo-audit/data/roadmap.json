@@ -26,7 +26,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Acceso a la cuenta de Google y al DNS (D-22).",
-      "quick_win": 3
+      "quick_win": 3,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-002",
@@ -50,7 +51,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": 4
+      "quick_win": 4,
+      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
     },
     {
       "id": "IMP-003",
@@ -74,7 +76,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": 4
+      "quick_win": 4,
+      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
     },
     {
       "id": "IMP-004",
@@ -99,7 +102,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": 5
+      "quick_win": 5,
+      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
     },
     {
       "id": "IMP-005",
@@ -124,7 +128,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": 7
+      "quick_win": 7,
+      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
     },
     {
       "id": "IMP-006",
@@ -152,7 +157,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-007",
@@ -178,7 +184,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-008",
@@ -201,7 +208,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-009",
@@ -230,7 +238,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": 4
+      "quick_win": 4,
+      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
     },
     {
       "id": "IMP-010",
@@ -259,7 +268,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Cambia cómo se responden los mensajes (D-18).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-011",
@@ -282,7 +292,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
-      "quick_win": 6
+      "quick_win": 6,
+      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
     },
     {
       "id": "IMP-012",
@@ -311,7 +322,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No debe cambiar lo que se ve: se comprueba con capturas.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-013",
@@ -334,7 +346,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "De diseño: cambia cómo se ven los mapas (AGENTS.md).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-014",
@@ -357,7 +370,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "De diseño: cambia un color (AGENTS.md).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-015",
@@ -392,7 +406,8 @@
       "esfuerzo": "L (>1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "D-09 decide si la galería se indexa y cómo se describe.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-016",
@@ -422,7 +437,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Texto, ubicación y diseño del footer (D-13).",
-      "quick_win": 1
+      "quick_win": 1,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-017",
@@ -450,7 +466,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Nombre y datos de colegiatura (D-01 y D-02).",
-      "quick_win": 2
+      "quick_win": 2,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-018",
@@ -479,7 +496,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Formato de la firma (D-14).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-019",
@@ -509,7 +527,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Cada reescritura y cada fuente (D-14), y los años (D-21).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-020",
@@ -537,7 +556,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Con revisión legal (D-17).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-021",
@@ -578,7 +598,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "La estructura no; los datos nuevos salen de decisiones ya aprobadas. Se omite todo campo marcado `[COMPLETAR]`.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-022",
@@ -613,7 +634,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Validación ética del art. 44 y plataforma (D-16).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-023",
@@ -650,7 +672,8 @@
       "esfuerzo": "L (>1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Texto de cada servicio.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-024",
@@ -682,7 +705,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Textos y diseño del H1 (D-15).",
-      "quick_win": 8
+      "quick_win": 8,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-025",
@@ -708,7 +732,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Publicar o sacar del índice (D-19).",
-      "quick_win": 9
+      "quick_win": 9,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-026",
@@ -735,7 +760,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Detalles de los talleres (D-20).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-027",
@@ -770,7 +796,8 @@
       "esfuerzo": "L (>1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Cada artículo.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-028",
@@ -795,7 +822,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Qué son y el art. 45 (D-09).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-029",
@@ -827,7 +855,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Elegibilidad de cada sede y datos (D-10 y D-05).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-030",
@@ -860,7 +889,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Qué directorios y qué datos (D-11).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-031",
@@ -888,7 +918,8 @@
       "esfuerzo": "S (<1 h)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Consulta a la Fiscalía (D-12).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-032",
@@ -918,7 +949,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Herramienta y política de privacidad (D-18).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-033",
@@ -948,7 +980,8 @@
       "esfuerzo": "L (>1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Cada colaboración.",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     },
     {
       "id": "IMP-034",
@@ -978,7 +1011,8 @@
       "esfuerzo": "M (<1 día)",
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Si se ofrece y en qué condiciones (D-08).",
-      "quick_win": null
+      "quick_win": null,
+      "estado": "Pendiente"
     }
   ],
   "decisiones": [
