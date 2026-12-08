@@ -12,6 +12,23 @@ const sitemap = await readFile(new URL("sitemap.xml", output), "utf8");
 const MAX_IMAGE_KB = 200;
 const seenAssets = new Set();
 const SERVICE_SLUGS = SERVICE_AREAS.map(({ slug }) => slug);
+// Tipos de schema.org que publica el sitio; uno nuevo se añade aquí tras validarlo.
+const KNOWN_TYPES = new Set(["Organization", "Country", "MedicalBusiness", "PostalAddress", "GeoCoordinates",
+  "AdministrativeArea", "Person", "CollegeOrUniversity", "WebSite", "BreadcrumbList", "ListItem", "Service", "ServiceChannel"]);
+// Páginas sin migas de pan: la portada, la 404 y las legales.
+const NO_BREADCRUMB = new Set(["/", "/404.html", "/politica-de-privacidad", "/aviso-legal", "/terminos-y-condiciones", "/terminos-y-condiciones-eap"]);
+// Imagen LCP por ruta, medida con Lighthouse en la auditoría (SEO-T-005).
+const LCP_IMAGE = { "/sobre-mi": "aboutHero__photo", "/psi-cositas": "resourceCard__image" };
+// /psi-cositas sin catálogo es la más corta (~30 palabras); un cuerpo vaciado queda en ~12.
+const MIN_WORDS = 15;
+const typesOf = (node, out = []) => {
+  if (Array.isArray(node)) node.forEach((child) => typesOf(child, out));
+  else if (node && typeof node === "object") {
+    [node["@type"]].flat().filter(Boolean).forEach((type) => out.push(type));
+    Object.values(node).forEach((value) => typesOf(value, out));
+  }
+  return out;
+};
 for (const path of [...SITE_PATHS, "/404.html"]) {
   const file = path === "/404.html" ? "404.html" : `${path.slice(1)}${path === "/" ? "" : "/"}index.html`;
   const html = await readFile(new URL(file, output), "utf8");
@@ -105,6 +122,20 @@ for (const path of [...SITE_PATHS, "/404.html"]) {
       `${path}: sin enlaces a áreas relacionadas`
     );
   }
+
+  // Un solo meta robots: un segundo (p. ej. noindex) anularía el primero sin que nada falle.
+  assert.equal((html.match(/<meta name="robots"/g) || []).length, 1, `${path}: más de un meta robots`);
+  // El HTML prerenderizado debe traer el contenido, no solo el H1.
+  const words = (html.match(/<main[\s\S]*<\/main>/)?.[0] ?? "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+  if (path !== "/404.html") assert.ok(words >= MIN_WORDS, `${path}: contenido corto (${words} palabras)`);
+  // Solo tipos de schema.org que existen; un tipo inventado invalida el nodo para Google.
+  const unknown = [...html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)]
+    .flatMap((match) => typesOf(JSON.parse(match[1])))
+    .filter((type) => !KNOWN_TYPES.has(type));
+  assert.equal(unknown.length, 0, `${path}: tipos desconocidos ${[...new Set(unknown)].join(", ")}`);
+  if (!NO_BREADCRUMB.has(path)) assert.ok(html.includes('"BreadcrumbList"'), `${path}: faltan las migas de pan`);
+  const lcp = LCP_IMAGE[path] && html.match(new RegExp(`<img[^>]*${LCP_IMAGE[path]}[^>]*>`))?.[0];
+  assert.ok(!lcp?.includes('loading="lazy"'), `${path}: la imagen LCP no puede usar loading=lazy`);
 }
 
 assert.ok(!sitemap.includes("<lastmod>"), "lastmod solo con fechas reales por ruta (SEO-T-003)");
@@ -117,6 +148,7 @@ assert.ok(!azure.navigationFallback, "No ocultar páginas inexistentes con HTTP 
 assert.equal(azure.trailingSlash, "never");
 process.stdout.write(
   `SEO verificado: ${SITE_PATHS.length} rutas, 404, metadatos, iconos, datos estructurados ` +
-    `(${SERVICE_SLUGS.length} fichas de servicio + 2 sedes), enlaces internos, sitemap sin lastmod ` +
+    `(${SERVICE_SLUGS.length} fichas de servicio + 2 sedes, tipos conocidos y migas), un meta robots, ` +
+    `contenido mínimo, LCP sin lazy, enlaces internos, sitemap sin lastmod ` +
     `y ${seenAssets.size} imágenes bajo ${MAX_IMAGE_KB} KB.\n`
 );
