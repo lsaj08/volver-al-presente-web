@@ -1,0 +1,24 @@
+# Sync con fetch simulado (sin red, sin Drive) sobre un catálogo de prueba de 4 imágenes. Código corregido.
+MOCK_FILES=[]
+código de salida: 1
+salida:     if (catalog.length === 0) throw new Error("Drive no devolvió imágenes; no se publica un catálogo vacío.");
+Error: Drive no devolvió imágenes; no se publica un catálogo vacío.
+catálogo publicado (public/psi-cositas-images + manifiesto): SIN CAMBIOS
+imágenes publicadas ahora: 8
+
+MOCK_FILES=[{"id":"x","name":"foto.heic","mimeType":"image/heic","version":"1"}]
+código de salida: 1
+salida: Psicositas: formato no admitido (image/heic), se omite un archivo.
+    if (catalog.length === 0) throw new Error("Drive no devolvió imágenes; no se publica un catálogo vacío.");
+catálogo publicado (public/psi-cositas-images + manifiesto): SIN CAMBIOS
+imágenes publicadas ahora: 8
+
+# check-seo con src/data/psiCositas.generated.json = {"images":[],"categories":[]}
+AssertionError [ERR_ASSERTION]: El catálogo de Psicositas generado está vacío
+código de salida: 1
+
+# check-seo con el catálogo de prueba restaurado
+SEO verificado: 17 rutas, 404, metadatos, iconos, datos estr
+
+# Workflow: YAML válido y orden de pasos (la falla sin variables de WIF solo se puede comprobar en GitHub Actions)
+['actions/checkout@v3', 'actions/setup-node@v4', 'Instalar dependencias de sincronización', 'Autenticar en Google Cloud', 'Sincronizar Psicositas', 'Exigir la configuración de Psicositas', 'Build And Deploy']

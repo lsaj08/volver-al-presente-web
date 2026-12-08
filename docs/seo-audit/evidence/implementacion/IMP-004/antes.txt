@@ -1,0 +1,12 @@
+# Sync con fetch simulado (sin red, sin Drive) sobre un catálogo de prueba de 4 imágenes. Código actual.
+MOCK_FILES=[]
+código de salida: 0
+salida: Psicositas: 0 imágenes sincronizadas.
+catálogo publicado (public/psi-cositas-images + manifiesto): MODIFICADO
+imágenes publicadas ahora: 0
+
+MOCK_FILES=[{"id":"x","name":"foto.heic","mimeType":"image/heic","version":"1"}]
+código de salida: 0
+salida: Psicositas: 0 imágenes sincronizadas.
+catálogo publicado (public/psi-cositas-images + manifiesto): SIN CAMBIOS
+imágenes publicadas ahora: 0

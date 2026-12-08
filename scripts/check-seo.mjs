@@ -7,6 +7,11 @@ const titles = new Set();
 const descriptions = new Set();
 const sitemap = await readFile(new URL("sitemap.xml", output), "utf8");
 
+// Si el sync generó el catálogo de Psicositas, no puede estar vacío (SEO-T-008). Sin archivo = build local.
+const catalog = await readFile(new URL("../src/data/psiCositas.generated.json", import.meta.url), "utf8")
+  .then(JSON.parse, (error) => { if (error.code === "ENOENT") return null; throw error; });
+if (catalog) assert.ok(catalog.images?.length > 0, "El catálogo de Psicositas generado está vacío");
+
 // Presupuesto de peso por imagen servida al navegador.
 // Evita que vuelva a colarse un asset de cientos de KB para pintarse en miniatura.
 const MAX_IMAGE_KB = 200;

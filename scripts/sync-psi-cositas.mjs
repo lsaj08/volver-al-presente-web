@@ -52,7 +52,11 @@ async function sync(token) {
           continue;
         }
         const extension = extensions.get(mimeType);
-        if (!extension) continue;
+        if (!extension) {
+          // Sin nombre ni ID: el log de Actions puede ser público.
+          console.warn(`Psicositas: formato no admitido (${mimeType}), se omite un archivo.`);
+          continue;
+        }
         if (!/^[\w-]+$/.test(id) || !/^\d+$/.test(version)) {
           throw new Error("Drive devolvió un identificador de imagen inválido");
         }
@@ -81,6 +85,8 @@ async function sync(token) {
       await saveImages(listChildren(id, imageFilter, headers), id);
     }
 
+    // Un Drive vacío (carpeta vaciada o movida) no debe vaciar el catálogo publicado: el deploy no corre.
+    if (catalog.length === 0) throw new Error("Drive no devolvió imágenes; no se publica un catálogo vacío.");
     await rm(images, { recursive: true, force: true });
     await rename(temporary, images);
     await writeFile(manifest, JSON.stringify({ images: catalog, categories }));

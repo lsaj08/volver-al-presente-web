@@ -51,6 +51,10 @@ jobs:
         env:
           PSI_COSITAS_DRIVE_ACCESS_TOKEN: ${{ steps.google_auth.outputs.access_token }}
         run: node scripts/sync-psi-cositas.mjs
+      # Sin las variables de WIF el sync no corre y main se publicaría sin catálogo de Psicositas.
+      - name: Exigir la configuración de Psicositas
+        if: github.event_name != 'pull_request' && (vars.PSI_COSITAS_WIF_PROVIDER == '' || vars.PSI_COSITAS_SERVICE_ACCOUNT == '')
+        run: echo "Faltan las variables de WIF de Psicositas; no se publica sin catálogo." && exit 1
       - name: Build And Deploy
         id: builddeploy
         if: (github.event_name != 'schedule' && github.event_name != 'workflow_dispatch') || steps.psi_catalog.outcome == 'success'
