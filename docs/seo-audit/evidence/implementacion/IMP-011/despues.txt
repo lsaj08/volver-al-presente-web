@@ -1,0 +1,6 @@
+# Con catálogo de prueba (4 imágenes generadas, no versionadas)
+$ grep -o "<img[^>]*resourceCard__image[^>]*>" dist/psi-cositas/index.html
+<img class="resourceCard__image psiCatalog__image" src="…" alt="Abrir foto de Fixture 1 en una pestaña nueva" fetchPriority="high" decoding="async"/>
+<img class="resourceCard__image psiCatalog__image" src="…" alt="Abrir foto de Fixture 2 en una pestaña nueva" decoding="async"/>
+<img class="resourceCard__image psiCatalog__image" src="…" alt="Abrir foto de Fixture 3 en una pestaña nueva" decoding="async"/>
+<img class="resourceCard__image psiCatalog__image" src="…" alt="Abrir foto de Fixture 4 en una pestaña nueva" loading="lazy" decoding="async"/>

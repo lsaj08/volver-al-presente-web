@@ -105,7 +105,9 @@ export default function PsiCositas() {
                     className="resourceCard__image psiCatalog__image"
                     src={thumbnail ?? src}
                     alt={`Abrir foto de ${name ?? `Psicositas ${firstImage + index + 1}`} en una pestaña nueva`}
-                    loading="lazy"
+                    // La primera fila (hasta 3 columnas) es la imagen LCP: sin lazy y la primera con prioridad alta.
+                    loading={index < 3 ? undefined : "lazy"}
+                    fetchPriority={index === 0 ? "high" : undefined}
                     decoding="async"
                   />
                 </a>
