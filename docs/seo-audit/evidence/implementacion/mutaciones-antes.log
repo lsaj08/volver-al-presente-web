@@ -1,0 +1,16 @@
+base                   PASS (no lo detecta)     sin mutación (control) [archivos cambiados: 0]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imá
+control-falla          FAIL (lo detecta)        canonical eliminado de /sobre-mi (control: debe fallar) [archivos cambiados: 1]
+    AssertionError [ERR_ASSERTION]: /sobre-mi: canonical único
+noindex-extra          PASS (no lo detecta)     meta robots noindex añadido a /sobre-mi [archivos cambiados: 1]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imá
+cuerpo-vacio           PASS (no lo detecta)     /sobre-mi sin contenido: solo head, H1 y el script de seguimiento [archivos cambiados: 1]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imá
+tipo-desconocido       PASS (no lo detecta)     @type inventado añadido al nodo WebSite [archivos cambiados: 1]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imá
+lastmod-falso          PASS (no lo detecta)     lastmod 1999-01-01 en todo el sitemap [archivos cambiados: 1]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imá
+sin-migas              PASS (no lo detecta)     BreadcrumbList eliminado de /sobre-mi [archivos cambiados: 1]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imá
+lazy-en-lcp            PASS (no lo detecta)     retrato de /sobre-mi con loading=lazy [archivos cambiados: 1]
+    SEO verificado: 17 rutas, 404, metadatos, iconos, datos estructurados (6 fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod y 7 imá

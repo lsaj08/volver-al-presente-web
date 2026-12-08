@@ -1,0 +1,3325 @@
+{
+ "sitemap": {
+  "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url><loc>https://psicomarcelazamora.com/</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/servicios</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/sobre-mi</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/recursos</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/psi-cositas</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/talleres</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/contacto</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/terapia-ansiedad</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/terapia-trauma</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/autocuidado-limites-autoestima</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/estres-perfeccionismo</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/terapia-depresion</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/politica-de-privacidad</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/aviso-legal</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/terminos-y-condiciones</loc><lastmod>2026-12-08</lastmod></url>\n<url><loc>https://psicomarcelazamora.com/terminos-y-condiciones-eap</loc><lastmod>2026-12-08</lastmod></url>\n</urlset>\n"
+ },
+ "/": {
+  "title": "Psicóloga en Costa Rica | Marcela Zamora — Volver al Presente",
+  "description": "Psicoterapia con Marcela Zamora en Costa Rica. Atención online y presencial para ansiedad, trauma, autoestima y depresión. Consultá horarios por WhatsApp.",
+  "canonical": [
+   "https://psicomarcelazamora.com/"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Volver al Presente"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   }
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/marcela-retrato-BIVtZX8f.jpg\" fetchpriority=\"high\" />",
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 518
+ },
+ "/servicios": {
+  "title": "Servicios de psicoterapia en Costa Rica | Marcela Zamora",
+  "description": "Conocé las áreas de acompañamiento psicológico de Marcela Zamora: ansiedad, trauma, autoestima, estrés, depresión e imagen corporal.",
+  "canonical": [
+   "https://psicomarcelazamora.com/servicios"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Áreas de acompañamiento terapéutico"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicios",
+       "item": "https://psicomarcelazamora.com/servicios"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 152
+ },
+ "/sobre-mi": {
+  "title": "Marcela Zamora, psicóloga | Volver al Presente",
+  "description": "Conocé a la Psicóloga Marcela Zamora, su enfoque terapéutico, misión, visión, valores y experiencia profesional.",
+  "canonical": [
+   "https://psicomarcelazamora.com/sobre-mi"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "¡Hola! soy Marcela Zamora, qué lindo encontrarnos en este espacio."
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Sobre mí",
+       "item": "https://psicomarcelazamora.com/sobre-mi"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>",
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/marcela-retrato-BIVtZX8f.jpg\"/>"
+  ],
+  "images": [
+   "<img class=\"aboutHero__photo\" src=… width=\"899\" height=\"1600\" alt=\"Psicóloga Marcela Zamora\"/>"
+  ],
+  "words": 783
+ },
+ "/recursos": {
+  "title": "Recursos de bienestar emocional | Marcela Zamora",
+  "description": "Conocé los recursos de bienestar emocional que estamos preparando sobre ansiedad, autocuidado, límites, imagen corporal y estrés.",
+  "canonical": [
+   "https://psicomarcelazamora.com/recursos"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Recursos breves para tu bienestar emocional"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Recursos",
+       "item": "https://psicomarcelazamora.com/recursos"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [
+   "<img class=\"resourceCard__image\" src=… alt=\"Portada editorial abstracta para un recurso sobre respiración y ansiedad.\" loading=\"lazy\"/>",
+   "<img class=\"resourceCard__image\" src=… alt=\"Portada editorial abstracta para un recurso de chequeo de autocuidado.\" loading=\"lazy\"/>",
+   "<img class=\"resourceCard__image\" src=… alt=\"Portada editorial abstracta para un recurso sobre límites saludables.\" loading=\"lazy\"/>",
+   "<img class=\"resourceCard__image\" src=… alt=\"Portada editorial abstracta para un recurso sobre relación amable con el cuerpo.\" loading=\"lazy\"/>",
+   "<img class=\"resourceCard__image\" src=… alt=\"Portada editorial abstracta para un recurso sobre pausa anti-rumia.\" loading=\"lazy\"/>",
+   "<img class=\"resourceCard__image\" src=… alt=\"Portada editorial abstracta para un recurso de microhábitos de bienestar emocional.\" loading=\"lazy\"/>"
+  ],
+  "words": 158
+ },
+ "/psi-cositas": {
+  "title": "Psicositas | Materiales de bienestar emocional",
+  "description": "Materiales físicos, recursos especiales y productos vinculados al bienestar emocional.",
+  "canonical": [
+   "https://psicomarcelazamora.com/psi-cositas"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Psicositas"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Psicositas",
+       "item": "https://psicomarcelazamora.com/psi-cositas"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 32
+ },
+ "/talleres": {
+  "title": "Talleres de bienestar emocional | Marcela Zamora",
+  "description": "Talleres de bienestar emocional: límites e imagen corporal positiva.",
+  "canonical": [
+   "https://psicomarcelazamora.com/talleres"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Talleres de bienestar emocional"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Talleres",
+       "item": "https://psicomarcelazamora.com/talleres"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 138
+ },
+ "/contacto": {
+  "title": "Agendar terapia en Costa Rica | Marcela Zamora",
+  "description": "Contacto para agendar cita psicológica en Costa Rica con Marcela Zamora. WhatsApp y agenda online para iniciar terapia.",
+  "canonical": [
+   "https://psicomarcelazamora.com/contacto"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Tu primer paso puede ser un mensaje simple"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   }
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [
+   "<img class=\"locationCard__photo\" src=… alt=\"Entrada de Tree Cowork, la sede de atención presencial en Heredia\" width=\"180\" height=\"163\" loading=\"lazy\"/>",
+   "<img class=\"locationCard__photo\" src=… alt=\"Fachada de Tree Armonioso, la sede de atención presencial en San José\" width=\"180\" height=\"163\" loading=\"lazy\"/>"
+  ],
+  "words": 307
+ },
+ "/terapia-ansiedad": {
+  "title": "Terapia para ansiedad en Costa Rica | Marcela Zamora",
+  "description": "Terapia para ansiedad. Herramientas para bajar la alarma interna, recuperar calma y retomar actividades con más seguridad.",
+  "canonical": [
+   "https://psicomarcelazamora.com/terapia-ansiedad"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Terapia para la ansiedad"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "Service",
+     "@id": "https://psicomarcelazamora.com/terapia-ansiedad#servicio",
+     "name": "Terapia para la ansiedad",
+     "description": "Terapia para ansiedad. Herramientas para bajar la alarma interna, recuperar calma y retomar actividades con más seguridad.",
+     "serviceType": "terapia para ansiedad",
+     "url": "https://psicomarcelazamora.com/terapia-ansiedad",
+     "provider": {
+      "@id": "https://psicomarcelazamora.com/#clinica"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "Costa Rica"
+     },
+     "availableChannel": [
+      {
+       "@type": "ServiceChannel",
+       "name": "Terapia en línea",
+       "serviceUrl": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM"
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en Heredia",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-heredia"
+       }
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en San José",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-sanJose"
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicios",
+       "item": "https://psicomarcelazamora.com/servicios"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Ansiedad",
+       "item": "https://psicomarcelazamora.com/terapia-ansiedad"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 293
+ },
+ "/imagen-corporal-conducta-alimentaria": {
+  "title": "Imagen corporal y conducta alimentaria | Marcela Zamora",
+  "description": "Imagen corporal y relación con la comida. Terapia compasiva y basada en evidencia para salir del ciclo de culpa y recuperar bienestar.",
+  "canonical": [
+   "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Terapia para imagen corporal y conducta alimentaria"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "Service",
+     "@id": "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria#servicio",
+     "name": "Terapia para imagen corporal y conducta alimentaria",
+     "description": "Imagen corporal y relación con la comida. Terapia compasiva y basada en evidencia para salir del ciclo de culpa y recuperar bienestar.",
+     "serviceType": "imagen corporal",
+     "url": "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria",
+     "provider": {
+      "@id": "https://psicomarcelazamora.com/#clinica"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "Costa Rica"
+     },
+     "availableChannel": [
+      {
+       "@type": "ServiceChannel",
+       "name": "Terapia en línea",
+       "serviceUrl": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM"
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en Heredia",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-heredia"
+       }
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en San José",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-sanJose"
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicios",
+       "item": "https://psicomarcelazamora.com/servicios"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Imagen corporal y conducta alimentaria",
+       "item": "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 300
+ },
+ "/terapia-trauma": {
+  "title": "Terapia para trauma en Costa Rica | Marcela Zamora",
+  "description": "Terapia para trauma. Seguridad, regulación y procesamiento gradual para volver a sentir calma, confianza y presencia.",
+  "canonical": [
+   "https://psicomarcelazamora.com/terapia-trauma"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Terapia para trauma y experiencias difíciles"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "Service",
+     "@id": "https://psicomarcelazamora.com/terapia-trauma#servicio",
+     "name": "Terapia para trauma y experiencias difíciles",
+     "description": "Terapia para trauma. Seguridad, regulación y procesamiento gradual para volver a sentir calma, confianza y presencia.",
+     "serviceType": "terapia para trauma",
+     "url": "https://psicomarcelazamora.com/terapia-trauma",
+     "provider": {
+      "@id": "https://psicomarcelazamora.com/#clinica"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "Costa Rica"
+     },
+     "availableChannel": [
+      {
+       "@type": "ServiceChannel",
+       "name": "Terapia en línea",
+       "serviceUrl": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM"
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en Heredia",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-heredia"
+       }
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en San José",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-sanJose"
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicios",
+       "item": "https://psicomarcelazamora.com/servicios"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Trauma y experiencias difíciles",
+       "item": "https://psicomarcelazamora.com/terapia-trauma"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 270
+ },
+ "/autocuidado-limites-autoestima": {
+  "title": "Terapia de autoestima y límites | Marcela Zamora",
+  "description": "Autocuidado, límites y autoestima. Terapia práctica y humana para expresarte, poner límites y cuidar tus relaciones.",
+  "canonical": [
+   "https://psicomarcelazamora.com/autocuidado-limites-autoestima"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Terapia de autoestima, límites y autocuidado"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "Service",
+     "@id": "https://psicomarcelazamora.com/autocuidado-limites-autoestima#servicio",
+     "name": "Terapia de autoestima, límites y autocuidado",
+     "description": "Autocuidado, límites y autoestima. Terapia práctica y humana para expresarte, poner límites y cuidar tus relaciones.",
+     "serviceType": "autoestima",
+     "url": "https://psicomarcelazamora.com/autocuidado-limites-autoestima",
+     "provider": {
+      "@id": "https://psicomarcelazamora.com/#clinica"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "Costa Rica"
+     },
+     "availableChannel": [
+      {
+       "@type": "ServiceChannel",
+       "name": "Terapia en línea",
+       "serviceUrl": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM"
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en Heredia",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-heredia"
+       }
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en San José",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-sanJose"
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicios",
+       "item": "https://psicomarcelazamora.com/servicios"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Autocuidado, límites, autoestima y relaciones",
+       "item": "https://psicomarcelazamora.com/autocuidado-limites-autoestima"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 264
+ },
+ "/estres-perfeccionismo": {
+  "title": "Terapia para estrés y perfeccionismo | Marcela Zamora",
+  "description": "Estrés, perfeccionismo y rumia. Terapia práctica para ordenar tu mente, priorizar y descansar sin culpa.",
+  "canonical": [
+   "https://psicomarcelazamora.com/estres-perfeccionismo"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Terapia para estrés, perfeccionismo y rumia"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "Service",
+     "@id": "https://psicomarcelazamora.com/estres-perfeccionismo#servicio",
+     "name": "Terapia para estrés, perfeccionismo y rumia",
+     "description": "Estrés, perfeccionismo y rumia. Terapia práctica para ordenar tu mente, priorizar y descansar sin culpa.",
+     "serviceType": "estrés",
+     "url": "https://psicomarcelazamora.com/estres-perfeccionismo",
+     "provider": {
+      "@id": "https://psicomarcelazamora.com/#clinica"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "Costa Rica"
+     },
+     "availableChannel": [
+      {
+       "@type": "ServiceChannel",
+       "name": "Terapia en línea",
+       "serviceUrl": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM"
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en Heredia",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-heredia"
+       }
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en San José",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-sanJose"
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicios",
+       "item": "https://psicomarcelazamora.com/servicios"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Estrés, perfeccionismo y rumia",
+       "item": "https://psicomarcelazamora.com/estres-perfeccionismo"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 256
+ },
+ "/terapia-depresion": {
+  "title": "Terapia para depresión en Costa Rica | Marcela Zamora",
+  "description": "Depresión. Terapia con calidez y evidencia para recuperar energía, sentido y acompañamiento real.",
+  "canonical": [
+   "https://psicomarcelazamora.com/terapia-depresion"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Terapia para la depresión"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   },
+   [
+    {
+     "@context": "https://schema.org",
+     "@type": "Service",
+     "@id": "https://psicomarcelazamora.com/terapia-depresion#servicio",
+     "name": "Terapia para la depresión",
+     "description": "Depresión. Terapia con calidez y evidencia para recuperar energía, sentido y acompañamiento real.",
+     "serviceType": "terapia para depresión",
+     "url": "https://psicomarcelazamora.com/terapia-depresion",
+     "provider": {
+      "@id": "https://psicomarcelazamora.com/#clinica"
+     },
+     "areaServed": {
+      "@type": "Country",
+      "name": "Costa Rica"
+     },
+     "availableChannel": [
+      {
+       "@type": "ServiceChannel",
+       "name": "Terapia en línea",
+       "serviceUrl": "https://api.psicoceo.com/widget/group/vtrK8EQndYn4GLXmSxQM"
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en Heredia",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-heredia"
+       }
+      },
+      {
+       "@type": "ServiceChannel",
+       "name": "Atención Presencial en San José",
+       "serviceLocation": {
+        "@id": "https://psicomarcelazamora.com/#sede-sanJose"
+       }
+      }
+     ]
+    },
+    {
+     "@context": "https://schema.org",
+     "@type": "BreadcrumbList",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Inicio",
+       "item": "https://psicomarcelazamora.com/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Servicios",
+       "item": "https://psicomarcelazamora.com/servicios"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Depresión",
+       "item": "https://psicomarcelazamora.com/terapia-depresion"
+      }
+     ]
+    }
+   ]
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 272
+ },
+ "/politica-de-privacidad": {
+  "title": "Política de Privacidad | Volver al Presente",
+  "description": "Política de privacidad del sitio Volver al Presente.",
+  "canonical": [
+   "https://psicomarcelazamora.com/politica-de-privacidad"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Política de Privacidad"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   }
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 70
+ },
+ "/aviso-legal": {
+  "title": "Aviso Legal | Volver al Presente",
+  "description": "Aviso legal y alcance informativo del sitio Volver al Presente.",
+  "canonical": [
+   "https://psicomarcelazamora.com/aviso-legal"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Aviso Legal"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   }
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 67
+ },
+ "/terminos-y-condiciones": {
+  "title": "Términos y condiciones | Volver al Presente",
+  "description": "Condiciones de confirmación de citas, métodos de pago, reembolso, puntualidad y recargo por ausencia en Volver al Presente.",
+  "canonical": [
+   "https://psicomarcelazamora.com/terminos-y-condiciones"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Términos y condiciones"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   }
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 132
+ },
+ "/terminos-y-condiciones-eap": {
+  "title": "Términos y condiciones EAP | Volver al Presente",
+  "description": "Encuadre, confidencialidad, citas y cancelaciones del servicio de Orientación Psicológica brindado a través del Programa de Asistencia al Empleado (EAP LatinA).",
+  "canonical": [
+   "https://psicomarcelazamora.com/terminos-y-condiciones-eap"
+  ],
+  "robots": [
+   "index, follow, max-image-preview:large"
+  ],
+  "h1": [
+   "Términos y condiciones EAP"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   }
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [
+   "<img class=\"eapDoc__logo\" src=… alt=\"EAP LatinA\" width=\"1301\" height=\"308\" loading=\"lazy\"/>"
+  ],
+  "words": 483
+ },
+ "/404.html": {
+  "title": "Página no encontrada | Volver al Presente",
+  "description": "La página que buscás no existe o cambió de dirección.",
+  "canonical": [
+   "https://psicomarcelazamora.com/404.html"
+  ],
+  "robots": [
+   "noindex, follow"
+  ],
+  "h1": [
+   "Página no encontrada"
+  ],
+  "jsonLd": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Organization",
+      "@id": "https://psicomarcelazamora.com/#clinica",
+      "name": "Volver al Presente",
+      "url": "https://psicomarcelazamora.com",
+      "logo": "https://psicomarcelazamora.com/assets/logo-mark-B0D2feWA.png",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "telephone": "+50685650659",
+      "areaServed": {
+       "@type": "Country",
+       "name": "Costa Rica"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-heredia",
+      "name": "Volver al Presente — Tree Cowork, Heredia",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Cowork, Barrio Corazón de Jesús",
+       "addressLocality": "Heredia",
+       "addressRegion": "Provincia de Heredia",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 10.001714,
+       "longitude": -84.112853
+      },
+      "hasMap": "https://maps.app.goo.gl/6eB9cJSxreBWGnp27",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de Heredia"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": [
+       "MedicalBusiness",
+       "Psychologist"
+      ],
+      "@id": "https://psicomarcelazamora.com/#sede-sanJose",
+      "name": "Volver al Presente — Tree Armonioso, San José",
+      "url": "https://psicomarcelazamora.com/contacto",
+      "telephone": "+50685650659",
+      "image": "https://psicomarcelazamora.com/assets/og-image-DlIrHkVA.jpg",
+      "address": {
+       "@type": "PostalAddress",
+       "streetAddress": "Tree Armonioso, Barrio González Lahmann, Catedral",
+       "addressLocality": "San José",
+       "addressRegion": "Provincia de San José",
+       "addressCountry": "CR"
+      },
+      "geo": {
+       "@type": "GeoCoordinates",
+       "latitude": 9.927675,
+       "longitude": -84.067964
+      },
+      "hasMap": "https://maps.app.goo.gl/S1orV7wxxUjh2RWU9",
+      "areaServed": {
+       "@type": "AdministrativeArea",
+       "name": "Provincia de San José"
+      },
+      "parentOrganization": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "employee": {
+       "@id": "https://psicomarcelazamora.com/#marcela-zamora"
+      },
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "Person",
+      "@id": "https://psicomarcelazamora.com/#marcela-zamora",
+      "name": "Marcela Zamora",
+      "jobTitle": "Psicóloga",
+      "url": "https://psicomarcelazamora.com/sobre-mi",
+      "image": "https://psicomarcelazamora.com/assets/marcela-retrato-BIVtZX8f.jpg",
+      "telephone": "+50685650659",
+      "worksFor": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      },
+      "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "Universidad de Costa Rica"
+      },
+      "knowsAbout": [
+       "Ansiedad",
+       "Imagen corporal y conducta alimentaria",
+       "Trauma y experiencias difíciles",
+       "Autocuidado, límites, autoestima y relaciones",
+       "Estrés, perfeccionismo y rumia",
+       "Depresión"
+      ],
+      "sameAs": [
+       "https://www.instagram.com/psicomarcelazamora/",
+       "https://www.facebook.com/PsicoMarcelaZamora"
+      ]
+     },
+     {
+      "@type": "WebSite",
+      "@id": "https://psicomarcelazamora.com/#sitio",
+      "name": "Volver al Presente",
+      "alternateName": "Psicóloga Marcela Zamora",
+      "url": "https://psicomarcelazamora.com",
+      "inLanguage": "es-CR",
+      "publisher": {
+       "@id": "https://psicomarcelazamora.com/#clinica"
+      }
+     }
+    ]
+   }
+  ],
+  "preload": [
+   "<link rel=\"preload\" as=\"image\" href=\"/assets/logo-header-D4xJkJAh.png\"/>"
+  ],
+  "images": [],
+  "words": 16
+ }
+}

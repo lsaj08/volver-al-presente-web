@@ -35,7 +35,7 @@ const PERSON_ID = `${SITE_URL}/#marcela-zamora`;
 // locales ("psicólogo en Heredia") y en el paquete de mapas.
 // Sin `openingHours` ni `priceRange`: no se inventan datos no publicados.
 const locationNodes = LOCATIONS.map((location) => ({
-  "@type": ["MedicalBusiness", "Psychologist"],
+  "@type": "MedicalBusiness",
   "@id": `${SITE_URL}/#sede-${location.id}`,
   name: location.name,
   url: `${SITE_URL}/contacto`,

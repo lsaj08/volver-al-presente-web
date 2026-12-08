@@ -1,0 +1,4 @@
+$ grep -c Psychologist src/data/seo.js
+1
+$ grep -o "\"Psychologist\"" dist/index.html | wc -l
+2
