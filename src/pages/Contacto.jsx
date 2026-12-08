@@ -85,8 +85,10 @@ export default function Contacto() {
   usePageMeta(
     "Agendar terapia en Costa Rica | Marcela Zamora",
     "Contacto para agendar cita psicológica en Costa Rica con Marcela Zamora. WhatsApp y agenda online para iniciar terapia.",
-    { canonicalPath: "/contacto" },
-    { schemas: [breadcrumbSchema([{ name: "Contacto", path: "/contacto" }])] }
+    {
+      canonicalPath: "/contacto",
+      schemas: [breadcrumbSchema([{ name: "Contacto", path: "/contacto" }])],
+    }
   );
 
   return (

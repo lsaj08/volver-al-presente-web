@@ -1,0 +1,2 @@
+$ grep -o "\"@type\":\"BreadcrumbList\"" dist/contacto/index.html | wc -l
+0
