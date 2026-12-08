@@ -38,7 +38,7 @@ run cuerpo-vacio "/sobre-mi sin contenido: solo head, H1 y el script de seguimie
 run tipo-desconocido "@type inventado añadido al nodo WebSite" \
   "sed -i 's#\"@type\":\"WebSite\"#\"@type\":[\"WebSite\",\"TipoQueNoExiste\"]#' $page"
 run lastmod-falso "lastmod 1999-01-01 en todo el sitemap" \
-  "sed -i -E 's#<lastmod>[^<]+#<lastmod>1999-01-01#g' dist/sitemap.xml"
+  "sed -i -E 's#</loc>#</loc><lastmod>1999-01-01</lastmod>#g' dist/sitemap.xml"
 run sin-migas "BreadcrumbList eliminado de /sobre-mi" \
   "sed -i -E 's#<script id=\"page-schema\"[^<]*</script>##' $page"
 run lazy-en-lcp "retrato de /sobre-mi con loading=lazy" \

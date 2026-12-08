@@ -107,7 +107,7 @@ for (const path of [...SITE_PATHS, "/404.html"]) {
   }
 }
 
-assert.ok(sitemap.includes("<lastmod>"), "El sitemap debe declarar lastmod");
+assert.ok(!sitemap.includes("<lastmod>"), "lastmod solo con fechas reales por ruta (SEO-T-003)");
 for (const icon of ["favicon.ico", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"]) {
   await access(new URL(icon, output));
 }
@@ -117,6 +117,6 @@ assert.ok(!azure.navigationFallback, "No ocultar páginas inexistentes con HTTP 
 assert.equal(azure.trailingSlash, "never");
 process.stdout.write(
   `SEO verificado: ${SITE_PATHS.length} rutas, 404, metadatos, iconos, datos estructurados ` +
-    `(${SERVICE_SLUGS.length} fichas de servicio + 2 sedes), enlaces internos, sitemap con lastmod ` +
+    `(${SERVICE_SLUGS.length} fichas de servicio + 2 sedes), enlaces internos, sitemap sin lastmod ` +
     `y ${seenAssets.size} imágenes bajo ${MAX_IMAGE_KB} KB.\n`
 );

@@ -1,0 +1,4 @@
+$ grep -o "<lastmod>[^<]*" dist/sitemap.xml | sort | uniq -c
+     17 <lastmod>2026-12-08
+$ sha256sum dist/sitemap.xml
+fd43c0641dab67cf151ea82c4229386f339a146f9f9ed4cbc39f2b7df969340e *dist/sitemap.xml

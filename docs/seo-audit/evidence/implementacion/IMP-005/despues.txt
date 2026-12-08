@@ -1,0 +1,8 @@
+$ grep -c "<lastmod>" dist/sitemap.xml
+0
+$ grep -c "new Date" scripts/prerender.mjs  # el sitemap ya no depende del reloj
+0
+sha256 build 1: 114ab044a0f3eadeb72721ed557bc07c431411bc759eaee9ba49d14bcb8350d2
+sha256 build 2: 114ab044a0f3eadeb72721ed557bc07c431411bc759eaee9ba49d14bcb8350d2
+$ grep -c "<loc>" dist/sitemap.xml
+17
