@@ -1,0 +1,29 @@
+name: Monitoreo SEO semanal
+
+# G7: repite el smoke test post-deploy (G4) contra producción una vez por semana.
+# Solo avisa: deja el resumen en la ejecución y no abre issues.
+on:
+  schedule:
+    - cron: '17 9 * * 1' # lunes 09:17 UTC (03:17 en Costa Rica), fuera de horas pico
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke_produccion:
+    runs-on: ubuntu-latest
+    name: Smoke test de producción
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Instalar dependencias
+        run: npm ci
+      # Solo el build SSR: da la lista de rutas indexables sin construir el sitio entero.
+      - name: Rutas indexables
+        run: npx vite build --ssr src/entry-server.jsx --outDir dist-ssr
+      - name: Smoke test de producción (G4, solo aviso)
+        run: node scripts/smoke-deploy.mjs https://psicomarcelazamora.com --production --warn
