@@ -12,7 +12,7 @@ trap 'rm -rf "$WORK"' EXIT
 prepare() {
   rm -rf "$WORK" && mkdir -p "$WORK/scripts"
   cp -r "$ROOT/dist" "$ROOT/dist-ssr" "$WORK/"
-  cp "$ROOT/scripts/check-seo.mjs" "$WORK/scripts/"
+  cp "$ROOT/scripts/check-seo.mjs" "$ROOT/scripts/seo.config.mjs" "$WORK/scripts/"
 }
 
 # run <nombre> <descripción> <comando que muta $WORK/dist>
@@ -23,7 +23,7 @@ run() {
   changed=$(diff -rq "$ROOT/dist" "$WORK/dist" | wc -l)
   if out=$(node "$WORK/scripts/check-seo.mjs" 2>&1); then verdict="PASS (no lo detecta)"; else verdict="FAIL (lo detecta)"; fi
   printf '%-22s %-24s %s [archivos cambiados: %s]\n' "$1" "$verdict" "$2" "$changed"
-  printf '    %s\n' "$(printf '%s' "$out" | grep -m1 -E 'AssertionError|SEO verificado|Error' | cut -c1-150)"
+  printf '    %s\n' "$(printf '%s' "$out" | grep -m1 -E '✗|AssertionError|SEO verificado|Error' | cut -c1-150)"
 }
 
 page=dist/sobre-mi/index.html
