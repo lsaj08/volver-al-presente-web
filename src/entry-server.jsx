@@ -1,6 +1,6 @@
 import React from "react";
 import { renderToString } from "react-dom/server";
-import { StaticRouter } from "react-router-dom/server.js";
+import { StaticRouter } from "react-router-dom";
 import { AppContent } from "./App.jsx";
 import { PageMetaContext } from "./hooks/PageMetaContext.js";
 export { SITE_PATHS, SOCIAL_IMAGE, HERO_IMAGE, SITE_SCHEMA } from "./data/seo.js";
