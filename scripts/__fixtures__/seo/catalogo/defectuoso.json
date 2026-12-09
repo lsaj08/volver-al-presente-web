@@ -1,0 +1,8 @@
+{
+  "images": [
+    { "src": "/psi-cositas-images/foto.jpg", "thumbnail": "/psi-cositas-images/foto-thumb.webp", "name": "Sin ID estable", "categoryId": null },
+    { "src": "/psi-cositas-images/abc123-1.jpg", "thumbnail": "/psi-cositas-images/abc123-1-thumb.webp", "name": "Imagen que no existe", "categoryId": null },
+    { "src": "/psi-cositas-images/abc123-2.jpg", "thumbnail": "/psi-cositas-images/abc123-2-thumb.webp", "name": "   ", "categoryId": "categoria-borrada" }
+  ],
+  "categories": [{ "id": "cat-1", "name": "Ejercicios" }]
+}
