@@ -52,7 +52,7 @@
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
       "quick_win": 4,
-      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
+      "estado": "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)"
     },
     {
       "id": "IMP-003",
@@ -77,7 +77,7 @@
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
       "quick_win": 4,
-      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
+      "estado": "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)"
     },
     {
       "id": "IMP-004",
@@ -103,7 +103,7 @@
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
       "quick_win": 5,
-      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
+      "estado": "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)"
     },
     {
       "id": "IMP-005",
@@ -129,7 +129,7 @@
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
       "quick_win": 7,
-      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
+      "estado": "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)"
     },
     {
       "id": "IMP-006",
@@ -239,7 +239,7 @@
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
       "quick_win": 4,
-      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
+      "estado": "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)"
     },
     {
       "id": "IMP-010",
@@ -293,7 +293,7 @@
       "requiere_aprobacion": "No",
       "aprobacion_detalle": "No cambia lo que se ve.",
       "quick_win": 6,
-      "estado": "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)"
+      "estado": "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)"
     },
     {
       "id": "IMP-012",

@@ -1,0 +1,70 @@
+Sirviendo como Azure SWA en http://127.0.0.1:4181
+rm: cannot remove '%USERPROFILE%/AppData/Local/Temp/claude/ce151f795974673f/06203b8e-b531-4530-87c2-66953af1c326/scratchpad/lhci': Device or resource busy
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Running Lighthouse 3 time(s) on http://127.0.0.1:4181/contacto
+Run #1...done.
+Run #2...done.
+Run #3...done.
+Done running Lighthouse!
+Checking assertions against 5 URL(s), 15 total run(s)
+
+2 result(s) for http://127.0.0.1:4181/ :
+
+  ⚠️  largest-contentful-paint warning for maxNumericValue assertion
+       Largest Contentful Paint
+       https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/
+
+        expected: <=3789
+           found: 4980.7524
+      all values: 4980.7524, 5174.237700000001, 5201.0443
+
+
+  ⚠️  resource-summary.script.size warning for maxNumericValue assertion
+       Resources Summary
+
+        expected: <=226564
+           found: 402361
+      all values: 402366, 402361, 402364
+
+1 result(s) for http://127.0.0.1:4181/terapia-ansiedad :
+
+  ⚠️  resource-summary.script.size warning for maxNumericValue assertion
+       Resources Summary
+
+        expected: <=226576
+           found: 402364
+      all values: 402365, 402365, 402364
+
+1 result(s) for http://127.0.0.1:4181/sobre-mi :
+
+  ⚠️  resource-summary.script.size warning for maxNumericValue assertion
+       Resources Summary
+
+        expected: <=226542
+           found: 402363
+      all values: 402363, 402363, 402366
+
+1 result(s) for http://127.0.0.1:4181/psi-cositas :
+
+  ⚠️  resource-summary.script.size warning for maxNumericValue assertion
+       Resources Summary
+
+        expected: <=226567
+           found: 402362
+      all values: 402362, 402363, 402362
+
+1 result(s) for http://127.0.0.1:4181/contacto :
+
+  ⚠️  resource-summary.script.size warning for maxNumericValue assertion
+       Resources Summary
+
+        expected: <=724307
+           found: 854929
+      all values: 854933, 854930, 854929
+
+All results processed!
+assert exit 0
+
+[exited with code 0]

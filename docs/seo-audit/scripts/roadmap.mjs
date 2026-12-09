@@ -6,7 +6,7 @@ import { readFile, readdir, writeFile } from "node:fs/promises";
 
 const FECHA = "2026-12-03";
 // Estado de implementación (Sesión 3). Las tareas sin entrada están pendientes.
-const IMPLEMENTADO = "Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08)";
+const IMPLEMENTADO = "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)";
 const ESTADO = Object.fromEntries(["IMP-002", "IMP-003", "IMP-004", "IMP-005", "IMP-009", "IMP-011"].map((id) => [id, IMPLEMENTADO]));
 const ESFUERZOS = { S: "S (<1 h)", M: "M (<1 día)", L: "L (>1 día)" };
 const SEVERIDADES = ["P0", "P1", "P2", "P3", "P4"];

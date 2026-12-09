@@ -1,17 +1,33 @@
 # Progreso
 
+## Sesión 4 (quality gates en CI/CD)
+
+Fecha: 2026-12-08. Directo a `main` por decisión del usuario (la spec pedía la rama `seo/quality-gates`). Documentación: `23-quality-gates.md`. Descripción del PR: `pr/quality-gates.md`. Evidencia: `evidence/quality-gates/`.
+
+| Gate | Bloquea | Con el build real | Con fixtures rotos |
+|---|---|---|---|
+| G1 `check-seo.mjs` | Sí | PASS | 28/28 fallan con su motivo |
+| G2 `check-catalog.mjs` | Sí | PASS (catálogo generado de 25 ítems; hash estable y distinto si cambia una imagen) | 5/5 |
+| G3 `smoke-local.mjs` | Sí | PASS | 4/4 (incluye el error #418 de hidratación) |
+| G4 `smoke-deploy.mjs` | En PR; en producción deja el job en rojo | PASS local y 22/22 contra producción | 2/2 (incluye `vite preview`, que da 200 a una ruta inexistente) |
+| G5 Lighthouse CI | No (aviso) | Corrió en local (Edge, 5 rutas × 3): solo avisos y salida 0. Las cifras locales no se comparan con la línea base: sin brotli el JS pesa ~402 KB frente a 226 KB y el LCP de `/` da 4,98 s. `evidence/quality-gates/lhci-local.txt` | — |
+| G6 workflow | — | actionlint: solo marca `vars`, que no conoce esa versión | — |
+| G7 monitoreo semanal | No (aviso) | Mismo script que G4 | — |
+
+Pendiente: el primer run real en Actions (build en el job con `skip_app_build`, Chrome en el runner, caché del catálogo, idempotencia del cron). Ver «Qué falta validar» en el PR.
+
 ## Sesión 3 (implementación técnica, lote 1)
 
-Fecha: 2026-12-08. Rama `claude/seo-google-improvement-plan-875e98`, sin push. Descripción del PR: `pr/IMP-002-003-004-005-009-011.md`. Evidencia: `evidence/implementacion/`.
+Fecha: 2026-12-08. Publicado en `main` (120e09c) y desplegado: el run 48107320278 terminó en verde (109 imágenes sincronizadas, `check-seo` OK, deploy Succeeded). Descripción del PR: `pr/IMP-002-003-004-005-009-011.md`. Evidencia: `evidence/implementacion/`.
 
 | Tarea | Estado | Criterio de aceptación | Resultado |
 |---|---|---|---|
-| IMP-002 | Implementado, pendiente de deploy | `BreadcrumbList` en `dist/contacto` = 1 | 1 |
-| IMP-003 | Implementado, pendiente de deploy | `Psychologist` en `seo.js` = 0; ningún tipo desconocido | 0. Ningún tipo desconocido frente al vocabulario de schema.org (1016 clases), comprobado sobre `dist/`. `schema-check.mjs` lee el render de producción y se repite tras el deploy. |
-| IMP-005 | Implementado, pendiente de deploy | `<lastmod>` = 0; sitemap estable entre builds | 0. El sha256 es igual en dos builds, y el sitemap ya no depende del reloj. Los «días distintos» se infieren de eso; no se probaron con dos fechas reales. |
-| IMP-011 | Implementado, pendiente de deploy | Primera miniatura sin lazy y con `fetchpriority="high"` | Cumple. Se probó con un catálogo de prueba local, porque el build local no tiene catálogo. En producción se verifica tras el deploy. |
-| IMP-009 | Implementado, pendiente de deploy | Mutaciones: base PASS y las demás FAIL | Cumple: 7/7 FAIL, frente a 1/7 antes. El criterio del número de crisis (IMP-016) todavía no aplica. |
-| IMP-004 | Implementado, pendiente de deploy | Con Drive vacío simulado, salida ≠ 0 y catálogo intacto; `check-seo` falla con manifiesto vacío; push sin WIF falla | Los dos primeros se cumplen: salida 1, catálogo SIN CAMBIOS y `check-seo` en FAIL. El tercero solo se puede probar en GitHub Actions; el YAML es válido y el paso va antes del deploy. |
+| IMP-002 | Desplegado | `BreadcrumbList` en `dist/contacto` = 1 | 1 |
+| IMP-003 | Desplegado | `Psychologist` en `seo.js` = 0; ningún tipo desconocido | 0. Ningún tipo desconocido frente al vocabulario de schema.org (1016 clases), comprobado sobre `dist/`. `schema-check.mjs` lee el render de producción y se repite tras el deploy. |
+| IMP-005 | Desplegado | `<lastmod>` = 0; sitemap estable entre builds | 0. El sha256 es igual en dos builds, y el sitemap ya no depende del reloj. Los «días distintos» se infieren de eso; no se probaron con dos fechas reales. |
+| IMP-011 | Desplegado | Primera miniatura sin lazy y con `fetchpriority="high"` | Cumple. Se probó con un catálogo de prueba local, porque el build local no tiene catálogo. En producción se verifica tras el deploy. |
+| IMP-009 | Desplegado | Mutaciones: base PASS y las demás FAIL | Cumple: 7/7 FAIL, frente a 1/7 antes. El criterio del número de crisis (IMP-016) todavía no aplica. |
+| IMP-004 | Desplegado | Con Drive vacío simulado, salida ≠ 0 y catálogo intacto; `check-seo` falla con manifiesto vacío; push sin WIF falla | Los dos primeros se cumplen: salida 1, catálogo SIN CAMBIOS y `check-seo` en FAIL. El tercero solo se puede probar en GitHub Actions; el YAML es válido y el paso va antes del deploy. |
 
 | Control | Resultado |
 |---|---|
@@ -21,10 +37,17 @@ Fecha: 2026-12-08. Rama `claude/seo-google-improvement-plan-875e98`, sin push. D
 | `npm audit` | 7 vulnerabilidades, las mismas de la Sesión 1. No se tocaron dependencias. |
 | Sync contra Drive | No se ejecutó. Solo se usó con `fetch` simulado. |
 
-### Siguiente paso
+### Verificación en producción (2026-12-08, 4 peticiones a 1 por segundo)
 
-1. Decidir si se hace push a `main`. El push despliega a producción.
-2. Después del deploy, aplicar la lista «Qué validar tras el deploy» del PR.
+| Tarea | Resultado |
+|---|---|
+| IMP-002 | `/contacto` publica `BreadcrumbList` |
+| IMP-003 | `Psychologist` = 0 en la portada; `MedicalBusiness` = 2 |
+| IMP-005 | `sitemap.xml`: 17 URLs y 0 `lastmod` |
+| IMP-011 | `/psi-cositas`: las 3 primeras miniaturas sin `loading="lazy"`, la primera con `fetchPriority="high"`; las 12 restantes siguen con lazy |
+| IMP-004 | El paso «Exigir la configuración de Psicositas» no corrió (las variables de WIF existen) y el sync no avisó de formatos no admitidos |
+
+Pendiente de la profesional o del dueño de la cuenta: Rich Results Test y Search Console.
 
 ## Sesión 2 (estrategia)
 

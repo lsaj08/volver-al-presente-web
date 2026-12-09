@@ -47,16 +47,16 @@ Esfuerzo S, riesgo bajo o muy bajo y buen impacto. Ordenados por prioridad.
 | ID | Ola | Tarea | Hallazgos | Prioridad | Esfuerzo | Riesgo | Depende de | Requiere aprobación de la profesional | Aprobado | Estado |
 |---|---|---|---|---|---|---|---|---|---|---|
 | IMP-001 | 1 | Verificar Search Console, enviar el sitemap y exportar los datos | SEO-S-001 | P2 | S | Muy bajo | D-22 | Sí | | Pendiente |
-| IMP-002 | 1 | Migas de pan en /contacto | SEO-T-001 | P3 | S | Muy bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
-| IMP-003 | 1 | Quitar el tipo inexistente `Psychologist` de las sedes | SEO-T-002 | P3 | S | Muy bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
-| IMP-004 | 1 | Impedir que Psicositas se publique vacía | SEO-T-008 | P3 | S | Bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
-| IMP-005 | 1 | `lastmod` fiable o sin `lastmod` | SEO-T-003 | P3 | S | Bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-002 | 1 | Migas de pan en /contacto | SEO-T-001 | P3 | S | Muy bajo | — | No | | Implementado y desplegado en producción (120e09c, verificado el 2026-12-08) |
+| IMP-003 | 1 | Quitar el tipo inexistente `Psychologist` de las sedes | SEO-T-002 | P3 | S | Muy bajo | — | No | | Implementado y desplegado en producción (120e09c, verificado el 2026-12-08) |
+| IMP-004 | 1 | Impedir que Psicositas se publique vacía | SEO-T-008 | P3 | S | Bajo | — | No | | Implementado y desplegado en producción (120e09c, verificado el 2026-12-08) |
+| IMP-005 | 1 | `lastmod` fiable o sin `lastmod` | SEO-T-003 | P3 | S | Bajo | — | No | | Implementado y desplegado en producción (120e09c, verificado el 2026-12-08) |
 | IMP-006 | 1 | Redirigir `/index` y `//sobre-mi`, y página 404 coherente | SEO-T-010, SEO-T-013 | P4 | S | Bajo | — | No | | Pendiente |
 | IMP-007 | 1 | Sincronización programada fiable e higiene del workflow | SEO-T-007, SEO-T-018 | P3 | S | Bajo para el cron | — | No | | Pendiente |
 | IMP-008 | 1 | Caché de un año para las miniaturas versionadas | SEO-T-012 | P4 | S | Bajo, mientras el nombre cambie con el contenido (IMP-015 lo mantiene) | — | No | | Pendiente |
-| IMP-009 | 2 | Ampliar `check-seo.mjs` para que detecte regresiones reales | SEO-T-009, SEO-S-002 | P3 | S | Bajo | IMP-002, IMP-003 | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-009 | 2 | Ampliar `check-seo.mjs` para que detecte regresiones reales | SEO-T-009, SEO-S-002 | P3 | S | Bajo | IMP-002, IMP-003 | No | | Implementado y desplegado en producción (120e09c, verificado el 2026-12-08) |
 | IMP-010 | 1 | Línea base de medición sin código nuevo (opción A) | SEO-S-015 | P3 | S | Ninguno nuevo | IMP-001, D-18 | Sí | | Pendiente |
-| IMP-011 | 3 | Imagen LCP de /psi-cositas sin `loading="lazy"` | SEO-T-005 | P3 | S | Bajo | — | No | | Implementado en rama `claude/seo-google-improvement-plan-875e98` — pendiente de deploy (Sesión 3, 2026-12-08) |
+| IMP-011 | 3 | Imagen LCP de /psi-cositas sin `loading="lazy"` | SEO-T-005 | P3 | S | Bajo | — | No | | Implementado y desplegado en producción (120e09c, verificado el 2026-12-08) |
 | IMP-012 | 3 | LCP móvil de la home: fuentes sin bloqueo e imágenes a su tamaño | SEO-T-006, SEO-T-014 | P3 | M | Medio | — | No | | Pendiente |
 | IMP-013 | 3 | Mapas de /contacto sin 450 KB de JavaScript | SEO-T-015 | P4 | M | Bajo en lo técnico | — | Sí | | Pendiente |
 | IMP-014 | 3 | Contraste de las etiquetas de sección en /contacto | SEO-T-017 | P4 | S | Bajo | — | Sí | | Pendiente |
