@@ -23,14 +23,14 @@ jobs:
     concurrency:
       group: azure-deploy-${{ github.event.pull_request.number || github.repository }}
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with:
           submodules: true
           lfs: false
       # G6: Node fijo y npm ci con caché; el build ya no lo hace Oryx sino este job, para validar antes de subir.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: '22'
+          node-version: '26'
           cache: npm
       - name: Instalar dependencias
         run: npm ci
@@ -58,7 +58,7 @@ jobs:
       # G2: el último catálogo publicado queda en la caché de Actions para medir caídas bruscas.
       - name: Recuperar el último catálogo publicado
         if: steps.psi_catalog.outcome == 'success'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .psi-catalog-publicado
           key: psi-catalog-${{ github.run_id }}
@@ -71,7 +71,7 @@ jobs:
       - name: Comprobar si el catálogo ya está publicado (G2)
         id: deployed
         if: github.event_name == 'schedule' && steps.catalog.outcome == 'success'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .psi-catalog-publicado
           key: psi-deployed-${{ github.sha }}-${{ steps.catalog.outputs.hash }}
@@ -102,12 +102,12 @@ jobs:
         id: published
         if: steps.builddeploy.outcome == 'success' && steps.catalog.outcome == 'success'
         run: mkdir -p .psi-catalog-publicado && cp src/data/psiCositas.generated.json .psi-catalog-publicado/
-      - uses: actions/cache/save@v4
+      - uses: actions/cache/save@v6
         if: steps.published.outcome == 'success'
         with:
           path: .psi-catalog-publicado
           key: psi-catalog-${{ github.run_id }}
-      - uses: actions/cache/save@v4
+      - uses: actions/cache/save@v6
         if: steps.published.outcome == 'success'
         with:
           path: .psi-catalog-publicado
