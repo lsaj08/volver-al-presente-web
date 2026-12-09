@@ -27,12 +27,12 @@ jobs:
         with:
           submodules: true
           lfs: false
+      # G6: Node fijo y npm ci con caché; el build ya no lo hace Oryx sino este job, para validar antes de subir.
       - uses: actions/setup-node@v4
-        if: github.event_name != 'pull_request' && vars.PSI_COSITAS_WIF_PROVIDER != '' && vars.PSI_COSITAS_SERVICE_ACCOUNT != ''
         with:
           node-version: '22'
-      - name: Instalar dependencias de sincronización
-        if: github.event_name != 'pull_request' && vars.PSI_COSITAS_WIF_PROVIDER != '' && vars.PSI_COSITAS_SERVICE_ACCOUNT != ''
+          cache: npm
+      - name: Instalar dependencias
         run: npm ci
       - name: Autenticar en Google Cloud
         id: google_auth
@@ -55,9 +55,36 @@ jobs:
       - name: Exigir la configuración de Psicositas
         if: github.event_name != 'pull_request' && (vars.PSI_COSITAS_WIF_PROVIDER == '' || vars.PSI_COSITAS_SERVICE_ACCOUNT == '')
         run: echo "Faltan las variables de WIF de Psicositas; no se publica sin catálogo." && exit 1
+      # G2: el último catálogo publicado queda en la caché de Actions para medir caídas bruscas.
+      - name: Recuperar el último catálogo publicado
+        if: steps.psi_catalog.outcome == 'success'
+        uses: actions/cache/restore@v4
+        with:
+          path: .psi-catalog-publicado
+          key: psi-catalog-${{ github.run_id }}
+          restore-keys: psi-catalog-
+      - name: Validar el catálogo de Psicositas (G2)
+        id: catalog
+        if: steps.psi_catalog.outcome == 'success'
+        run: node scripts/check-catalog.mjs --previous .psi-catalog-publicado/psiCositas.generated.json
+      # G2: en el cron, si este commit con este catálogo ya se publicó, no hay nada que construir.
+      - name: Comprobar si el catálogo ya está publicado (G2)
+        id: deployed
+        if: github.event_name == 'schedule' && steps.catalog.outcome == 'success'
+        uses: actions/cache/restore@v4
+        with:
+          path: .psi-catalog-publicado
+          key: psi-deployed-${{ github.sha }}-${{ steps.catalog.outputs.hash }}
+          lookup-only: true
+      - name: Build y validación SEO del HTML (G1)
+        if: steps.deployed.outputs.cache-hit != 'true'
+        run: npm run build
+      - name: Smoke test local con navegador (G3)
+        if: steps.deployed.outputs.cache-hit != 'true'
+        run: node scripts/smoke-local.mjs
       - name: Build And Deploy
         id: builddeploy
-        if: (github.event_name != 'schedule' && github.event_name != 'workflow_dispatch') || steps.psi_catalog.outcome == 'success'
+        if: steps.deployed.outputs.cache-hit != 'true' && ((github.event_name != 'schedule' && github.event_name != 'workflow_dispatch') || steps.psi_catalog.outcome == 'success')
         uses: Azure/static-web-apps-deploy@v1
         with:
           azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_WITTY_MOSS_0F5D2D410 }}
@@ -65,10 +92,49 @@ jobs:
           action: "upload"
           ###### Repository/Build Configurations - These values can be configured to match your app requirements. ######
           # For more information regarding Static Web App workflow configurations, please visit: https://aka.ms/swaworkflowconfig
-          app_location: "/" # App source code path
+          # El build ya corrió y pasó los gates: se sube dist tal cual, sin que Oryx lo reconstruya.
+          app_location: "dist" # App source code path
           api_location: "" # Api source code path - optional
-          output_location: "dist" # Built app content directory - optional
+          output_location: "" # Built app content directory - optional
+          skip_app_build: true
           ###### End of Repository/Build Configurations ######
+      - name: Guardar el catálogo publicado (G2)
+        id: published
+        if: steps.builddeploy.outcome == 'success' && steps.catalog.outcome == 'success'
+        run: mkdir -p .psi-catalog-publicado && cp src/data/psiCositas.generated.json .psi-catalog-publicado/
+      - uses: actions/cache/save@v4
+        if: steps.published.outcome == 'success'
+        with:
+          path: .psi-catalog-publicado
+          key: psi-catalog-${{ github.run_id }}
+      - uses: actions/cache/save@v4
+        if: steps.published.outcome == 'success'
+        with:
+          path: .psi-catalog-publicado
+          key: psi-deployed-${{ github.sha }}-${{ steps.catalog.outputs.hash }}
+      # G4: bloquea en PR (el check queda en rojo); en producción ya está publicado, así que solo avisa en rojo.
+      - name: Smoke test post-deploy (G4)
+        if: steps.builddeploy.outcome == 'success'
+        env:
+          PREVIEW_URL: ${{ steps.builddeploy.outputs.static_web_app_url }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+            node scripts/smoke-deploy.mjs "$PREVIEW_URL"
+          else
+            node scripts/smoke-deploy.mjs https://psicomarcelazamora.com --production
+          fi
+      # G5: Lighthouse solo advierte; no corre en el cron para no medir cada hora.
+      - name: Lighthouse con presupuestos (G5, solo aviso)
+        if: ${{ !cancelled() && steps.builddeploy.outcome == 'success' && github.event_name != 'schedule' && github.event_name != 'workflow_dispatch' }}
+        continue-on-error: true
+        env:
+          PREVIEW_URL: ${{ steps.builddeploy.outputs.static_web_app_url }}
+        run: |
+          BASE=https://psicomarcelazamora.com
+          if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then BASE="${PREVIEW_URL%/}"; fi
+          npx --yes @lhci/cli@0.16.1 collect --config=scripts/lighthouserc.json             --url="$BASE/" --url="$BASE/terapia-ansiedad" --url="$BASE/sobre-mi" --url="$BASE/psi-cositas" --url="$BASE/contacto"
+          npx --yes @lhci/cli@0.16.1 assert --config=scripts/lighthouserc.json 2>&1 | tee lhci-assert.txt
+          { echo "### Lighthouse (solo advertencia)"; echo; echo '```'; cat lhci-assert.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
   close_pull_request_job:
     if: github.event_name == 'pull_request' && github.event.action == 'closed'
