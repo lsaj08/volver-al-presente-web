@@ -56,7 +56,11 @@ try {
   for (const path of config.smoke.navigation) {
     await page.locator(`a[href="${path}"]`).first().click();
     await page.waitForURL(server.url + path);
-    const h1 = (await page.locator("h1").innerText()).replace(/\s+/g, " ").trim();
+    // React Router 7 renderiza la navegación en una transición: la URL cambia antes que el contenido.
+    const h1Text = () => document.querySelector("h1")?.innerText.replace(/\s+/g, " ").trim();
+    await page.waitForFunction((expected) => document.querySelector("h1")?.innerText.replace(/\s+/g, " ").trim() === expected,
+      expectedH1.get(path), { timeout: 5000 }).catch(() => {});
+    const h1 = await page.evaluate(h1Text);
     check(h1 === expectedH1.get(path), path, `tras navegar el H1 es "${h1}", el prerender dice "${expectedH1.get(path)}"`);
   }
 

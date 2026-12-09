@@ -35,6 +35,8 @@ A pedido del usuario, antes de la Sesión 5. Todo a la última versión estable:
 
 Resultado: `npm audit` pasa de 7 vulnerabilidades (1 crítica) a 0. HTML generado idéntico en las 18 páginas (`snapshot-dist.mjs --diff`: sin cambios). Lint, build, `test:gates` 44/44 y mutaciones 7/7 FAIL. Hidratación: 0 errores en las 17 rutas y en `/psi-cositas?…` con un catálogo de prueba. Costo: el JS principal pasa de 79,5 a 90,2 KB con brotli (+6 KB por Vite 8, +5 KB por React Router 7); dentro del presupuesto de G5.
 
+El primer deploy con estas versiones (run 48209789097) lo frenó G3 y producción no cambió: React Router 7 renderiza cada navegación dentro de una transición, así que la URL cambia antes que el contenido, y en el runner (más lento) G3 leía el H1 de la página anterior. No era un fallo del sitio sino una carrera en la prueba; se reprodujo en local con la CPU 20× más lenta. G3 ahora espera hasta 5 s a que el H1 coincida.
+
 ## Sesión 3 (implementación técnica, lote 1)
 
 Fecha: 2026-12-08. Publicado en `main` (120e09c) y desplegado: el run 48107320278 terminó en verde (109 imágenes sincronizadas, `check-seo` OK, deploy Succeeded). Descripción del PR: `pr/IMP-002-003-004-005-009-011.md`. Evidencia: `evidence/implementacion/`.
