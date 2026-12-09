@@ -1,0 +1,51 @@
+{
+  "ci": {
+    "collect": {
+      "numberOfRuns": 3,
+      "settings": { "chromeFlags": "--no-sandbox" }
+    },
+    "assert": {
+      "assertMatrix": [
+        {
+          "matchingUrlPattern": ".*",
+          "assertions": { "cumulative-layout-shift": ["warn", { "maxNumericValue": 0.1 }] }
+        },
+        {
+          "matchingUrlPattern": "^https?://[^/]+/$",
+          "assertions": {
+            "largest-contentful-paint": ["warn", { "maxNumericValue": 3789 }],
+            "resource-summary:script:size": ["warn", { "maxNumericValue": 226564 }]
+          }
+        },
+        {
+          "matchingUrlPattern": "/terapia-ansiedad$",
+          "assertions": {
+            "largest-contentful-paint": ["warn", { "maxNumericValue": 2444 }],
+            "resource-summary:script:size": ["warn", { "maxNumericValue": 226576 }]
+          }
+        },
+        {
+          "matchingUrlPattern": "/sobre-mi$",
+          "assertions": {
+            "largest-contentful-paint": ["warn", { "maxNumericValue": 2485 }],
+            "resource-summary:script:size": ["warn", { "maxNumericValue": 226542 }]
+          }
+        },
+        {
+          "matchingUrlPattern": "/psi-cositas$",
+          "assertions": {
+            "largest-contentful-paint": ["warn", { "maxNumericValue": 3482 }],
+            "resource-summary:script:size": ["warn", { "maxNumericValue": 226567 }]
+          }
+        },
+        {
+          "matchingUrlPattern": "/contacto$",
+          "assertions": {
+            "largest-contentful-paint": ["warn", { "maxNumericValue": 2434 }],
+            "resource-summary:script:size": ["warn", { "maxNumericValue": 724307 }]
+          }
+        }
+      ]
+    }
+  }
+}
