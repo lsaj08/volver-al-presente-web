@@ -14,7 +14,26 @@ Fecha: 2026-12-08. Directo a `main` por decisión del usuario (la spec pedía la
 | G6 workflow | — | actionlint: solo marca `vars`, que no conoce esa versión | — |
 | G7 monitoreo semanal | No (aviso) | Mismo script que G4 | — |
 
-Pendiente: el primer run real en Actions (build en el job con `skip_app_build`, Chrome en el runner, caché del catálogo, idempotencia del cron). Ver «Qué falta validar» en el PR.
+Primer run real (48207777683, 6c26606): verde. Sync de 109 imágenes; G2 avisó «sin catálogo anterior» (esperado) y guardó la caché; G1 y G3 pasaron en el runner con Chrome; deploy con `skip_app_build` Succeeded; G4 22/22 en producción; G5 sin avisos de presupuesto. Falta observar la idempotencia en el próximo cron.
+
+### Actualización de dependencias y Actions (2026-12-08)
+
+A pedido del usuario, antes de la Sesión 5. Todo a la última versión estable:
+
+| Componente | Antes | Ahora |
+|---|---|---|
+| Node en CI | 22 | 26 (LTS actual) |
+| `actions/checkout` | v3 y v4 | v7 |
+| `actions/setup-node` | v4 | v7 |
+| `actions/cache` (restore/save) | v4 | v6 |
+| `google-github-actions/auth`, `Azure/static-web-apps-deploy` | v3 (SHA fijado), v1 | sin cambios: ya eran la última |
+| React / React DOM | 19.2 | 19.3 |
+| React Router DOM | 6.30 | 7.18 (único cambio de código: `StaticRouter` se importa de `react-router-dom`) |
+| Vite / `@vitejs/plugin-react` | 7.3 / 5.1 | 8.4 / 6.3 |
+| ESLint / `@eslint/js` / `globals` | 9 / 9 / 16 | 10 / 10 / 17 |
+| Plugins de ESLint, tipos de React | — | última versión |
+
+Resultado: `npm audit` pasa de 7 vulnerabilidades (1 crítica) a 0. HTML generado idéntico en las 18 páginas (`snapshot-dist.mjs --diff`: sin cambios). Lint, build, `test:gates` 44/44 y mutaciones 7/7 FAIL. Hidratación: 0 errores en las 17 rutas y en `/psi-cositas?…` con un catálogo de prueba. Costo: el JS principal pasa de 79,5 a 90,2 KB con brotli (+6 KB por Vite 8, +5 KB por React Router 7); dentro del presupuesto de G5.
 
 ## Sesión 3 (implementación técnica, lote 1)
 
