@@ -797,7 +797,7 @@
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Cada artículo.",
       "quick_win": null,
-      "estado": "1 de 5 artículos en borrador con noindex: /recursos/limites-sin-culpa (Sesión 5, 2026-12-09). Espera revisión clínica y 5 marcadores: `pr/contenido-limites-sin-culpa.md`"
+      "estado": "2 de 5 artículos en borrador con noindex (Sesión 5, 2026-12-09): /recursos/limites-sin-culpa (publicado con noindex) y /recursos/relacion-con-la-comida. Esperan revisión clínica y marcadores: `pr/contenido-limites-sin-culpa.md`, `pr/contenido-relacion-con-la-comida.md`"
     },
     {
       "id": "IMP-028",

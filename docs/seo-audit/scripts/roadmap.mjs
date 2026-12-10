@@ -9,7 +9,7 @@ const FECHA = "2026-12-03";
 const IMPLEMENTADO = "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)";
 const ESTADO = Object.fromEntries(["IMP-002", "IMP-003", "IMP-004", "IMP-005", "IMP-009", "IMP-011"].map((id) => [id, IMPLEMENTADO]));
 ESTADO["IMP-022"] = "Borrador integrado con noindex, sin publicar (Sesión 5, 2026-12-09). Espera revisión clínica, D-16 y 9 marcadores: `pr/contenido-terapia-en-linea.md`";
-ESTADO["IMP-027"] = "1 de 5 artículos en borrador con noindex: /recursos/limites-sin-culpa (Sesión 5, 2026-12-09). Espera revisión clínica y 5 marcadores: `pr/contenido-limites-sin-culpa.md`";
+ESTADO["IMP-027"] = "2 de 5 artículos en borrador con noindex (Sesión 5, 2026-12-09): /recursos/limites-sin-culpa (publicado con noindex) y /recursos/relacion-con-la-comida. Esperan revisión clínica y marcadores: `pr/contenido-limites-sin-culpa.md`, `pr/contenido-relacion-con-la-comida.md`";
 const ESFUERZOS = { S: "S (<1 h)", M: "M (<1 día)", L: "L (>1 día)" };
 const SEVERIDADES = ["P0", "P1", "P2", "P3", "P4"];
 const SERVICIOS_DIST = "dist/terapia-{ansiedad,depresion,trauma}/index.html dist/imagen-corporal-conducta-alimentaria/index.html dist/autocuidado-limites-autoestima/index.html dist/estres-perfeccionismo/index.html";
@@ -408,6 +408,7 @@ const md22 = [
   "",
   "- **IMP-022, /terapia-en-linea** (2026-12-09). Revisión clínica del texto; D-16 (art. 44 y plataforma); D-13 (texto de crisis que usa la página); D-04 y D-06 si se quieren mencionar; 9 marcadores; aprobación de diseño de los tres enlaces nuevos (tarjeta en /servicios, botón en /contacto y botón en las seis áreas). Borrador: `contenido/terapia-en-linea.md`. Pasos para publicar: `pr/contenido-terapia-en-linea.md`.",
   "- **IMP-027, /recursos/limites-sin-culpa** (2026-12-09). Revisión clínica del texto; D-13 (texto de crisis, que aquí separa límites de violencia); 5 marcadores; aprobación de diseño de los tres enlaces nuevos (botón «Leer la guía» en /recursos, botón en /autocuidado-limites-autoestima y botón en el Taller de Límites de /talleres). Borrador: `contenido/limites-sin-culpa.md`. Pasos para publicar: `pr/contenido-limites-sin-culpa.md`.",
+  "- **IMP-027, /recursos/relacion-con-la-comida** (2026-12-09). Primero, la revisión de las filas 5 a 7 de `12` en el servicio (condición previa del calendario); revisión clínica con cuidado especial (TCA); D-13; D-03; 5 marcadores; aprobación de diseño del botón «Guía: relación con la comida» en /imagen-corporal-conducta-alimentaria. Borrador: `contenido/relacion-con-la-comida.md`. Pasos para publicar: `pr/contenido-relacion-con-la-comida.md`.",
   "",
   "## Aprobaciones de diseño",
   "",

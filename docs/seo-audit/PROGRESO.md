@@ -1,5 +1,16 @@
 # Progreso
 
+## Sesión 5, tercera pieza (contenido: /recursos/relacion-con-la-comida, IMP-027)
+
+Fecha: 2026-12-09. Commit local en `main`, sin push. La segunda pieza ya está en producción con noindex (deploy 48454077013 en verde; G4 24/24).
+
+- Borrador: `contenido/relacion-con-la-comida.md`. Pasos para publicar: `pr/contenido-relacion-con-la-comida.md`.
+- Solo cambian los datos: un segundo artículo en `ARTICLES` y su entrada en `noindexFiles`. La plantilla no se tocó.
+- La condición previa del calendario (revisar las filas 5 a 7 de `12` en el servicio) **sigue pendiente**. El artículo no repite las afirmaciones sin fuente de esas filas.
+- Quedan 5 marcadores: 2 de experiencia profesional, 2 de copy y 1 de fuente.
+- Fuentes: NIMH en español (leído completo), NICE NG69 (solo el resumen), la APA y las líneas de crisis.
+- Gates: lint, build con G1 (20 rutas), 45/45, 7/7 mutaciones y `npm audit` sin vulnerabilidades.
+
 ## Sesión 5, segunda pieza (contenido: /recursos/limites-sin-culpa, IMP-027)
 
 Fecha: 2026-12-09. Commit local en `main`, sin push.
