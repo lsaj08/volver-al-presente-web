@@ -1,7 +1,8 @@
 import React, { useMemo } from "react";
+import { Link } from "react-router-dom";
 import usePageMeta from "../hooks/usePageMeta.js";
 import { breadcrumbSchema } from "../data/seo.js";
-import { SITE_MESSAGES, WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
+import { ARTICLES, SITE_MESSAGES, WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
 import { buildWhatsAppLink } from "../data/externalLinks.js";
 import "../styles/internal.css";
 
@@ -116,7 +117,9 @@ export default function Recursos() {
 
       <section className="section">
         <div className="container cardGrid cardGrid--editorial">
-          {RESOURCES.map((item) => (
+          {RESOURCES.map((item) => {
+            const article = ARTICLES.find(({ resourceTitle }) => resourceTitle === item.title);
+            return (
             <article className="card resourceCard" key={item.title}>
               <img
                 className="resourceCard__image"
@@ -131,10 +134,15 @@ export default function Recursos() {
                 </div>
                 <h2>{item.title}</h2>
                 <p>{item.summary}</p>
-                <p className="muted">{SITE_MESSAGES.resourcePending}</p>
+                {article ? (
+                  <Link className="btn btn-secondary small" to={`/recursos/${article.slug}`}>Leer la guía</Link>
+                ) : (
+                  <p className="muted">{SITE_MESSAGES.resourcePending}</p>
+                )}
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       </section>
 

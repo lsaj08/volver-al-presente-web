@@ -17,11 +17,13 @@ import AutocuidadoLimitesAutoestima from "./pages/AutocuidadoLimitesAutoestima.j
 import EstresPerfeccionismo from "./pages/EstresPerfeccionismo.jsx";
 import TerapiaDepresion from "./pages/TerapiaDepresion.jsx";
 import TerapiaEnLinea from "./pages/TerapiaEnLinea.jsx";
+import RecursoArticulo from "./pages/RecursoArticulo.jsx";
 import LegalPrivacidad from "./pages/LegalPrivacidad.jsx";
 import AvisoLegal from "./pages/AvisoLegal.jsx";
 import TerminosCondiciones from "./pages/TerminosCondiciones.jsx";
 import TerminosEAP from "./pages/TerminosEAP.jsx";
 import Footer from "./components/Footer.jsx";
+import { ARTICLES } from "./data/content.js";
 
 export function AppContent() {
   return (
@@ -53,6 +55,9 @@ export function AppContent() {
         <Route path="/estres-perfeccionismo" element={<EstresPerfeccionismo />} />
         <Route path="/terapia-depresion" element={<TerapiaDepresion />} />
         <Route path="/terapia-en-linea" element={<TerapiaEnLinea />} />
+        {ARTICLES.map(({ slug }) => (
+          <Route key={slug} path={`/recursos/${slug}`} element={<RecursoArticulo slug={slug} />} />
+        ))}
 
         <Route path="/politica-de-privacidad" element={<LegalPrivacidad />} />
         <Route path="/aviso-legal" element={<AvisoLegal />} />

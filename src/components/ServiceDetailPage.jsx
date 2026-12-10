@@ -1,7 +1,7 @@
 import React, { useMemo } from "react";
 import { Link } from "react-router-dom";
 import usePageMeta from "../hooks/usePageMeta.js";
-import { SERVICE_AREAS, WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
+import { ARTICLES, SERVICE_AREAS, WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
 import { buildWhatsAppLink, EXTERNAL_LINKS } from "../data/externalLinks.js";
 import { breadcrumbSchema, serviceSchema } from "../data/seo.js";
 import "../styles/internal.css";
@@ -155,6 +155,11 @@ export default function ServiceDetailPage({ slug }) {
               {related.map((item) => (
                 <Link className="btn btn-secondary small" key={item.slug} to={`/${item.slug}`}>
                   {item.shortTitle}
+                </Link>
+              ))}
+              {ARTICLES.filter((item) => item.serviceSlug === service.slug).map((item) => (
+                <Link className="btn btn-ghost small" key={item.slug} to={`/recursos/${item.slug}`}>
+                  {item.resourceTitle}
                 </Link>
               ))}
               <Link className="btn btn-ghost small" to="/terapia-en-linea">

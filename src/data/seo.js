@@ -1,4 +1,5 @@
 import {
+  ARTICLES,
   CONTACT,
   LOCATIONS,
   ONLINE_THERAPY,
@@ -14,6 +15,7 @@ export const SITE_PATHS = [
   "/", "/servicios", "/sobre-mi", "/recursos", "/psi-cositas", "/talleres", "/contacto",
   ...SERVICE_AREAS.map(({ slug }) => `/${slug}`),
   `/${ONLINE_THERAPY.slug}`,
+  ...ARTICLES.map(({ slug }) => `/recursos/${slug}`),
   "/politica-de-privacidad", "/aviso-legal", "/terminos-y-condiciones", "/terminos-y-condiciones-eap",
 ];
 
@@ -146,5 +148,25 @@ export function webPageSchema(page) {
     author: { "@id": PERSON_ID },
     datePublished: page.datePublished,
     dateModified: page.dateModified,
+  };
+}
+
+// Artículo de /recursos: autoría y fechas iguales a la firma visible.
+export function articleSchema(article) {
+  const url = canonicalUrl(`/recursos/${article.slug}`);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${url}#articulo`,
+    mainEntityOfPage: url,
+    headline: article.h1,
+    description: article.seoDescription,
+    inLanguage: "es-CR",
+    image: SOCIAL_IMAGE,
+    author: { "@id": PERSON_ID },
+    publisher: { "@id": CLINIC_ID },
+    isPartOf: { "@id": `${SITE_URL}/#sitio` },
+    datePublished: article.datePublished,
+    dateModified: article.dateModified,
   };
 }

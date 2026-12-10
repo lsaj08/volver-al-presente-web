@@ -1,4 +1,5 @@
 import React, { useMemo } from "react";
+import { Link } from "react-router-dom";
 import usePageMeta from "../hooks/usePageMeta.js";
 import { breadcrumbSchema } from "../data/seo.js";
 import { WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
@@ -14,6 +15,7 @@ const WORKSHOPS = [
     modality: "Virtual o Presencial (según convocatoria)",
     duration: "Formato breve de 2 a 3 horas",
     audience: "Personas, equipos o grupos interesados en bienestar relacional.",
+    guide: { to: "/recursos/limites-sin-culpa", label: "Leer la guía para poner límites sin culpa" },
   },
   {
     title: "BIP (Body Image Positive)",
@@ -59,6 +61,7 @@ export default function Talleres() {
               <p><strong>Modalidad:</strong> {workshop.modality}</p>
               <p><strong>Duración estimada:</strong> {workshop.duration}</p>
               <p><strong>Dirigido a:</strong> {workshop.audience}</p>
+              {workshop.guide && <Link className="btn btn-secondary small" to={workshop.guide.to}>{workshop.guide.label}</Link>}
             </article>
           ))}
         </div>

@@ -45,7 +45,7 @@ if (catalog) check(catalog.images?.length > 0, "psiCositas.generated.json", "el 
 const SERVICE_SLUGS = SERVICE_AREAS.map(({ slug }) => slug);
 // Tipos de schema.org que publica el sitio; uno nuevo se añade aquí tras validarlo.
 const KNOWN_TYPES = new Set(["Organization", "Country", "MedicalBusiness", "PostalAddress", "GeoCoordinates",
-  "AdministrativeArea", "Person", "CollegeOrUniversity", "WebSite", "BreadcrumbList", "ListItem", "Service", "ServiceChannel", "WebPage"]);
+  "AdministrativeArea", "Person", "CollegeOrUniversity", "WebSite", "BreadcrumbList", "ListItem", "Service", "ServiceChannel", "WebPage", "Article"]);
 // Páginas sin migas de pan: la portada, la 404 y las legales.
 const NO_BREADCRUMB = new Set(["/", "/404.html", "/politica-de-privacidad", "/aviso-legal", "/terminos-y-condiciones", "/terminos-y-condiciones-eap"]);
 // Imagen LCP por ruta, medida con Lighthouse en la auditoría (SEO-T-005).

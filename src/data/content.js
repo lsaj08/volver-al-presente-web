@@ -619,3 +619,104 @@ export const ONLINE_THERAPY = {
     },
   ],
 };
+
+// Artículos de /recursos (IMP-027). Cada uno es un borrador hasta su revisión clínica:
+// docs/seo-audit/contenido/<slug>.md lista los marcadores y las fuentes.
+// `serviceSlug` agrega el enlace desde la página de servicio relacionada.
+export const ARTICLES = [
+  {
+    slug: "limites-sin-culpa",
+    draft: true, // TODO: quitar al aprobar (y su entrada de noindexFiles en scripts/seo.config.mjs)
+    title: "Límites sin culpa",
+    resourceTitle: "Guía para poner límites sin culpa",
+    serviceSlug: "autocuidado-limites-autoestima",
+    workshop: "Taller de Límites",
+    h1: "Cómo poner límites sin culpa",
+    seoTitle: "Cómo poner límites sin culpa: guía breve | Marcela Zamora",
+    seoDescription:
+      "Qué es un límite personal, por qué aparece la culpa al ponerlo y una práctica sencilla para empezar a decir que no con respeto.",
+    // Fechas del borrador: actualizarlas al aprobar y publicar.
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    dateLabel: "9 de diciembre de 2026",
+    whatsappText: "Hola, quiero información sobre el Taller de Límites o sobre una consulta.",
+    intro:
+      "Poner un límite es decir hasta dónde sí y desde dónde no: con tu tiempo, tu energía, tu cuerpo o tus emociones. A muchas personas no les cuesta tanto saber qué quieren decir como sostener la culpa que aparece justo después. Esta guía explica de dónde puede venir esa culpa y propone una práctica sencilla para empezar.",
+    sections: [
+      {
+        h2: "Qué es un límite personal",
+        paragraphs: [
+          "Un límite es una forma de cuidar lo que necesitás sin dejar de respetar a la otra persona. Una imagen que ayuda: los límites son una cerca con puertas, no un muro. Dejan claro dónde empieza tu espacio y, al mismo tiempo, tienen puertas para que entren las personas y las cosas que elegís.",
+          "Poner límites tiene mucho que ver con la asertividad: expresar lo que pensás y necesitás de forma directa, respetando también los derechos de los demás.",
+        ],
+        items: [
+          "Tu tiempo: cuánto podés dar sin descuidar tu descanso.",
+          "Tu trabajo: qué tareas podés asumir y cuáles no.",
+          "Tu cuerpo: qué comentarios o contactos aceptás.",
+          "Tus conversaciones: de qué temas querés hablar y de cuáles no.",
+        ],
+      },
+      {
+        h2: "Por qué aparece la culpa",
+        paragraphs: [
+          "La culpa es una emoción que aparece cuando evaluamos que hicimos algo mal, y suele venir con ganas de repararlo. Al decir que no, la mente puede leer ese «no» como una falta, aunque no lo sea: no asumir algo que no podés sostener no es lo mismo que hacerle daño a alguien. Sentir culpa no significa, por sí solo, que hiciste algo malo.",
+          "La forma de comunicarnos se construye con nuestras experiencias de vida y tiende a mantenerse en el tiempo, pero se puede aprender otra. Decir siempre que sí también tiene un costo: puede llevar a estrés, resentimiento y enojo que se acumula, y con el tiempo daña las relaciones.",
+        ],
+      },
+      {
+        h2: "Ejemplos cotidianos",
+        paragraphs: ["Son situaciones generales, no casos reales. Las frases son solo una idea: lo importante es que suenen a vos."],
+        items: [
+          "En el trabajo, te piden otra tarea y ya tenés la semana llena: «Esta semana no puedo asumirlo. Si es urgente, veamos qué otra tarea se puede mover».",
+          "En la familia, te piden favores todos los días: «Me gusta ayudarte, y esta semana solo puedo el sábado».",
+          "Con amistades, hay comentarios sobre tu cuerpo o tu comida: «Prefiero que no hablemos de mi cuerpo».",
+          "Con tu tiempo, te escriben del trabajo de noche: «Te respondo mañana en horario laboral».",
+        ],
+      },
+      {
+        h2: "Una práctica sencilla para empezar",
+        ordered: true,
+        items: [
+          "Elegí una situación de bajo riesgo, con alguien de confianza, antes de una conversación difícil.",
+          "Escribí lo que querés decir en primera persona: «no estoy de acuerdo», «me gustaría que…», en lugar de «vos siempre…».",
+          "Hacelo corto. «No, no puedo hacerlo ahora» es suficiente; si querés explicar, que sea breve.",
+          "Practicalo en voz alta, frente al espejo o con alguien que te dé su opinión.",
+          "Después, notá qué pasó y qué sentiste. Si aparece culpa, preguntate si de verdad hiciste daño o si solo dijiste que no.",
+        ],
+        paragraphs: ["Poner límites se aprende con tiempo y práctica. Si llevás años sin hacerlo, es esperable que no salga de un día para otro."],
+      },
+      {
+        h2: "Cuándo conviene pedir ayuda profesional",
+        items: [
+          "Lo intentaste varias veces y no lográs sostener los límites.",
+          "El miedo, la ansiedad, el enojo o la culpa te paralizan o te desbordan.",
+          "Sostenés relaciones que te duelen o en las que no te respetan.",
+          "Decir que sí a todo te está dejando sin energía.",
+        ],
+      },
+    ],
+    crisis:
+      "Si en una relación hay violencia o sentís que estás en peligro, no es un tema de límites: llamá al 9-1-1. La línea Aquí Estoy del Colegio de Profesionales en Psicología, 800-2737869, es gratuita y también atiende situaciones de violencia (lunes a viernes de 2 p. m. a 10 p. m., sábados de 9 a. m. a 4 p. m.).",
+    therapy:
+      "En terapia, los límites se trabajan identificando lo que necesitás, practicando pedidos claros y aprendiendo a sostener el límite cuidando el vínculo. También podés empezar por el Taller de Límites, un formato breve de 2 a 3 horas para personas, equipos o grupos.",
+    disclaimer: "Este contenido es informativo y no sustituye una evaluación profesional.",
+    sources: [
+      {
+        label: "Mayo Clinic. Ser asertivo: reduzca el estrés, comuníquese mejor (actualizado el 11 de mayo de 2026).",
+        url: "https://www.mayoclinic.org/es/healthy-lifestyle/stress-management/in-depth/assertive/art-20044644",
+      },
+      {
+        label: "American Psychological Association. APA Dictionary of Psychology: guilt (culpa).",
+        url: "https://dictionary.apa.org/guilt",
+      },
+      {
+        label: "Colegio de Profesionales en Psicología de Costa Rica. Línea Aquí Estoy: 800-2737869.",
+        url: "https://psicologiacr.com/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/",
+      },
+      {
+        label: "Oficina de Bienestar y Salud, Universidad de Costa Rica. Directorio de Salud Mental (actualizado en mayo de 2026).",
+        url: "https://obs.ucr.ac.cr/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf",
+      },
+    ],
+  },
+];
