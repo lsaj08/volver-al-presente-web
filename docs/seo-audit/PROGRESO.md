@@ -1,5 +1,15 @@
 # Progreso
 
+## Sesión 5, quinta pieza (contenido: /recursos/imagen-corporal-positiva, IMP-027)
+
+Fecha: 2026-12-10. La cuarta pieza ya está en producción con noindex (deploy 48617912615 en verde).
+
+- Borrador: `contenido/imagen-corporal-positiva.md`. Pasos para publicar: `pr/contenido-imagen-corporal-positiva.md`.
+- Cumple la tarjeta «Relación amable con el cuerpo» de /recursos, que deja de decir «Próximamente». Recibe enlaces desde el servicio de imagen corporal y desde el taller BIP.
+- Fuentes: tres artículos de PubMed (definición, ensayo aleatorizado y metaanálisis), **leídos solo en resumen**, más las líneas de crisis.
+- Quedan 4 marcadores: 1 de fuente, 1 de experiencia profesional y 2 de copy.
+- Gates: lint, build con G1 (22 rutas), 45/45, 7/7 mutaciones y `npm audit` sin vulnerabilidades.
+
 ## Sesión 5, cuarta pieza (contenido: /recursos/primera-sesion, IMP-027)
 
 Fecha: 2026-12-10. Commit local, sin push. La tercera pieza ya está en producción con noindex (deploy 48613223836 en verde).
