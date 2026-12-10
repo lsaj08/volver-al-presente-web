@@ -1,5 +1,16 @@
 # Progreso
 
+## Sesión 5, cuarta pieza (contenido: /recursos/primera-sesion, IMP-027)
+
+Fecha: 2026-12-10. Commit local, sin push. La tercera pieza ya está en producción con noindex (deploy 48613223836 en verde).
+
+- Borrador: `contenido/primera-sesion.md`. Pasos para publicar: `pr/contenido-primera-sesion.md`.
+- Es el primer artículo sin servicio asociado: la plantilla ahora acepta `links` por artículo y el botón del servicio es opcional.
+- Recibe enlaces de texto desde la home y /sobre-mi, que resumen la primera sesión.
+- La condición previa del calendario (bloque de crisis en /terapia-depresion) **sigue pendiente**; el artículo trae su propio bloque de crisis.
+- Quedan 5 marcadores: 2 de experiencia profesional, 2 de copy y 1 de fuente. No hay afirmaciones clínicas nuevas: el texto sale del Word, el FAQ y los términos.
+- Gates: lint, build con G1 (21 rutas), 45/45, 7/7 mutaciones y `npm audit` sin vulnerabilidades.
+
 ## Sesión 5, tercera pieza (contenido: /recursos/relacion-con-la-comida, IMP-027)
 
 Fecha: 2026-12-09. Commit local en `main`, sin push. La segunda pieza ya está en producción con noindex (deploy 48454077013 en verde; G4 24/24).
