@@ -23,6 +23,7 @@ const WORKSHOPS = [
     modality: "Virtual o Presencial (según convocatoria)",
     duration: "Formato breve de 2 a 3 horas",
     audience: "Personas que desean trabajar imagen corporal y hábitos con enfoque compasivo.",
+    guide: { to: "/recursos/imagen-corporal-positiva", label: "Leer la guía sobre imagen corporal positiva" },
   },
 ];
 

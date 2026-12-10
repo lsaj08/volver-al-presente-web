@@ -896,4 +896,95 @@ export const ARTICLES = [
       },
     ],
   },
+  {
+    slug: "imagen-corporal-positiva",
+    draft: true, // TODO: quitar al aprobar (y su entrada de noindexFiles en scripts/seo.config.mjs)
+    title: "Imagen corporal positiva",
+    resourceTitle: "Relación amable con el cuerpo",
+    serviceSlug: "imagen-corporal-conducta-alimentaria",
+    workshop: "Taller BIP",
+    h1: "Imagen corporal positiva: una relación más amable con tu cuerpo",
+    seoTitle: "Imagen corporal positiva: qué es y cómo empezar",
+    seoDescription:
+      "Qué es la imagen corporal positiva, qué no es, prácticas sencillas con respaldo en investigación y cuándo conviene pedir ayuda profesional.",
+    // Fechas del borrador: actualizarlas al aprobar y publicar.
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
+    dateLabel: "10 de diciembre de 2026",
+    whatsappText: "Hola, quiero información sobre el Taller BIP o sobre el acompañamiento en imagen corporal.",
+    intro:
+      "La imagen corporal es la forma en que pensás, sentís y mirás tu cuerpo. Tener una imagen corporal positiva no es verse de cierta manera ni estar conforme con todo: es poder tratar a tu cuerpo con respeto, también en los días difíciles. Esta guía explica qué significa y propone algunas prácticas para empezar.",
+    sections: [
+      {
+        h2: "Qué es una imagen corporal positiva",
+        paragraphs: [
+          "En la investigación, la imagen corporal positiva no es solo la ausencia de una imagen negativa: es algo propio, con varias partes. Incluye cosas como estas:",
+        ],
+        items: [
+          "Apreciar tu cuerpo por lo que es y por lo que te permite hacer.",
+          "Aceptarlo y respetarlo, aunque haya partes que te gustaría cambiar.",
+          "Entender la belleza de una forma amplia, no con un solo modelo.",
+          "Cuidar tu apariencia sin que defina tu valor.",
+          "Filtrar los mensajes sobre el cuerpo: dejar pasar los que te cuidan y no quedarte con los que te dañan.",
+        ],
+      },
+      {
+        h2: "Qué no es",
+        items: [
+          "No es pensar que tu cuerpo es perfecto ni sentirte bien con él todo el tiempo.",
+          "No es descuidar tu salud ni dejar de cuidarte.",
+          "No es algo fijo: la forma en que te relacionás con tu cuerpo puede cambiar con el tiempo.",
+        ],
+      },
+      {
+        h2: "Prácticas sencillas para empezar",
+        paragraphs: [
+          "No son un tratamiento ni una receta: son ideas generales que algunas personas encuentran útiles. Tomá las que te sirvan.",
+        ],
+        items: [
+          "Notá lo que tu cuerpo hace por vos: caminar, abrazar, descansar, sentir. En un estudio con mujeres que tenían una imagen corporal negativa, escribir sobre lo que su cuerpo les permite hacer mejoró la apreciación de su cuerpo.",
+          "Hablate como le hablarías a alguien que querés. La autocompasión se asocia con una imagen corporal más positiva, y las intervenciones de autocompasión mostraron beneficios en estudios controlados.",
+          "Elegí qué mensajes dejás entrar: revisá qué cuentas o conversaciones te llevan a compararte y cuáles te hacen bien.",
+          "Poné límites a los comentarios sobre tu cuerpo o el de otras personas, y cuidá cómo hablás del cuerpo en tu casa.",
+        ],
+      },
+      {
+        h2: "Cuándo conviene pedir ayuda profesional",
+        paragraphs: ["Esta lista no es un test. Si te reconocés en alguna de estas situaciones, vale la pena conversarlo con una profesional:"],
+        items: [
+          "Vivís comparándote o evitando fotos.",
+          "Tu ánimo depende del número en la balanza o de cómo te queda la ropa.",
+          "Pensar en tu cuerpo te quita tiempo, energía o ganas de compartir con otras personas.",
+          "Además del cuerpo, la comida se volvió una fuente de culpa, reglas o angustia.",
+        ],
+      },
+    ],
+    crisis:
+      "Si tenés síntomas físicos que te asustan, como desmayos o dolor en el pecho, buscá atención médica de inmediato o llamá al 9-1-1. Si estás en una crisis emocional o pensando en hacerte daño, también podés llamar gratis a la línea Aquí Estoy del Colegio de Profesionales en Psicología: 800-2737869 (lunes a viernes de 2 p. m. a 10 p. m., sábados de 9 a. m. a 4 p. m.).",
+    therapy:
+      "En terapia se trabaja con psicoeducación sobre imagen corporal, trabajo con valores para que tu valor no dependa del cuerpo y un lenguaje más respetuoso con el cuerpo propio y el de tu familia, sin cultura de dieta. El taller BIP (Body Image Positive) es un formato breve de 2 a 3 horas para trabajar una relación más amable con el cuerpo.",
+    disclaimer: "Este contenido es informativo y no sustituye una evaluación profesional.",
+    sources: [
+      {
+        label: "Tylka y Wood-Barcalow (2015). Qué es y qué no es la imagen corporal positiva: bases conceptuales y definición. Body Image.",
+        url: "https://doi.org/10.1016/j.bodyim.2015.04.001",
+      },
+      {
+        label: "Alleva y colaboradores (2015). Expand Your Horizon: un programa que mejora la imagen corporal enfocándose en la funcionalidad del cuerpo. Body Image.",
+        url: "https://doi.org/10.1016/j.bodyim.2015.07.001",
+      },
+      {
+        label: "Turk y Waller (2020). Autocompasión en problemas de alimentación e imagen corporal: revisión sistemática y metaanálisis. Clinical Psychology Review.",
+        url: "https://doi.org/10.1016/j.cpr.2020.101856",
+      },
+      {
+        label: "Colegio de Profesionales en Psicología de Costa Rica. Línea Aquí Estoy: 800-2737869.",
+        url: "https://psicologiacr.com/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/",
+      },
+      {
+        label: "Oficina de Bienestar y Salud, Universidad de Costa Rica. Directorio de Salud Mental (actualizado en mayo de 2026).",
+        url: "https://obs.ucr.ac.cr/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf",
+      },
+    ],
+  },
 ];
