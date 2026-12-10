@@ -8,6 +8,7 @@ const FECHA = "2026-12-03";
 // Estado de implementación (Sesión 3). Las tareas sin entrada están pendientes.
 const IMPLEMENTADO = "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)";
 const ESTADO = Object.fromEntries(["IMP-002", "IMP-003", "IMP-004", "IMP-005", "IMP-009", "IMP-011"].map((id) => [id, IMPLEMENTADO]));
+ESTADO["IMP-022"] = "Borrador integrado con noindex, sin publicar (Sesión 5, 2026-12-09). Espera revisión clínica, D-16 y 9 marcadores: `pr/contenido-terapia-en-linea.md`";
 const ESFUERZOS = { S: "S (<1 h)", M: "M (<1 día)", L: "L (>1 día)" };
 const SEVERIDADES = ["P0", "P1", "P2", "P3", "P4"];
 const SERVICIOS_DIST = "dist/terapia-{ansiedad,depresion,trauma}/index.html dist/imagen-corporal-conducta-alimentaria/index.html dist/autocuidado-limites-autoestima/index.html dist/estres-perfeccionismo/index.html";
@@ -399,6 +400,12 @@ const md22 = [
   "## Para empezar",
   "",
   `Cuatro decisiones desbloquean los dos P1 y la medición: **D-13** (bloque de crisis), **D-01** y **D-02** (identificación) y **D-22** (Search Console). Con ellas se pueden hacer los tres primeros quick wins de \`21\`. Los quick wins 4 a 7 no necesitan ninguna decisión.`,
+  "",
+  "## Borradores esperando revisión",
+  "",
+  "Páginas ya integradas en el código con `noindex`. No se publican hasta resolver lo que sigue.",
+  "",
+  "- **IMP-022, /terapia-en-linea** (2026-12-09). Revisión clínica del texto; D-16 (art. 44 y plataforma); D-13 (texto de crisis que usa la página); D-04 y D-06 si se quieren mencionar; 9 marcadores; aprobación de diseño de los tres enlaces nuevos (tarjeta en /servicios, botón en /contacto y botón en las seis áreas). Borrador: `contenido/terapia-en-linea.md`. Pasos para publicar: `pr/contenido-terapia-en-linea.md`.",
   "",
   "## Aprobaciones de diseño",
   "",

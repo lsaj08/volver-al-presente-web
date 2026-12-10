@@ -35,6 +35,12 @@ Orden: primero las que desbloquean las tareas más prioritarias. La prioridad de
 
 Cuatro decisiones desbloquean los dos P1 y la medición: **D-13** (bloque de crisis), **D-01** y **D-02** (identificación) y **D-22** (Search Console). Con ellas se pueden hacer los tres primeros quick wins de `21`. Los quick wins 4 a 7 no necesitan ninguna decisión.
 
+## Borradores esperando revisión
+
+Páginas ya integradas en el código con `noindex`. No se publican hasta resolver lo que sigue.
+
+- **IMP-022, /terapia-en-linea** (2026-12-09). Revisión clínica del texto; D-16 (art. 44 y plataforma); D-13 (texto de crisis que usa la página); D-04 y D-06 si se quieren mencionar; 9 marcadores; aprobación de diseño de los tres enlaces nuevos (tarjeta en /servicios, botón en /contacto y botón en las seis áreas). Borrador: `contenido/terapia-en-linea.md`. Pasos para publicar: `pr/contenido-terapia-en-linea.md`.
+
 ## Aprobaciones de diseño
 
 AGENTS.md pide no cambiar el diseño sin una solicitud explícita. Estas tareas lo cambian y necesitan esa aprobación, además de la de contenido:

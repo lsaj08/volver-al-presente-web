@@ -1,5 +1,16 @@
 # Progreso
 
+## Sesión 5 (contenido: /terapia-en-linea, IMP-022)
+
+Fecha: 2026-12-09. Commit local en `main`, **sin push** (la spec dice «sin push», y un push a `main` publica en producción).
+
+- Borrador para revisión: `contenido/terapia-en-linea.md`. Pasos para publicar: `pr/contenido-terapia-en-linea.md`.
+- La página está integrada con `noindex` y en el sitemap. Tiene `Service`, `WebPage` (autora y fechas) y `BreadcrumbList`, y recibe enlaces desde /servicios, /contacto y las seis áreas.
+- Quedan 9 marcadores (5 de copy, 1 de fuente y 3 de experiencia profesional), además de la revisión clínica, D-16 y D-13.
+- Fuentes nuevas: tres metaanálisis (CMAJ 2024, Telemed J E Health 2022, J Telemed Telecare 2024). La línea Aquí Estoy quedó reverificada en la página del CPPCR, que el 2026-12-03 daba 521.
+- Gates: lint, build con G1, 45/45 en `test:gates` (uno nuevo: página en revisión sin noindex), 7/7 mutaciones y `npm audit` sin vulnerabilidades.
+- Corrección de paso: `npm run lint` fallaba desde bf31a12 por `document` en `smoke-local.mjs`. CI no corre lint.
+
 ## Sesión 4 (quality gates en CI/CD)
 
 Fecha: 2026-12-08. Directo a `main` por decisión del usuario (la spec pedía la rama `seo/quality-gates`). Documentación: `23-quality-gates.md`. Descripción del PR: `pr/quality-gates.md`. Evidencia: `evidence/quality-gates/`.

@@ -67,7 +67,7 @@ Esfuerzo S, riesgo bajo o muy bajo y buen impacto. Ordenados por prioridad.
 | IMP-019 | 4 | Fuentes y reescritura de las afirmaciones clínicas | SEO-S-004, SEO-S-018 | P2 | M | Bajo | D-14, D-21 | Sí | | Pendiente |
 | IMP-020 | 4 | Política de privacidad y aviso legal completos | SEO-S-005 | P2 | M | Bajo en lo técnico | D-17 | Sí | | Pendiente |
 | IMP-021 | 4 | `@graph` ampliado: Person identificable, ProfilePage, ContactPage y WebPage | SEO-S-013, SEO-S-003 | P3 | M | Bajo, con el gate ampliado | IMP-002, IMP-003, IMP-009, IMP-017, D-01, D-02, D-03, D-04, D-11 | No | | Pendiente |
-| IMP-022 | 5 | Crear /terapia-en-linea | SEO-S-006 | P2 | M | Bajo | IMP-009, IMP-016, IMP-018, D-04, D-06, D-16 | Sí | | Pendiente |
+| IMP-022 | 5 | Crear /terapia-en-linea | SEO-S-006 | P2 | M | Bajo | IMP-009, IMP-016, IMP-018, D-04, D-06, D-16 | Sí | | Borrador integrado con noindex, sin publicar (Sesión 5, 2026-12-09). Espera revisión clínica, D-16 y 9 marcadores: `pr/contenido-terapia-en-linea.md` |
 | IMP-023 | 5 | Ampliar los 6 servicios con información para decidir | SEO-S-007, SEO-S-017 | P2 | L | Bajo | IMP-016, IMP-018, IMP-019, IMP-022, D-03, D-05, D-06, D-07, D-14 | Sí | | Pendiente |
 | IMP-024 | 5 | H1, titles y metas propuestos | SEO-S-012, SEO-S-014 | P3 | S | Bajo | D-15 | Sí | | Pendiente |
 | IMP-025 | 5 | /recursos sin «Próximamente» | SEO-S-010 | P3 | S | Muy bajo | D-19 | Sí | | Pendiente |
