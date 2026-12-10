@@ -1,5 +1,17 @@
 # Progreso
 
+## Sesión 5, segunda pieza (contenido: /recursos/limites-sin-culpa, IMP-027)
+
+Fecha: 2026-12-09. Commit local en `main`, sin push.
+
+- Borrador: `contenido/limites-sin-culpa.md`. Pasos para publicar: `pr/contenido-limites-sin-culpa.md`.
+- Es el primer artículo de /recursos. Usa una plantilla guiada por datos (`RecursoArticulo.jsx` + `ARTICLES`): cada artículo tiene su propio `draft` y su `noindex`, así que publicar uno no afecta a los demás.
+- JSON-LD `Article` y `BreadcrumbList`. Está en el sitemap y recibe enlaces desde /recursos (ya no dice «Próximamente»), /autocuidado-limites-autoestima y /talleres.
+- Quedan 5 marcadores: 3 de experiencia profesional y 2 de copy. No hay ningún «requiere fuente».
+- Fuentes: Mayo Clinic sobre asertividad (actualizada el 11-05-2026) y el diccionario de la APA (culpa). Las dos se leyeron con el navegador, porque la descarga automática da 403. Más las líneas de crisis ya verificadas.
+- Gates: lint, build con G1 (19 rutas), 45/45, 7/7 mutaciones y `npm audit` sin vulnerabilidades.
+- Verificado en producción después del push de la primera pieza: el cron sin cambios se salta el build y el deploy (run 48344750754).
+
 ## Sesión 5 (contenido: /terapia-en-linea, IMP-022)
 
 Fecha: 2026-12-09. Commit local en `main`, **sin push** (la spec dice «sin push», y un push a `main` publica en producción).

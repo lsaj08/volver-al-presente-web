@@ -40,6 +40,7 @@ Cuatro decisiones desbloquean los dos P1 y la medición: **D-13** (bloque de cri
 Páginas ya integradas en el código con `noindex`. No se publican hasta resolver lo que sigue.
 
 - **IMP-022, /terapia-en-linea** (2026-12-09). Revisión clínica del texto; D-16 (art. 44 y plataforma); D-13 (texto de crisis que usa la página); D-04 y D-06 si se quieren mencionar; 9 marcadores; aprobación de diseño de los tres enlaces nuevos (tarjeta en /servicios, botón en /contacto y botón en las seis áreas). Borrador: `contenido/terapia-en-linea.md`. Pasos para publicar: `pr/contenido-terapia-en-linea.md`.
+- **IMP-027, /recursos/limites-sin-culpa** (2026-12-09). Revisión clínica del texto; D-13 (texto de crisis, que aquí separa límites de violencia); 5 marcadores; aprobación de diseño de los tres enlaces nuevos (botón «Leer la guía» en /recursos, botón en /autocuidado-limites-autoestima y botón en el Taller de Límites de /talleres). Borrador: `contenido/limites-sin-culpa.md`. Pasos para publicar: `pr/contenido-limites-sin-culpa.md`.
 
 ## Aprobaciones de diseño
 
