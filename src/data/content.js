@@ -802,4 +802,98 @@ export const ARTICLES = [
       },
     ],
   },
+  {
+    slug: "primera-sesion",
+    draft: true, // TODO: quitar al aprobar (y su entrada de noindexFiles en scripts/seo.config.mjs)
+    title: "La primera sesión",
+    // Sin servicio asociado: los botones del cierre salen de `links`.
+    links: [
+      { to: "/terapia-en-linea", label: "Terapia en línea" },
+      { to: "/terminos-y-condiciones", label: "Términos y condiciones" },
+      { to: "/contacto", label: "Contacto" },
+    ],
+    h1: "Cómo es la primera sesión con una psicóloga",
+    seoTitle: "Cómo es la primera sesión con una psicóloga | Marcela Zamora",
+    seoDescription:
+      "Qué pasa en la primera sesión, cuánto dura, cómo se acuerda la frecuencia, qué podés preparar y cómo se agenda y se paga la cita.",
+    // Fechas del borrador: actualizarlas al aprobar y publicar.
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
+    dateLabel: "10 de diciembre de 2026",
+    whatsappText: "Hola, quiero agendar una primera sesión.",
+    intro:
+      "Pedir una primera cita puede traer dudas: qué se habla, cuánto dura o qué hay que llevar. Esta guía cuenta cómo es la primera sesión conmigo, para que llegués sabiendo qué esperar.",
+    sections: [
+      {
+        h2: "Qué pasa en la primera sesión",
+        paragraphs: [
+          "La primera sesión es para conocernos y entender qué te trae. No hace falta llegar con todo ordenado ni saber por dónde empezar: contás lo que querés contar, a tu ritmo.",
+        ],
+        items: [
+          "Un espacio para contar qué te trae aquí y qué te gustaría que cambie.",
+          "Una mirada comprensiva a tus síntomas (lo que sentís) y a tus necesidades (lo que importa).",
+          "Recomendaciones iniciales y un plan de trabajo claro: frecuencia, duración aproximada y próximas acciones.",
+          "Si algo no te funciona, lo hablamos: la terapia es un trabajo en equipo.",
+        ],
+      },
+      {
+        h2: "Cuánto dura y cada cuánto nos vemos",
+        paragraphs: [
+          "Generalmente la sesión dura alrededor de 50 minutos. La frecuencia se acuerda según tus objetivos y tu momento.",
+          "No hay una duración única para todo el proceso: depende de tu motivo de consulta, tus objetivos y tu ritmo. Los avances se revisan periódicamente para que el proceso tenga dirección.",
+        ],
+      },
+      {
+        h2: "En línea o presencial",
+        paragraphs: [
+          "La primera sesión puede ser por videollamada o presencial en Heredia o San José. En el primer contacto vemos qué modalidad se ajusta mejor a tu momento.",
+          "Si es en línea, buscá un espacio privado donde nadie escuche la conversación, con buena conexión y, si podés, con auriculares.",
+        ],
+      },
+      {
+        h2: "Qué podés preparar",
+        paragraphs: ["No es obligatorio preparar nada. Si te ayuda a llegar más tranquila o tranquilo, podés:"],
+        items: [
+          "Anotar en pocas palabras qué te trae y desde cuándo.",
+          "Pensar qué te gustaría que cambie.",
+          "Apuntar las preguntas que tengas sobre la forma de trabajo.",
+        ],
+      },
+      {
+        h2: "Confidencialidad",
+        paragraphs: [
+          "Lo que conversamos está protegido por el secreto profesional (Código de Ética del Colegio de Profesionales en Psicología de Costa Rica, art. 32).",
+        ],
+      },
+      {
+        h2: "Cómo se agenda y se paga",
+        items: [
+          "Podés escribir por WhatsApp o reservar en la agenda en línea. Si no sabés qué servicio elegir, empezá con un mensaje breve y lo vemos.",
+          "Para confirmar tu espacio, el pago se hace el día antes de la sesión, por transferencia bancaria, SINPE Móvil o tarjeta. No se recibe efectivo.",
+          "Una vez confirmada y pagada la cita, no hay devoluciones.",
+          "Si no te presentás ni te comunicás en los primeros 15 minutos, la cita se cancela. Si avisaste que llegarías tarde, la sesión se hace en el tiempo restante.",
+        ],
+        paragraphs: ["Estas son las condiciones principales; el detalle completo está en los términos y condiciones."],
+      },
+    ],
+    crisis:
+      "La primera sesión y el WhatsApp no son canales de emergencia. Si estás en peligro o pensando en hacerte daño, llamá al 9-1-1. También podés llamar gratis a la línea Aquí Estoy del Colegio de Profesionales en Psicología: 800-2737869 (lunes a viernes de 2 p. m. a 10 p. m., sábados de 9 a. m. a 4 p. m.).",
+    therapy:
+      "Si querés empezar, escribime por WhatsApp con un mensaje breve y coordinamos tu primera sesión, en línea o presencial.",
+    disclaimer: "Este contenido es informativo y no sustituye una evaluación profesional.",
+    sources: [
+      {
+        label: "Colegio de Profesionales en Psicología de Costa Rica. Código de Ética y Deontológico.",
+        url: "https://psicologiacr.com/wp-content/uploads/2017/05/RE-F-002_Codigo_de_etica_CPPCR.pdf",
+      },
+      {
+        label: "Colegio de Profesionales en Psicología de Costa Rica. Línea Aquí Estoy: 800-2737869.",
+        url: "https://psicologiacr.com/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/",
+      },
+      {
+        label: "Oficina de Bienestar y Salud, Universidad de Costa Rica. Directorio de Salud Mental (actualizado en mayo de 2026).",
+        url: "https://obs.ucr.ac.cr/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf",
+      },
+    ],
+  },
 ];

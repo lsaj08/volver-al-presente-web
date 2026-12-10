@@ -210,6 +210,7 @@ export default function Home() {
                 <li key={item}>{item}</li>
               ))}
             </ul>
+            <p><Link to="/recursos/primera-sesion">Cómo es la primera sesión</Link></p>
           </div>
         </div>
       </section>

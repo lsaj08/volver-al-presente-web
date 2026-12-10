@@ -1,4 +1,5 @@
 import React, { useMemo } from "react";
+import { Link } from "react-router-dom";
 import usePageMeta from "../hooks/usePageMeta.js";
 import { breadcrumbSchema } from "../data/seo.js";
 import marcelaPhoto from "../assets/marcela-retrato.jpg";
@@ -95,6 +96,7 @@ export default function SobreMi() {
                 <li key={item}>{item}</li>
               ))}
             </ul>
+            <p><Link to="/recursos/primera-sesion">Guía: cómo es la primera sesión</Link></p>
           </article>
         </div>
       </section>

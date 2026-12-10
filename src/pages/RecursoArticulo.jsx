@@ -63,7 +63,8 @@ export default function RecursoArticulo({ slug }) {
             <h2>Si querés trabajarlo con acompañamiento</h2>
             <p>{article.therapy}</p>
             <div className="innerHero__cta">
-              <Link className="btn btn-secondary" to={`/${service.slug}`}>{service.shortTitle}</Link>
+              {service && <Link className="btn btn-secondary" to={`/${service.slug}`}>{service.shortTitle}</Link>}
+              {article.links?.map(({ to, label }) => <Link className="btn btn-secondary" to={to} key={to}>{label}</Link>)}
               {article.workshop && <Link className="btn btn-secondary" to="/talleres">{article.workshop}</Link>}
               <a className="btn btn-primary" href={waLink} target="_blank" rel="noopener noreferrer">
                 Escribir por WhatsApp
