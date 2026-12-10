@@ -1,4 +1,5 @@
 // G3: smoke test de dist/ servido como Azure SWA (scripts/serve-dist.mjs) con un navegador real.
+/* global document -- las funciones de page.evaluate/waitForFunction corren en el navegador */
 import { resolve } from "node:path";
 import { chromium } from "playwright-core";
 import config from "./seo.config.mjs";
