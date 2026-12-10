@@ -987,4 +987,97 @@ export const ARTICLES = [
       },
     ],
   },
+  {
+    slug: "ansiedad-cuando-pedir-ayuda",
+    draft: true, // TODO: quitar al aprobar (y su entrada de noindexFiles en scripts/seo.config.mjs)
+    title: "Ansiedad: cuándo pedir ayuda",
+    resourceTitle: "Guía: ansiedad, cuándo pedir ayuda",
+    serviceSlug: "terapia-ansiedad",
+    h1: "Ansiedad: cuándo pedir ayuda profesional",
+    seoTitle: "Ansiedad: cuándo pedir ayuda profesional | Marcela Zamora",
+    seoDescription:
+      "Cuándo la ansiedad deja de ser útil, señales para consultar sin tests, una respiración lenta para empezar y qué se trabaja en terapia.",
+    // Fechas del borrador: actualizarlas al aprobar y publicar.
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
+    dateLabel: "10 de diciembre de 2026",
+    whatsappText: "Hola, quiero información sobre terapia para la ansiedad.",
+    intro:
+      "Todas las personas sentimos ansiedad en algún momento: es una alarma que nos prepara ante lo que puede salir mal. El problema aparece cuando la alarma no se apaga. Esta guía explica cuándo conviene consultar, propone una respiración sencilla para los momentos difíciles y cuenta qué se trabaja en terapia.",
+    sections: [
+      {
+        h2: "Cuándo la ansiedad deja de ser útil",
+        paragraphs: [
+          "Sentir ansiedad antes de una entrevista, un examen o una conversación difícil es esperable. Deja de ser útil cuando el miedo o la preocupación son intensos y excesivos para la situación, cuesta controlarlos, duran mucho tiempo y empiezan a dificultar tu día a día: el trabajo, el estudio, la familia o la vida social.",
+          "Los trastornos de ansiedad son los problemas de salud mental más comunes en el mundo, y existen tratamientos eficaces. Pedir ayuda no es exagerar.",
+        ],
+      },
+      {
+        h2: "Señales para consultar",
+        paragraphs: ["Esta lista no es un test ni sirve para diagnosticar. Si te reconocés en varias de estas situaciones y se mantienen en el tiempo, vale la pena conversarlo con una profesional:"],
+        items: [
+          "Te preocupás por muchas cosas y te cuesta apagar la mente.",
+          "Evitás lugares, personas o situaciones por miedo a lo que pueda pasar.",
+          "Te cuesta concentrarte, tomar decisiones o dormir.",
+          "Te sentís con tensión, inquietud o irritabilidad casi todo el tiempo.",
+          "Tenés molestias físicas como palpitaciones, malestar en el estómago, sudoración o temblores.",
+          "Hay momentos de pánico o una sensación de que algo malo va a pasar.",
+          "La ansiedad te está quitando tiempo, energía o cosas que antes disfrutabas.",
+        ],
+      },
+      {
+        h2: "Una respiración lenta para empezar",
+        paragraphs: [
+          "Las técnicas de relajación, como la respiración lenta, pueden ayudar a manejar los síntomas. No reemplazan un tratamiento, pero son una herramienta que podés usar en cualquier lugar:",
+        ],
+        ordered: true,
+        items: [
+          "Ponete en una posición cómoda: de pie, sentada o sentado con la espalda apoyada, o acostada o acostado.",
+          "Dejá que el aire baje hasta el abdomen, sin forzarlo.",
+          "Inhalá por la nariz de forma suave y pareja. Si te ayuda, contá despacio del 1 al 5.",
+          "Exhalá por la boca, también suave, contando otra vez del 1 al 5.",
+          "Repetilo durante al menos 5 minutos. Funciona mejor si lo practicás todos los días, no solo en los momentos difíciles.",
+        ],
+      },
+      {
+        h2: "Otros cuidados que ayudan",
+        items: [
+          "Evitar o reducir el alcohol y no consumir drogas, porque pueden empeorar la ansiedad.",
+          "Moverte con frecuencia, aunque sea salir a caminar.",
+          "Mantener, en lo posible, horarios regulares para comer y dormir.",
+          "Practicar unos minutos de atención plena (mindfulness) al día.",
+        ],
+      },
+      {
+        h2: "Qué se trabaja en terapia",
+        paragraphs: [
+          "La terapia psicológica es una parte esencial del tratamiento de la ansiedad. Ayuda a aprender otras formas de pensar, de afrontar la ansiedad y de relacionarte con ella, para volver poco a poco a las situaciones que hoy evitás. Las intervenciones con más respaldo científico se basan en la terapia cognitivo-conductual, que incluye la exposición gradual a lo que da miedo.",
+          "Puede hacerse de forma presencial o en línea. Si en algún momento hace falta medicación, la valora y la indica un médico.",
+        ],
+      },
+    ],
+    crisis:
+      "Si tenés dolor en el pecho, falta de aire o no sabés si lo que sentís es una crisis de ansiedad u otra cosa, buscá atención médica de inmediato o llamá al 9-1-1. Si estás en una crisis de ansiedad o pensando en hacerte daño, podés llamar gratis a la línea Aquí Estoy del Colegio de Profesionales en Psicología: 800-2737869 (lunes a viernes de 2 p. m. a 10 p. m., sábados de 9 a. m. a 4 p. m.).",
+    therapy:
+      "En terapia trabajamos herramientas para calmar cuerpo y mente, pasos concretos para retomar actividades y vínculos, y prácticas simples entre sesiones que se adaptan a tu semana. Si te da miedo exponerte, lo hacemos de a poco, con contención y dirección.",
+    disclaimer: "Este contenido es informativo y no sustituye una evaluación profesional.",
+    sources: [
+      {
+        label: "Organización Mundial de la Salud. Trastornos de ansiedad, nota descriptiva (15 de septiembre de 2026).",
+        url: "https://www.who.int/es/news-room/fact-sheets/detail/anxiety-disorders",
+      },
+      {
+        label: "NHS (Reino Unido). Breathing exercises for stress (revisada el 12 de junio de 2026).",
+        url: "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/",
+      },
+      {
+        label: "Colegio de Profesionales en Psicología de Costa Rica. Línea Aquí Estoy: 800-2737869.",
+        url: "https://psicologiacr.com/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/",
+      },
+      {
+        label: "Oficina de Bienestar y Salud, Universidad de Costa Rica. Directorio de Salud Mental (actualizado en mayo de 2026).",
+        url: "https://obs.ucr.ac.cr/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf",
+      },
+    ],
+  },
 ];
