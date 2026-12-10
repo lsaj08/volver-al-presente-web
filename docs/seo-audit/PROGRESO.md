@@ -1,5 +1,15 @@
 # Progreso
 
+## Sesión 5, sexta pieza (contenido: /recursos/ansiedad-cuando-pedir-ayuda, IMP-027)
+
+Fecha: 2026-12-10. La quinta pieza ya está en producción con noindex (deploy 48621803814 en verde). **Con esta pieza se completan las 6 páginas del 05**, todas en borrador con noindex hasta la revisión clínica.
+
+- Borrador: `contenido/ansiedad-cuando-pedir-ayuda.md`. Pasos para publicar: `pr/contenido-ansiedad-cuando-pedir-ayuda.md`.
+- Recibe un enlace desde /terapia-ansiedad. La tarjeta de respiración de /recursos no se conectó: promete 2 minutos y la fuente (NHS) dice al menos 5.
+- Fuentes: la nota de la OMS sobre trastornos de ansiedad (15-09-2026) y la guía de respiración del NHS (12-06-2026), leídas completas, más las líneas de crisis.
+- Quedan 4 marcadores: 2 de experiencia profesional, 1 de copy y 1 de fuente.
+- Gates: lint, build con G1 (23 rutas), 45/45, 7/7 mutaciones y `npm audit` sin vulnerabilidades.
+
 ## Sesión 5, quinta pieza (contenido: /recursos/imagen-corporal-positiva, IMP-027)
 
 Fecha: 2026-12-10. La cuarta pieza ya está en producción con noindex (deploy 48617912615 en verde).
