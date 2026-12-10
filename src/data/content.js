@@ -719,4 +719,87 @@ export const ARTICLES = [
       },
     ],
   },
+  {
+    slug: "relacion-con-la-comida",
+    draft: true, // TODO: quitar al aprobar (y su entrada de noindexFiles en scripts/seo.config.mjs)
+    title: "Relación con la comida",
+    resourceTitle: "Guía: relación con la comida",
+    serviceSlug: "imagen-corporal-conducta-alimentaria",
+    workshop: "Taller BIP",
+    h1: "Cómo mejorar tu relación con la comida",
+    seoTitle: "Cómo mejorar la relación con la comida | Marcela Zamora",
+    seoDescription:
+      "Culpa al comer, reglas rígidas y señales para consultar, sin dietas ni tests. Cuándo hace falta un equipo y cómo se acompaña en terapia.",
+    // Fechas del borrador: actualizarlas al aprobar y publicar.
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    dateLabel: "9 de diciembre de 2026",
+    whatsappText: "Hola, quiero información sobre el acompañamiento en imagen corporal y relación con la comida.",
+    intro:
+      "Comer no es solo nutrirse: también es compartir, celebrar, descansar y, a veces, calmar lo que sentimos. Cuando la comida se llena de reglas, culpa o miedo, ocupa cada vez más espacio en el día. Esta guía no trae dietas ni tests: explica qué se entiende por relación con la comida, qué señales vale la pena conversar con una profesional y cómo se acompaña en terapia.",
+    sections: [
+      {
+        h2: "Qué se entiende por relación con la comida",
+        paragraphs: [
+          "Hablamos de relación con la comida para referirnos a cómo vivís el comer: qué pensás y sentís antes, durante y después, y cuánto espacio ocupan la comida y el cuerpo en tu cabeza. No se trata de comer «perfecto», sino de cómo te trata la forma en que comés.",
+        ],
+      },
+      {
+        h2: "La culpa y las reglas rígidas",
+        paragraphs: [
+          "Quizás te pasa que hay comidas «prohibidas», que contás o compensás lo que comés, o que después de comer aparece la culpa y te prometés empezar de nuevo el lunes. La culpa es una emoción que aparece cuando sentimos que hicimos algo mal; pero comer no es una falta moral.",
+          "Sentir angustia, vergüenza o culpa por comer, y hacer dietas una y otra vez, están entre las señales que conviene mirar con atención. Y algo importante: las personas con un trastorno de la alimentación no eligieron tenerlo.",
+        ],
+      },
+      {
+        h2: "Señales para consultar",
+        paragraphs: [
+          "Esta lista no es un test ni sirve para diagnosticar. Si te reconocés en alguna de estas situaciones, vale la pena conversarlo con una profesional:",
+        ],
+        items: [
+          "La comida, el peso o la forma de tu cuerpo ocupan gran parte de tus pensamientos.",
+          "Hacés dietas una y otra vez, o seguís reglas muy rígidas sobre qué y cuánto comer.",
+          "Sentís culpa, angustia o vergüenza después de comer.",
+          "Comés a escondidas o evitás comer con otras personas.",
+          "A veces sentís que perdés el control con la comida.",
+          "Intentás compensar lo que comiste, por ejemplo con ayunos o ejercicio en exceso.",
+          "Tu ánimo depende del número en la balanza o de cómo te queda la ropa.",
+        ],
+      },
+      {
+        h2: "Por qué a veces hace falta un equipo",
+        paragraphs: [
+          "Los trastornos de la alimentación pueden afectar la salud física y mental, y pueden presentarse con cualquier peso: no se reconocen con solo mirar a alguien. Por eso su tratamiento suele combinar psicoterapia, seguimiento médico de la salud física y acompañamiento nutricional, y en algunos casos medicación o atención hospitalaria.",
+          "En el acompañamiento psicológico no se indican dietas ni medicamentos: cuando hace falta, se coordina con medicina, nutrición o psiquiatría. La familia también puede ayudar a buscar ayuda y a sostener el tratamiento.",
+        ],
+      },
+    ],
+    crisis:
+      "Si tenés síntomas físicos que te asustan, como desmayos o dolor en el pecho, buscá atención médica de inmediato o llamá al 9-1-1. Si estás en una crisis emocional o pensando en hacerte daño, también podés llamar gratis a la línea Aquí Estoy del Colegio de Profesionales en Psicología: 800-2737869 (lunes a viernes de 2 p. m. a 10 p. m., sábados de 9 a. m. a 4 p. m.).",
+    therapy:
+      "En terapia se trabaja sin cultura de dieta: psicoeducación sobre imagen corporal y nutrición sin dietas punitivas, trabajo con valores para que tu valor no dependa del cuerpo y un lenguaje más respetuoso con el cuerpo propio y el de tu familia. También hay sesiones de apoyo para el entorno, y el taller BIP (Body Image Positive), un formato breve de 2 a 3 horas.",
+    disclaimer: "Este contenido es informativo y no sustituye una evaluación profesional.",
+    sources: [
+      {
+        label: "National Institute of Mental Health (NIMH). Trastornos de la alimentación: lo que debe saber.",
+        url: "https://www.nimh.nih.gov/health/publications/espanol/los-trastornos-de-la-alimentacion",
+      },
+      {
+        label: "NICE. Eating disorders: recognition and treatment (NG69).",
+        url: "https://www.nice.org.uk/guidance/ng69",
+      },
+      {
+        label: "American Psychological Association. APA Dictionary of Psychology: guilt (culpa).",
+        url: "https://dictionary.apa.org/guilt",
+      },
+      {
+        label: "Colegio de Profesionales en Psicología de Costa Rica. Línea Aquí Estoy: 800-2737869.",
+        url: "https://psicologiacr.com/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/",
+      },
+      {
+        label: "Oficina de Bienestar y Salud, Universidad de Costa Rica. Directorio de Salud Mental (actualizado en mayo de 2026).",
+        url: "https://obs.ucr.ac.cr/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf",
+      },
+    ],
+  },
 ];
