@@ -5,7 +5,7 @@ export default {
   siteUrl: "https://psicomarcelazamora.com",
   lang: "es-CR",
   // HTML que existe pero no se indexa: lleva noindex y no va en el sitemap.
-  noindexFiles: ["404.html"],
+  noindexFiles: ["404.html", "terapia-en-linea/index.html"], // TODO: quitar terapia-en-linea al aprobar (IMP-022)
   // HTML fuera de SITE_PATHS que se permite publicar (p. ej. verificación de Search Console).
   extraHtml: [],
   // Rutas cuyo canonical apunta a otra URL a propósito: { "/ruta": "https://…/destino" }.

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import FAQ from "../components/FAQ.jsx";
 import usePageMeta from "../hooks/usePageMeta.js";
 import { breadcrumbSchema } from "../data/seo.js";
+import { Link } from "react-router-dom";
 import { LOCATIONS, WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
 import { buildWhatsAppLink, EXTERNAL_LINKS } from "../data/externalLinks.js";
 import "../styles/contacto.css";
@@ -159,6 +160,9 @@ export default function Contacto() {
                   >
                     <CalendarIcon /> Agendar
                   </button>
+                  <Link className="btn btn-secondary small" to="/terapia-en-linea">
+                    Cómo funciona
+                  </Link>
                 </div>
               </div>
             </div>

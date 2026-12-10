@@ -2,7 +2,7 @@ import React, { useMemo } from "react";
 import { Link } from "react-router-dom";
 import usePageMeta from "../hooks/usePageMeta.js";
 import { breadcrumbSchema } from "../data/seo.js";
-import { SERVICE_AREAS, WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
+import { ONLINE_THERAPY, SERVICE_AREAS, WHATSAPP_DEFAULT_TEXT } from "../data/content.js";
 import { buildWhatsAppLink } from "../data/externalLinks.js";
 import "../styles/internal.css";
 
@@ -45,6 +45,14 @@ export default function Servicios() {
               </Link>
             </article>
           ))}
+          {/* Modalidad en línea: misma tarjeta, distinta fuente de datos. */}
+          <article className="card serviceCard">
+            <h2>{ONLINE_THERAPY.title}</h2>
+            <p>{ONLINE_THERAPY.subtitle}</p>
+            <Link className="btn btn-secondary" to={`/${ONLINE_THERAPY.slug}`}>
+              Ver modalidad
+            </Link>
+          </article>
         </div>
       </section>
 

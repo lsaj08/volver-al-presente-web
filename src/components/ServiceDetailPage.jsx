@@ -157,6 +157,9 @@ export default function ServiceDetailPage({ slug }) {
                   {item.shortTitle}
                 </Link>
               ))}
+              <Link className="btn btn-ghost small" to="/terapia-en-linea">
+                Terapia en línea
+              </Link>
               <Link className="btn btn-ghost small" to="/servicios">
                 Ver todos los servicios
               </Link>

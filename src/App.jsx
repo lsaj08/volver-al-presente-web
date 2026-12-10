@@ -16,6 +16,7 @@ import TerapiaTrauma from "./pages/TerapiaTrauma.jsx";
 import AutocuidadoLimitesAutoestima from "./pages/AutocuidadoLimitesAutoestima.jsx";
 import EstresPerfeccionismo from "./pages/EstresPerfeccionismo.jsx";
 import TerapiaDepresion from "./pages/TerapiaDepresion.jsx";
+import TerapiaEnLinea from "./pages/TerapiaEnLinea.jsx";
 import LegalPrivacidad from "./pages/LegalPrivacidad.jsx";
 import AvisoLegal from "./pages/AvisoLegal.jsx";
 import TerminosCondiciones from "./pages/TerminosCondiciones.jsx";
@@ -51,6 +52,7 @@ export function AppContent() {
         />
         <Route path="/estres-perfeccionismo" element={<EstresPerfeccionismo />} />
         <Route path="/terapia-depresion" element={<TerapiaDepresion />} />
+        <Route path="/terapia-en-linea" element={<TerapiaEnLinea />} />
 
         <Route path="/politica-de-privacidad" element={<LegalPrivacidad />} />
         <Route path="/aviso-legal" element={<AvisoLegal />} />

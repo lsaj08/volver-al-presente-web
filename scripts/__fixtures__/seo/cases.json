@@ -9,6 +9,7 @@
   { "gate": "G1", "name": "canonical hacia otra ruta", "fixture": "canonical-ajeno.html", "target": "servicios/index.html", "expect": ["no coincide con https://psicomarcelazamora.com/servicios"] },
   { "gate": "G1", "name": "canonical duplicado", "fixture": "canonical-doble.html", "target": "servicios/index.html", "expect": ["exactamente un canonical (hay 2)"] },
   { "gate": "G1", "name": "noindex en página indexable", "fixture": "noindex.html", "target": "servicios/index.html", "expect": ["noindex en una página indexable"] },
+  { "gate": "G1", "name": "página en revisión publicada sin noindex", "target": "terapia-en-linea/index.html", "replace": ["noindex, follow", "index, follow"], "expect": ["falta noindex en una página no indexable"] },
   { "gate": "G1", "name": "404 sin noindex", "fixture": "404-sin-noindex.html", "target": "404.html", "expect": ["falta noindex en una página no indexable"] },
   { "gate": "G1", "name": "sin H1", "fixture": "sin-h1.html", "target": "servicios/index.html", "expect": ["exactamente un H1 (hay 0)"] },
   { "gate": "G1", "name": "dos H1", "fixture": "dos-h1.html", "target": "servicios/index.html", "expect": ["exactamente un H1 (hay 2)"] },

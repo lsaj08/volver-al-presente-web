@@ -45,7 +45,7 @@ if (catalog) check(catalog.images?.length > 0, "psiCositas.generated.json", "el 
 const SERVICE_SLUGS = SERVICE_AREAS.map(({ slug }) => slug);
 // Tipos de schema.org que publica el sitio; uno nuevo se añade aquí tras validarlo.
 const KNOWN_TYPES = new Set(["Organization", "Country", "MedicalBusiness", "PostalAddress", "GeoCoordinates",
-  "AdministrativeArea", "Person", "CollegeOrUniversity", "WebSite", "BreadcrumbList", "ListItem", "Service", "ServiceChannel"]);
+  "AdministrativeArea", "Person", "CollegeOrUniversity", "WebSite", "BreadcrumbList", "ListItem", "Service", "ServiceChannel", "WebPage"]);
 // Páginas sin migas de pan: la portada, la 404 y las legales.
 const NO_BREADCRUMB = new Set(["/", "/404.html", "/politica-de-privacidad", "/aviso-legal", "/terminos-y-condiciones", "/terminos-y-condiciones-eap"]);
 // Imagen LCP por ruta, medida con Lighthouse en la auditoría (SEO-T-005).
@@ -61,7 +61,7 @@ const typesOf = (node, out = []) => {
 
 // Qué ruta corresponde a cada HTML; los que no están en SITE_PATHS ni en las excepciones son un error.
 const routeByFile = new Map(SITE_PATHS.map((path) => [fileOf(path), path]));
-for (const file of config.noindexFiles) routeByFile.set(file, `/${file}`);
+for (const file of config.noindexFiles) if (!routeByFile.has(file)) routeByFile.set(file, `/${file}`);
 for (const path of SITE_PATHS) check(files.includes(fileOf(path)), fileOf(path), `falta el HTML de la ruta indexable ${path}`);
 for (const file of files.filter((name) => name.endsWith(".html"))) {
   check(routeByFile.has(file) || config.extraHtml.includes(file), file, "HTML publicado fuera de SITE_PATHS (decláralo en seo.config.mjs)");

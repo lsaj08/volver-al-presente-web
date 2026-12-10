@@ -531,3 +531,91 @@ export const SERVICE_AREAS = [
     relatedSlugs: ["terapia-ansiedad", "terapia-trauma"],
   },
 ];
+
+// Terapia en línea (IMP-022). Borrador pendiente de revisión clínica y ética:
+// docs/seo-audit/contenido/terapia-en-linea.md lista los marcadores y las fuentes.
+// Solo resume lo ya publicado (FAQ, Contacto, Términos); lo no confirmado queda fuera.
+export const ONLINE_THERAPY = {
+  slug: "terapia-en-linea",
+  title: "Terapia en línea",
+  h1: "Terapia psicológica en línea",
+  seoTitle: "Terapia psicológica en línea en Costa Rica | Marcela Zamora",
+  seoDescription:
+    "Sesiones de terapia por videollamada con Marcela Zamora, psicóloga en Costa Rica. Cómo funcionan, qué necesitás y cómo agendar.",
+  primaryKeyword: "terapia psicológica en línea",
+  // Fechas del borrador: actualizarlas al aprobar y publicar.
+  datePublished: "2026-12-09",
+  dateModified: "2026-12-09",
+  dateLabel: "9 de diciembre de 2026",
+  whatsappText: "Hola, quiero información sobre terapia en línea.",
+  subtitle:
+    "Sesiones por videollamada con Marcela Zamora, psicóloga en Costa Rica, para llevar tu proceso desde un espacio privado donde te sintás cómoda.",
+  howItWorks: [
+    "La sesión es una conversación en tiempo real por videollamada, con el mismo encuadre de una sesión presencial.",
+    "Generalmente dura alrededor de 50 minutos. La frecuencia se acuerda según tus objetivos y tu momento.",
+    "Los detalles de conexión se coordinan al agendar.",
+    "Si no te presentás ni te comunicás en los primeros 15 minutos, la cita se cancela. Si avisaste que llegarías tarde, la sesión se realiza en el tiempo restante.",
+  ],
+  evidence:
+    "Las revisiones de estudios que comparan ambas modalidades encuentran que, para varios motivos de consulta como la ansiedad o la depresión, la terapia guiada por una profesional a distancia tiene resultados parecidos a los de la terapia presencial, y que el vínculo terapéutico se valora de forma similar. Eso no quiere decir que sea la mejor opción para todas las personas: lo conversamos en el primer contacto.",
+  isForYou: [
+    "Vivís lejos de Heredia o San José, o te cuesta desplazarte.",
+    "Tu horario hace difícil llegar a un consultorio.",
+    "Te sentís más cómoda hablando desde tu propio espacio.",
+  ],
+  inPerson:
+    "Si en tu casa no hay un lugar para hablar con privacidad, si la conexión falla seguido o si preferís el encuentro cara a cara, también podés atenderte en Heredia o San José. En el primer contacto vemos juntas qué modalidad se ajusta mejor.",
+  needs: [
+    "Un espacio privado y tranquilo, donde nadie escuche la conversación.",
+    "Conexión a internet estable.",
+    "Un dispositivo con cámara y micrófono: computadora, tableta o celular.",
+    "Auriculares, para cuidar tu privacidad.",
+  ],
+  privacy:
+    "Lo que conversamos está protegido por el secreto profesional, igual que en una sesión presencial (Código de Ética del Colegio de Profesionales en Psicología de Costa Rica, art. 32). Para cuidar esa confidencialidad, conectate desde una red de confianza y no desde una red wifi pública.",
+  payments:
+    "Para confirmar tu espacio, el pago se hace el día antes de la sesión por transferencia bancaria, SINPE Móvil o tarjeta. Una vez confirmada y pagada la cita no hay devoluciones, y si no te presentás se cobra un recargo para reagendar.",
+  faq: [
+    {
+      q: "¿La terapia en línea es tan seria como la presencial?",
+      a: "Es el mismo proceso terapéutico, con el mismo encuadre, la misma confidencialidad y la misma responsabilidad profesional. Lo que cambia es el medio.",
+    },
+    {
+      q: "¿Puedo cambiar de modalidad más adelante?",
+      a: "Ambas modalidades están disponibles. Si en algún momento preferís cambiar, lo conversamos.",
+    },
+    {
+      q: "¿Puedo contar mi situación por WhatsApp?",
+      a: "Por WhatsApp coordinamos la cita y resolvemos dudas sobre el servicio. Lo que querés trabajar lo conversamos en sesión, donde se puede abordar con el cuidado que merece.",
+    },
+  ],
+  crisis:
+    "La terapia en línea y el WhatsApp no son canales de emergencia. Si estás en peligro o pensando en hacerte daño, llamá al 9-1-1. También podés llamar gratis a la línea Aquí Estoy del Colegio de Profesionales en Psicología: 800-2737869 (lunes a viernes de 2 p. m. a 10 p. m., sábados de 9 a. m. a 4 p. m.).",
+  disclaimer: "Este contenido es informativo y no sustituye una evaluación profesional.",
+  sources: [
+    {
+      label: "Zandieh y colaboradores (2024). Terapia cognitivo-conductual a distancia guiada por terapeuta frente a presencial: revisión sistemática y metaanálisis. CMAJ.",
+      url: "https://doi.org/10.1503/cmaj.230274",
+    },
+    {
+      label: "Giovanetti y colaboradores (2022). Teleterapia frente a psicoterapia presencial para la depresión: metaanálisis. Telemedicine and e-Health.",
+      url: "https://pubmed.ncbi.nlm.nih.gov/35007437/",
+    },
+    {
+      label: "Seuling y colaboradores (2024). Alianza terapéutica en psicoterapia por videollamada frente a presencial: revisión sistemática y metaanálisis. Journal of Telemedicine and Telecare.",
+      url: "https://pubmed.ncbi.nlm.nih.gov/36974478/",
+    },
+    {
+      label: "Colegio de Profesionales en Psicología de Costa Rica. Código de Ética y Deontológico.",
+      url: "https://psicologiacr.com/wp-content/uploads/2017/05/RE-F-002_Codigo_de_etica_CPPCR.pdf",
+    },
+    {
+      label: "Colegio de Profesionales en Psicología de Costa Rica. Línea Aquí Estoy: 800-2737869.",
+      url: "https://psicologiacr.com/actualiza-tu-agenda-aqui-estoy-ahora-es-800-aqestoy-800-273-7869/",
+    },
+    {
+      label: "Oficina de Bienestar y Salud, Universidad de Costa Rica. Directorio de Salud Mental (actualizado en mayo de 2026).",
+      url: "https://obs.ucr.ac.cr/wp-content/uploads/2026/08/Directorio-agosto-2026.pdf",
+    },
+  ],
+};

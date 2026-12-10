@@ -1,6 +1,7 @@
 import {
   CONTACT,
   LOCATIONS,
+  ONLINE_THERAPY,
   SERVICE_AREAS,
   SITE_URL,
   SOCIAL_PROFILES,
@@ -12,6 +13,7 @@ import logoMark from "../assets/logo-mark.png";
 export const SITE_PATHS = [
   "/", "/servicios", "/sobre-mi", "/recursos", "/psi-cositas", "/talleres", "/contacto",
   ...SERVICE_AREAS.map(({ slug }) => `/${slug}`),
+  `/${ONLINE_THERAPY.slug}`,
   "/politica-de-privacidad", "/aviso-legal", "/terminos-y-condiciones", "/terminos-y-condiciones-eap",
 ];
 
@@ -126,5 +128,23 @@ export function serviceSchema(service) {
         serviceLocation: { "@id": `${SITE_URL}/#sede-${location.id}` },
       })),
     ],
+  };
+}
+
+// Página de contenido con autoría y fechas visibles (la firma de la página debe decir lo mismo).
+export function webPageSchema(page) {
+  const url = canonicalUrl(`/${page.slug}`);
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${url}#pagina`,
+    url,
+    name: page.h1,
+    inLanguage: "es-CR",
+    isPartOf: { "@id": `${SITE_URL}/#sitio` },
+    about: { "@id": `${url}#servicio` },
+    author: { "@id": PERSON_ID },
+    datePublished: page.datePublished,
+    dateModified: page.dateModified,
   };
 }
