@@ -22,7 +22,7 @@
   { "gate": "G1", "name": "ruta indexable sin HTML", "remove": "talleres/index.html", "expect": ["falta el HTML de la ruta indexable /talleres"] },
   { "gate": "G1", "name": "HTML fuera de SITE_PATHS", "fixture": "duplicado.html", "target": "pagina-huerfana/index.html", "expect": ["HTML publicado fuera de SITE_PATHS"] },
   { "gate": "G1", "name": "sitemap XML inválido", "fixture": "sitemap-invalido.xml", "target": "sitemap.xml", "expect": ["no es un urlset XML válido"] },
-  { "gate": "G1", "name": "sitemap con URL ajena y faltantes", "fixture": "sitemap-url-ajena.xml", "target": "sitemap.xml", "expect": ["URL no canónica o sin HTML: https://psicomarcelazamora.com/pagina-borrada", "falta la URL indexable"] },
+  { "gate": "G1", "name": "sitemap con URL ajena y faltantes", "fixture": "sitemap-url-ajena.xml", "target": "sitemap.xml", "expect": ["URL no canónica, sin HTML o con noindex: https://psicomarcelazamora.com/pagina-borrada", "falta la URL indexable"] },
   { "gate": "G1", "name": "sin robots.txt", "remove": "robots.txt", "expect": ["robots.txt: no existe"] },
   { "gate": "G1", "name": "robots.txt bloquea /", "fixture": "robots-bloquea.txt", "target": "robots.txt", "expect": ["bloquea / (Disallow: /)"] },
   { "gate": "G1", "name": "robots.txt sin sitemap", "fixture": "robots-sin-sitemap.txt", "target": "robots.txt", "expect": ["no referencia https://psicomarcelazamora.com/sitemap.xml"] },

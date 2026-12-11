@@ -212,8 +212,9 @@ check(sitemap, "sitemap.xml", "no existe");
 check(!sitemap || SITEMAP.test(sitemap), "sitemap.xml", "no es un urlset XML válido (o tiene etiquetas no previstas, como lastmod)");
 check(!sitemap.includes("<lastmod>"), "sitemap.xml", "lastmod solo con fechas reales por ruta (SEO-T-003)");
 const locs = [...sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((match) => match[1].replace(/&amp;/g, "&"));
-const canonicals = new Map(SITE_PATHS.map((path) => [config.canonicalExceptions[path] ?? canonicalOf(path), path]));
-for (const loc of locs) check(canonicals.has(loc), "sitemap.xml", `URL no canónica o sin HTML: ${loc}`);
+const indexablePaths = SITE_PATHS.filter((path) => !config.noindexFiles.includes(fileOf(path)));
+const canonicals = new Map(indexablePaths.map((path) => [config.canonicalExceptions[path] ?? canonicalOf(path), path]));
+for (const loc of locs) check(canonicals.has(loc), "sitemap.xml", `URL no canónica, sin HTML o con noindex: ${loc}`);
 check(new Set(locs).size === locs.length, "sitemap.xml", "URLs repetidas");
 for (const [canonical] of canonicals) check(locs.includes(canonical), "sitemap.xml", `falta la URL indexable ${canonical}`);
 

@@ -47,6 +47,9 @@ for (const path of [...SITE_PATHS, "/404.html"]) {
 }
 
 // Sin `lastmod`: la fecha del build no es la del contenido y Google ignora un lastmod poco fiable.
-const urls = SITE_PATHS.map((path) => `<url><loc>${escape(render(path).meta.canonical)}</loc></url>`);
+// Los borradores con noindex no van al sitemap: entran solos cuando se publican.
+const urls = SITE_PATHS.map((path) => render(path).meta)
+  .filter((meta) => !/noindex/i.test(meta.robots))
+  .map((meta) => `<url><loc>${escape(meta.canonical)}</loc></url>`);
 await writeFile(new URL("sitemap.xml", output), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`);
 process.stdout.write(`HTML generado: ${SITE_PATHS.length} páginas + 404 y sitemap en ${fileURLToPath(output)}\n`);
