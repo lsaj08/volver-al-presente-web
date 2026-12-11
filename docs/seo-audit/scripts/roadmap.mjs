@@ -8,8 +8,8 @@ const FECHA = "2026-12-03";
 // Estado de implementación (Sesión 3). Las tareas sin entrada están pendientes.
 const IMPLEMENTADO = "Implementado y desplegado en producción (120e09c, verificado el 2026-12-08)";
 const ESTADO = Object.fromEntries(["IMP-002", "IMP-003", "IMP-004", "IMP-005", "IMP-009", "IMP-011"].map((id) => [id, IMPLEMENTADO]));
-ESTADO["IMP-022"] = "Borrador integrado con noindex, sin publicar (Sesión 5, 2026-12-09). Espera revisión clínica, D-16 y 9 marcadores: `pr/contenido-terapia-en-linea.md`";
-ESTADO["IMP-027"] = "5 de 5 artículos en borrador con noindex (Sesión 5, 2026-12-09 y 2026-12-10): /recursos/limites-sin-culpa, /recursos/relacion-con-la-comida, /recursos/primera-sesion y /recursos/imagen-corporal-positiva (publicados con noindex) y /recursos/ansiedad-cuando-pedir-ayuda. Esperan revisión clínica y marcadores: `pr/contenido-limites-sin-culpa.md`, `pr/contenido-relacion-con-la-comida.md`, `pr/contenido-primera-sesion.md`, `pr/contenido-imagen-corporal-positiva.md`, `pr/contenido-ansiedad-cuando-pedir-ayuda.md`";
+ESTADO["IMP-022"] = "Borrador con noindex en producción, verificado el 2026-12-10 (`seguimiento/2026-12-10.md`). Para indexarlo espera revisión clínica, D-16 y 9 marcadores: `pr/contenido-terapia-en-linea.md`";
+ESTADO["IMP-027"] = "5 de 5 artículos en producción con noindex, verificados el 2026-12-10 (`seguimiento/2026-12-10.md`): /recursos/limites-sin-culpa, /recursos/relacion-con-la-comida, /recursos/primera-sesion, /recursos/imagen-corporal-positiva y /recursos/ansiedad-cuando-pedir-ayuda. Para indexarlos esperan revisión clínica y marcadores: `pr/contenido-limites-sin-culpa.md`, `pr/contenido-relacion-con-la-comida.md`, `pr/contenido-primera-sesion.md`, `pr/contenido-imagen-corporal-positiva.md`, `pr/contenido-ansiedad-cuando-pedir-ayuda.md`";
 const ESFUERZOS = { S: "S (<1 h)", M: "M (<1 día)", L: "L (>1 día)" };
 const SEVERIDADES = ["P0", "P1", "P2", "P3", "P4"];
 const SERVICIOS_DIST = "dist/terapia-{ansiedad,depresion,trauma}/index.html dist/imagen-corporal-conducta-alimentaria/index.html dist/autocuidado-limites-autoestima/index.html dist/estres-perfeccionismo/index.html";

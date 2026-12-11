@@ -1,0 +1,148 @@
+{
+ "origin": "https://psicomarcelazamora.com",
+ "generatedAt": "2026-12-11T00:39:39.484Z",
+ "runsPerCase": 3,
+ "note": "Medianas de laboratorio (Lighthouse móvil). No son datos de campo.",
+ "routes": {
+  "/": {
+   "ahora": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.94,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2071.991,
+    "lcp": 2797.928,
+    "tbt": 51.5,
+    "cls": 0,
+    "si": 2605.671,
+    "ttfb": 166
+   },
+   "base": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.92,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2056.064,
+    "lcp": 3157.7919999999995,
+    "tbt": 7.5,
+    "cls": 0,
+    "si": 2446.527090002996,
+    "ttfb": 156
+   }
+  },
+  "/terapia-ansiedad": {
+   "ahora": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.96,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2052.886,
+    "lcp": 2052.886,
+    "tbt": 119,
+    "cls": 0,
+    "si": 2312.668,
+    "ttfb": 171
+   },
+   "base": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.94,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2036.77,
+    "lcp": 2036.77,
+    "tbt": 193.5,
+    "cls": 0,
+    "si": 2692.38782557529,
+    "ttfb": 145
+   }
+  },
+  "/sobre-mi": {
+   "ahora": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.93,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2066.923,
+    "lcp": 2066.923,
+    "tbt": 232,
+    "cls": 0,
+    "si": 2865.882,
+    "ttfb": 171
+   },
+   "base": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.97,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2070.44,
+    "lcp": 2070.44,
+    "tbt": 5.5,
+    "cls": 0,
+    "si": 2323.492956001386,
+    "ttfb": 190
+   }
+  },
+  "/contacto": {
+   "ahora": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.8,
+    "score_accessibility": 0.96,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2006.278,
+    "lcp": 2006.278,
+    "tbt": 660.431,
+    "cls": 0.029,
+    "si": 2769.348,
+    "ttfb": 139
+   },
+   "base": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.97,
+    "score_accessibility": 0.96,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2028.5664999999997,
+    "lcp": 2028.5664999999997,
+    "tbt": 0,
+    "cls": 0,
+    "si": 2350.507621999838,
+    "ttfb": 166
+   }
+  },
+  "/psi-cositas": {
+   "ahora": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.95,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2062.927,
+    "lcp": 2636.374,
+    "tbt": 70.5,
+    "cls": 0,
+    "si": 2084.789,
+    "ttfb": 103
+   },
+   "base": {
+    "lighthouseVersion": "13.7.0",
+    "score_performance": 0.93,
+    "score_accessibility": 1,
+    "score_best-practices": 1,
+    "score_seo": 1,
+    "fcp": 2017.1515,
+    "lcp": 2901.3165000000004,
+    "tbt": 18.5,
+    "cls": 0,
+    "si": 2318.058889996966,
+    "ttfb": 163
+   }
+  }
+ }
+}

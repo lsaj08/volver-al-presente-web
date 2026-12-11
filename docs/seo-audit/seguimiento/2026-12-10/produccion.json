@@ -1,0 +1,787 @@
+{
+ "at": "2026-12-11T00:33:57.158Z",
+ "v1": [
+  {
+   "path": "/terapia-en-linea",
+   "resultado": "PASS",
+   "checks": {
+    "status200": true,
+    "noindexFollow": true,
+    "canonicalPropio": true,
+    "h1": true,
+    "jsonLd": true,
+    "enlazadaDesde": true
+   },
+   "h1": "Terapia psicológica en línea",
+   "title": "Terapia psicológica en línea en Costa Rica | Marcela Zamora",
+   "enSitemap": true,
+   "enlacesEntrantes": [
+    "/servicios",
+    "/contacto",
+    "/terapia-ansiedad",
+    "/imagen-corporal-conducta-alimentaria",
+    "/terapia-trauma",
+    "/autocuidado-limites-autoestima",
+    "/estres-perfeccionismo",
+    "/terapia-depresion",
+    "/recursos/primera-sesion"
+   ]
+  },
+  {
+   "path": "/recursos/limites-sin-culpa",
+   "resultado": "PASS",
+   "checks": {
+    "status200": true,
+    "noindexFollow": true,
+    "canonicalPropio": true,
+    "h1": true,
+    "jsonLd": true,
+    "enlazadaDesde": true
+   },
+   "h1": "Cómo poner límites sin culpa",
+   "title": "Cómo poner límites sin culpa: guía breve | Marcela Zamora",
+   "enSitemap": true,
+   "enlacesEntrantes": [
+    "/recursos",
+    "/talleres",
+    "/autocuidado-limites-autoestima"
+   ]
+  },
+  {
+   "path": "/recursos/relacion-con-la-comida",
+   "resultado": "PASS",
+   "checks": {
+    "status200": true,
+    "noindexFollow": true,
+    "canonicalPropio": true,
+    "h1": true,
+    "jsonLd": true,
+    "enlazadaDesde": true
+   },
+   "h1": "Cómo mejorar tu relación con la comida",
+   "title": "Cómo mejorar la relación con la comida | Marcela Zamora",
+   "enSitemap": true,
+   "enlacesEntrantes": [
+    "/imagen-corporal-conducta-alimentaria"
+   ]
+  },
+  {
+   "path": "/recursos/primera-sesion",
+   "resultado": "PASS",
+   "checks": {
+    "status200": true,
+    "noindexFollow": true,
+    "canonicalPropio": true,
+    "h1": true,
+    "jsonLd": true,
+    "enlazadaDesde": true
+   },
+   "h1": "Cómo es la primera sesión con una psicóloga",
+   "title": "Cómo es la primera sesión con una psicóloga | Marcela Zamora",
+   "enSitemap": true,
+   "enlacesEntrantes": [
+    "/",
+    "/sobre-mi",
+    "/index",
+    "//sobre-mi",
+    "/sobre-mi?utm_source=x"
+   ]
+  },
+  {
+   "path": "/recursos/imagen-corporal-positiva",
+   "resultado": "PASS",
+   "checks": {
+    "status200": true,
+    "noindexFollow": true,
+    "canonicalPropio": true,
+    "h1": true,
+    "jsonLd": true,
+    "enlazadaDesde": true
+   },
+   "h1": "Imagen corporal positiva: una relación más amable con tu cuerpo",
+   "title": "Imagen corporal positiva: qué es y cómo empezar",
+   "enSitemap": true,
+   "enlacesEntrantes": [
+    "/recursos",
+    "/talleres",
+    "/imagen-corporal-conducta-alimentaria"
+   ]
+  },
+  {
+   "path": "/recursos/ansiedad-cuando-pedir-ayuda",
+   "resultado": "PASS",
+   "checks": {
+    "status200": true,
+    "noindexFollow": true,
+    "canonicalPropio": true,
+    "h1": true,
+    "jsonLd": true,
+    "enlazadaDesde": true
+   },
+   "h1": "Ansiedad: cuándo pedir ayuda profesional",
+   "title": "Ansiedad: cuándo pedir ayuda profesional | Marcela Zamora",
+   "enSitemap": true,
+   "enlacesEntrantes": [
+    "/terapia-ansiedad"
+   ]
+  }
+ ],
+ "v2": {
+  "rutasRevisadas": 28,
+  "diferencias": [
+   {
+    "path": "/",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/servicios",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/sobre-mi",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/recursos",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/psi-cositas",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/talleres",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/contacto",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/terapia-ansiedad",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist Service ServiceChannel WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+   },
+   {
+    "path": "/imagen-corporal-conducta-alimentaria",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist Service ServiceChannel WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+   },
+   {
+    "path": "/terapia-trauma",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist Service ServiceChannel WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+   },
+   {
+    "path": "/autocuidado-limites-autoestima",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist Service ServiceChannel WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+   },
+   {
+    "path": "/estres-perfeccionismo",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist Service ServiceChannel WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+   },
+   {
+    "path": "/terapia-depresion",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist Service ServiceChannel WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+   },
+   {
+    "path": "/politica-de-privacidad",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/aviso-legal",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/terminos-y-condiciones",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/terminos-y-condiciones-eap",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/psi-cositas?pagina=1",
+    "campo": "status_final_tras_redirect",
+    "antes": "",
+    "ahora": "200"
+   },
+   {
+    "path": "/psi-cositas?pagina=1",
+    "campo": "canonical_declarado",
+    "antes": "",
+    "ahora": "https://psicomarcelazamora.com/psi-cositas"
+   },
+   {
+    "path": "/psi-cositas?pagina=1",
+    "campo": "title",
+    "antes": "",
+    "ahora": "Psicositas | Materiales de bienestar emocional"
+   },
+   {
+    "path": "/psi-cositas?pagina=1",
+    "campo": "meta_description",
+    "antes": "",
+    "ahora": "Materiales físicos, recursos especiales y productos vinculados al bienestar emocional."
+   },
+   {
+    "path": "/psi-cositas?pagina=1",
+    "campo": "h1",
+    "antes": "",
+    "ahora": "Psicositas"
+   },
+   {
+    "path": "/psi-cositas?pagina=1",
+    "campo": "meta_robots",
+    "antes": "",
+    "ahora": "index, follow, max-image-preview:large"
+   },
+   {
+    "path": "/psi-cositas?pagina=1",
+    "campo": "json_ld_tipos",
+    "antes": "",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/psi-cositas?pagina=2",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/index",
+    "campo": "canonical_declarado",
+    "antes": "https://psicomarcelazamora.com/index",
+    "ahora": "https://psicomarcelazamora.com/"
+   },
+   {
+    "path": "/index",
+    "campo": "title",
+    "antes": "Página no encontrada | Volver al Presente",
+    "ahora": "Psicóloga en Costa Rica | Marcela Zamora — Volver al Presente"
+   },
+   {
+    "path": "/index",
+    "campo": "meta_description",
+    "antes": "La página que buscás no existe o cambió de dirección.",
+    "ahora": "Psicoterapia con Marcela Zamora en Costa Rica. Atención online y presencial para ansiedad, trauma, autoestima y depresión. Consultá horarios por WhatsApp."
+   },
+   {
+    "path": "/index",
+    "campo": "h1",
+    "antes": "Página no encontrada",
+    "ahora": "Volver al Presente"
+   },
+   {
+    "path": "/index",
+    "campo": "meta_robots",
+    "antes": "noindex, follow",
+    "ahora": "index, follow, max-image-preview:large"
+   },
+   {
+    "path": "/index",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "//sobre-mi",
+    "campo": "canonical_declarado",
+    "antes": "https://psicomarcelazamora.com/",
+    "ahora": "https://psicomarcelazamora.com/sobre-mi"
+   },
+   {
+    "path": "//sobre-mi",
+    "campo": "title",
+    "antes": "Página no encontrada | Volver al Presente",
+    "ahora": "Marcela Zamora, psicóloga | Volver al Presente"
+   },
+   {
+    "path": "//sobre-mi",
+    "campo": "meta_description",
+    "antes": "La página que buscás no existe o cambió de dirección.",
+    "ahora": "Conocé a la Psicóloga Marcela Zamora, su enfoque terapéutico, misión, visión, valores y experiencia profesional."
+   },
+   {
+    "path": "//sobre-mi",
+    "campo": "h1",
+    "antes": "Página no encontrada",
+    "ahora": "¡Hola! soy Marcela Zamora, qué lindo encontrarnos en este espacio."
+   },
+   {
+    "path": "//sobre-mi",
+    "campo": "meta_robots",
+    "antes": "noindex, follow",
+    "ahora": "index, follow, max-image-preview:large"
+   },
+   {
+    "path": "//sobre-mi",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/sobre-mi?utm_source=x",
+    "campo": "json_ld_tipos",
+    "antes": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Psychologist WebSite",
+    "ahora": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+   },
+   {
+    "path": "/terapia-en-linea",
+    "campo": "ruta",
+    "antes": "(no estaba en el inventario)",
+    "ahora": "200 noindex, follow"
+   },
+   {
+    "path": "/recursos/limites-sin-culpa",
+    "campo": "ruta",
+    "antes": "(no estaba en el inventario)",
+    "ahora": "200 noindex, follow"
+   },
+   {
+    "path": "/recursos/relacion-con-la-comida",
+    "campo": "ruta",
+    "antes": "(no estaba en el inventario)",
+    "ahora": "200 noindex, follow"
+   },
+   {
+    "path": "/recursos/primera-sesion",
+    "campo": "ruta",
+    "antes": "(no estaba en el inventario)",
+    "ahora": "200 noindex, follow"
+   },
+   {
+    "path": "/recursos/imagen-corporal-positiva",
+    "campo": "ruta",
+    "antes": "(no estaba en el inventario)",
+    "ahora": "200 noindex, follow"
+   },
+   {
+    "path": "/recursos/ansiedad-cuando-pedir-ayuda",
+    "campo": "ruta",
+    "antes": "(no estaba en el inventario)",
+    "ahora": "200 noindex, follow"
+   }
+  ],
+  "noExiste": {
+   "status": 404,
+   "robots": "noindex, follow"
+  },
+  "redirecciones": {
+   "http://psicomarcelazamora.com/": [
+    "301 http://psicomarcelazamora.com/",
+    "200 https://psicomarcelazamora.com/"
+   ],
+   "http://www.psicomarcelazamora.com/": [
+    "301 http://www.psicomarcelazamora.com/",
+    "301 https://www.psicomarcelazamora.com/",
+    "200 https://psicomarcelazamora.com/"
+   ],
+   "https://www.psicomarcelazamora.com/": [
+    "301 https://www.psicomarcelazamora.com/",
+    "200 https://psicomarcelazamora.com/"
+   ],
+   "https://www.psicomarcelazamora.com/sobre-mi": [
+    "301 https://www.psicomarcelazamora.com/sobre-mi",
+    "200 https://psicomarcelazamora.com/sobre-mi"
+   ],
+   "http://www.psicomarcelazamora.com/sobre-mi": [
+    "301 http://www.psicomarcelazamora.com/sobre-mi",
+    "301 https://www.psicomarcelazamora.com/sobre-mi",
+    "200 https://psicomarcelazamora.com/sobre-mi"
+   ]
+  },
+  "robotsTxt": {
+   "status": 200,
+   "body": "User-agent: *\nAllow: /\n\nSitemap: https://psicomarcelazamora.com/sitemap.xml"
+  },
+  "sitemap": {
+   "status": 200,
+   "urls": 23,
+   "noindexEnSitemap": [
+    "/terapia-en-linea",
+    "/recursos/limites-sin-culpa",
+    "/recursos/relacion-con-la-comida",
+    "/recursos/primera-sesion",
+    "/recursos/imagen-corporal-positiva",
+    "/recursos/ansiedad-cuando-pedir-ayuda"
+   ],
+   "indexablesFueraDelSitemap": [],
+   "lastmod": []
+  },
+  "azure": {
+   "raiz": {
+    "status": 200,
+    "final": "https://psicomarcelazamora.com/",
+    "xRobots": "",
+    "metaRobots": "index, follow, max-image-preview:large"
+   },
+   "robotsTxt": {
+    "status": 200,
+    "body": "User-agent: *\nAllow: /\n\nSitemap: https://psicomarcelazamora.com/sitemap.xml"
+   },
+   "previewPr7": {
+    "status": 404,
+    "error": null,
+    "xRobots": ""
+   }
+  },
+  "psicositas": {
+   "anterior": {
+    "at": "2026-12-03T02:35:56.360Z",
+    "thumbnails": 15,
+    "hash": "65ca82ab9cfc3d8c",
+    "bundleImages": 218
+   },
+   "ahora": {
+    "thumbnails": 15,
+    "preloads": 3,
+    "hash": "65ca82ab9cfc3d8c",
+    "bundle": "/assets/index-NjF3T4Ck.js",
+    "bundleImages": 218,
+    "manifestItems": 109
+   }
+  }
+ },
+ "paginas": {
+  "/": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/",
+   "x_robots_tag": "",
+   "title": "Psicóloga en Costa Rica | Marcela Zamora — Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/",
+   "meta_description": "Psicoterapia con Marcela Zamora en Costa Rica. Atención online y presencial para ansiedad, trauma, autoestima y depresión. Consultá horarios por WhatsApp.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Volver al Presente",
+   "json_ld_tipos": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/servicios": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/servicios",
+   "x_robots_tag": "",
+   "title": "Servicios de psicoterapia en Costa Rica | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/servicios",
+   "meta_description": "Conocé las áreas de acompañamiento psicológico de Marcela Zamora: ansiedad, trauma, autoestima, estrés, depresión e imagen corporal.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Áreas de acompañamiento terapéutico",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/sobre-mi": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/sobre-mi",
+   "x_robots_tag": "",
+   "title": "Marcela Zamora, psicóloga | Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/sobre-mi",
+   "meta_description": "Conocé a la Psicóloga Marcela Zamora, su enfoque terapéutico, misión, visión, valores y experiencia profesional.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "¡Hola! soy Marcela Zamora, qué lindo encontrarnos en este espacio.",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/recursos": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/recursos",
+   "x_robots_tag": "",
+   "title": "Recursos de bienestar emocional | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/recursos",
+   "meta_description": "Conocé los recursos de bienestar emocional que estamos preparando sobre ansiedad, autocuidado, límites, imagen corporal y estrés.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Recursos breves para tu bienestar emocional",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/psi-cositas": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/psi-cositas",
+   "x_robots_tag": "",
+   "title": "Psicositas | Materiales de bienestar emocional",
+   "canonical": "https://psicomarcelazamora.com/psi-cositas",
+   "meta_description": "Materiales físicos, recursos especiales y productos vinculados al bienestar emocional.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Psicositas",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/talleres": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/talleres",
+   "x_robots_tag": "",
+   "title": "Talleres de bienestar emocional | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/talleres",
+   "meta_description": "Talleres de bienestar emocional: límites e imagen corporal positiva.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Talleres de bienestar emocional",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/contacto": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/contacto",
+   "x_robots_tag": "",
+   "title": "Agendar terapia en Costa Rica | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/contacto",
+   "meta_description": "Contacto para agendar cita psicológica en Costa Rica con Marcela Zamora. WhatsApp y agenda online para iniciar terapia.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Tu primer paso puede ser un mensaje simple",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/terapia-ansiedad": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terapia-ansiedad",
+   "x_robots_tag": "",
+   "title": "Terapia para ansiedad en Costa Rica | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/terapia-ansiedad",
+   "meta_description": "Terapia para ansiedad. Herramientas para bajar la alarma interna, recuperar calma y retomar actividades con más seguridad.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Terapia para la ansiedad",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+  },
+  "/imagen-corporal-conducta-alimentaria": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria",
+   "x_robots_tag": "",
+   "title": "Imagen corporal y conducta alimentaria | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/imagen-corporal-conducta-alimentaria",
+   "meta_description": "Imagen corporal y relación con la comida. Terapia compasiva y basada en evidencia para salir del ciclo de culpa y recuperar bienestar.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Terapia para imagen corporal y conducta alimentaria",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+  },
+  "/terapia-trauma": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terapia-trauma",
+   "x_robots_tag": "",
+   "title": "Terapia para trauma en Costa Rica | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/terapia-trauma",
+   "meta_description": "Terapia para trauma. Seguridad, regulación y procesamiento gradual para volver a sentir calma, confianza y presencia.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Terapia para trauma y experiencias difíciles",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+  },
+  "/autocuidado-limites-autoestima": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/autocuidado-limites-autoestima",
+   "x_robots_tag": "",
+   "title": "Terapia de autoestima y límites | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/autocuidado-limites-autoestima",
+   "meta_description": "Autocuidado, límites y autoestima. Terapia práctica y humana para expresarte, poner límites y cuidar tus relaciones.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Terapia de autoestima, límites y autocuidado",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+  },
+  "/estres-perfeccionismo": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/estres-perfeccionismo",
+   "x_robots_tag": "",
+   "title": "Terapia para estrés y perfeccionismo | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/estres-perfeccionismo",
+   "meta_description": "Estrés, perfeccionismo y rumia. Terapia práctica para ordenar tu mente, priorizar y descansar sin culpa.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Terapia para estrés, perfeccionismo y rumia",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+  },
+  "/terapia-depresion": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terapia-depresion",
+   "x_robots_tag": "",
+   "title": "Terapia para depresión en Costa Rica | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/terapia-depresion",
+   "meta_description": "Depresión. Terapia con calidez y evidencia para recuperar energía, sentido y acompañamiento real.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Terapia para la depresión",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebSite"
+  },
+  "/politica-de-privacidad": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/politica-de-privacidad",
+   "x_robots_tag": "",
+   "title": "Política de Privacidad | Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/politica-de-privacidad",
+   "meta_description": "Política de privacidad del sitio Volver al Presente.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Política de Privacidad",
+   "json_ld_tipos": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/aviso-legal": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/aviso-legal",
+   "x_robots_tag": "",
+   "title": "Aviso Legal | Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/aviso-legal",
+   "meta_description": "Aviso legal y alcance informativo del sitio Volver al Presente.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Aviso Legal",
+   "json_ld_tipos": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/terminos-y-condiciones": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terminos-y-condiciones",
+   "x_robots_tag": "",
+   "title": "Términos y condiciones | Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/terminos-y-condiciones",
+   "meta_description": "Condiciones de confirmación de citas, métodos de pago, reembolso, puntualidad y recargo por ausencia en Volver al Presente.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Términos y condiciones",
+   "json_ld_tipos": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/terminos-y-condiciones-eap": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terminos-y-condiciones-eap",
+   "x_robots_tag": "",
+   "title": "Términos y condiciones EAP | Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/terminos-y-condiciones-eap",
+   "meta_description": "Encuadre, confidencialidad, citas y cancelaciones del servicio de Orientación Psicológica brindado a través del Programa de Asistencia al Empleado (EAP LatinA).",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Términos y condiciones EAP",
+   "json_ld_tipos": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/psi-cositas?pagina=1": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/psi-cositas?pagina=1",
+   "x_robots_tag": "",
+   "title": "Psicositas | Materiales de bienestar emocional",
+   "canonical": "https://psicomarcelazamora.com/psi-cositas",
+   "meta_description": "Materiales físicos, recursos especiales y productos vinculados al bienestar emocional.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Psicositas",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/psi-cositas?pagina=2": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/psi-cositas?pagina=2",
+   "x_robots_tag": "",
+   "title": "Psicositas | Materiales de bienestar emocional",
+   "canonical": "https://psicomarcelazamora.com/psi-cositas",
+   "meta_description": "Materiales físicos, recursos especiales y productos vinculados al bienestar emocional.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Psicositas",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/index": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/index",
+   "x_robots_tag": "",
+   "title": "Psicóloga en Costa Rica | Marcela Zamora — Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/",
+   "meta_description": "Psicoterapia con Marcela Zamora en Costa Rica. Atención online y presencial para ansiedad, trauma, autoestima y depresión. Consultá horarios por WhatsApp.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "Volver al Presente",
+   "json_ld_tipos": "AdministrativeArea CollegeOrUniversity Country GeoCoordinates MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "//sobre-mi": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com//sobre-mi",
+   "x_robots_tag": "",
+   "title": "Marcela Zamora, psicóloga | Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/sobre-mi",
+   "meta_description": "Conocé a la Psicóloga Marcela Zamora, su enfoque terapéutico, misión, visión, valores y experiencia profesional.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "¡Hola! soy Marcela Zamora, qué lindo encontrarnos en este espacio.",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/sobre-mi?utm_source=x": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/sobre-mi?utm_source=x",
+   "x_robots_tag": "",
+   "title": "Marcela Zamora, psicóloga | Volver al Presente",
+   "canonical": "https://psicomarcelazamora.com/sobre-mi",
+   "meta_description": "Conocé a la Psicóloga Marcela Zamora, su enfoque terapéutico, misión, visión, valores y experiencia profesional.",
+   "meta_robots": "index, follow, max-image-preview:large",
+   "h1": "¡Hola! soy Marcela Zamora, qué lindo encontrarnos en este espacio.",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/terapia-en-linea": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/terapia-en-linea",
+   "x_robots_tag": "",
+   "title": "Terapia psicológica en línea en Costa Rica | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/terapia-en-linea",
+   "meta_description": "Sesiones de terapia por videollamada con Marcela Zamora, psicóloga en Costa Rica. Cómo funcionan, qué necesitás y cómo agendar.",
+   "meta_robots": "noindex, follow",
+   "h1": "Terapia psicológica en línea",
+   "json_ld_tipos": "AdministrativeArea BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress Service ServiceChannel WebPage WebSite"
+  },
+  "/recursos/limites-sin-culpa": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/recursos/limites-sin-culpa",
+   "x_robots_tag": "",
+   "title": "Cómo poner límites sin culpa: guía breve | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/recursos/limites-sin-culpa",
+   "meta_description": "Qué es un límite personal, por qué aparece la culpa al ponerlo y una práctica sencilla para empezar a decir que no con respeto.",
+   "meta_robots": "noindex, follow",
+   "h1": "Cómo poner límites sin culpa",
+   "json_ld_tipos": "AdministrativeArea Article BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/recursos/relacion-con-la-comida": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/recursos/relacion-con-la-comida",
+   "x_robots_tag": "",
+   "title": "Cómo mejorar la relación con la comida | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/recursos/relacion-con-la-comida",
+   "meta_description": "Culpa al comer, reglas rígidas y señales para consultar, sin dietas ni tests. Cuándo hace falta un equipo y cómo se acompaña en terapia.",
+   "meta_robots": "noindex, follow",
+   "h1": "Cómo mejorar tu relación con la comida",
+   "json_ld_tipos": "AdministrativeArea Article BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/recursos/primera-sesion": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/recursos/primera-sesion",
+   "x_robots_tag": "",
+   "title": "Cómo es la primera sesión con una psicóloga | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/recursos/primera-sesion",
+   "meta_description": "Qué pasa en la primera sesión, cuánto dura, cómo se acuerda la frecuencia, qué podés preparar y cómo se agenda y se paga la cita.",
+   "meta_robots": "noindex, follow",
+   "h1": "Cómo es la primera sesión con una psicóloga",
+   "json_ld_tipos": "AdministrativeArea Article BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/recursos/imagen-corporal-positiva": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/recursos/imagen-corporal-positiva",
+   "x_robots_tag": "",
+   "title": "Imagen corporal positiva: qué es y cómo empezar",
+   "canonical": "https://psicomarcelazamora.com/recursos/imagen-corporal-positiva",
+   "meta_description": "Qué es la imagen corporal positiva, qué no es, prácticas sencillas con respaldo en investigación y cuándo conviene pedir ayuda profesional.",
+   "meta_robots": "noindex, follow",
+   "h1": "Imagen corporal positiva: una relación más amable con tu cuerpo",
+   "json_ld_tipos": "AdministrativeArea Article BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  },
+  "/recursos/ansiedad-cuando-pedir-ayuda": {
+   "status": 200,
+   "final": "https://psicomarcelazamora.com/recursos/ansiedad-cuando-pedir-ayuda",
+   "x_robots_tag": "",
+   "title": "Ansiedad: cuándo pedir ayuda profesional | Marcela Zamora",
+   "canonical": "https://psicomarcelazamora.com/recursos/ansiedad-cuando-pedir-ayuda",
+   "meta_description": "Cuándo la ansiedad deja de ser útil, señales para consultar sin tests, una respiración lenta para empezar y qué se trabaja en terapia.",
+   "meta_robots": "noindex, follow",
+   "h1": "Ansiedad: cuándo pedir ayuda profesional",
+   "json_ld_tipos": "AdministrativeArea Article BreadcrumbList CollegeOrUniversity Country GeoCoordinates ListItem MedicalBusiness Organization Person PostalAddress WebSite"
+  }
+ }
+}

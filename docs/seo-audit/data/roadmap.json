@@ -635,7 +635,7 @@
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Validación ética del art. 44 y plataforma (D-16).",
       "quick_win": null,
-      "estado": "Borrador integrado con noindex, sin publicar (Sesión 5, 2026-12-09). Espera revisión clínica, D-16 y 9 marcadores: `pr/contenido-terapia-en-linea.md`"
+      "estado": "Borrador con noindex en producción, verificado el 2026-12-10 (`seguimiento/2026-12-10.md`). Para indexarlo espera revisión clínica, D-16 y 9 marcadores: `pr/contenido-terapia-en-linea.md`"
     },
     {
       "id": "IMP-023",
@@ -797,7 +797,7 @@
       "requiere_aprobacion": "Sí",
       "aprobacion_detalle": "Cada artículo.",
       "quick_win": null,
-      "estado": "5 de 5 artículos en borrador con noindex (Sesión 5, 2026-12-09 y 2026-12-10): /recursos/limites-sin-culpa, /recursos/relacion-con-la-comida, /recursos/primera-sesion y /recursos/imagen-corporal-positiva (publicados con noindex) y /recursos/ansiedad-cuando-pedir-ayuda. Esperan revisión clínica y marcadores: `pr/contenido-limites-sin-culpa.md`, `pr/contenido-relacion-con-la-comida.md`, `pr/contenido-primera-sesion.md`, `pr/contenido-imagen-corporal-positiva.md`, `pr/contenido-ansiedad-cuando-pedir-ayuda.md`"
+      "estado": "5 de 5 artículos en producción con noindex, verificados el 2026-12-10 (`seguimiento/2026-12-10.md`): /recursos/limites-sin-culpa, /recursos/relacion-con-la-comida, /recursos/primera-sesion, /recursos/imagen-corporal-positiva y /recursos/ansiedad-cuando-pedir-ayuda. Para indexarlos esperan revisión clínica y marcadores: `pr/contenido-limites-sin-culpa.md`, `pr/contenido-relacion-con-la-comida.md`, `pr/contenido-primera-sesion.md`, `pr/contenido-imagen-corporal-positiva.md`, `pr/contenido-ansiedad-cuando-pedir-ayuda.md`"
     },
     {
       "id": "IMP-028",
